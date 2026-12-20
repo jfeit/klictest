@@ -80,12 +80,21 @@
 %% pages are taken from the .ref file, i.e. from the previous run ("?" at first)
 \def\klicsecond#1#2{#2}
 \def\klicemitpage{\edef\klicwtmp{\noexpand\write16{\string&QPAGENO: \noexpand\the\pageno\space - \klab}}\klicwtmp}
+%% label of a target: kt:<target> (made by \klicdescriptions) or plain <target>
+\def\klicresolve#1{\ifcsname _pgref:kt:#1\endcsname \def\klictlab{kt:#1}\else \def\klictlab{#1}\fi}
 \def\klicemitnext{%
-  \ifcsname _pgref:\klicqtarget\endcsname
-     \edef\klicpg{\expandafter\expandafter\expandafter\klicsecond\csname _pgref:\klicqtarget\endcsname}%
-  \else \def\klicpg{?}\fi
+  \ifcsname _pgref:\klictlab\endcsname
+     \edef\klicpg{\expandafter\expandafter\expandafter\klicsecond\csname _pgref:\klictlab\endcsname}%
+     \if?\klicpg \klicwarn{label [\klicqtarget] has unknown page: \string\_Xlabel\space precedes the first \string\_Xpage\space in the .ref file}\fi
+  \else \def\klicpg{?}%
+     \klicwarn{label [\klicqtarget] is not defined (no \string\label for it in the previous run)}%
+  \fi
   \edef\klicwtmp{\noexpand\write16{\string&NEXTQ: \klicqtarget\space\klicqtype: \klicpg}}\klicwtmp}
-\def\klab{}\def\klicqtarget{}\def\klicqtype{}
+% warnings go to the log once per run and target (in the same stream as the data)
+\def\klicwarn#1{\ifcsname klw:\klicqtarget\endcsname\else
+   \expandafter\gdef\csname klw:\klicqtarget\endcsname{}%
+   \edef\klicwtmp{\noexpand\write16{\string&WARNING: #1}}\klicwtmp\fi}
+\def\klab{}\def\klictlab{}\def\klicqtarget{}\def\klicqtype{}
 
 %% ---- \klicitem{label}{title (not printed)}{number} ----
 \def\klicpending{}
@@ -123,7 +132,7 @@
 }
 
 %% ---- \klicsel{target}{text}{item no.}{choice no.}{number of choices} ----
-\def\klicsel#1#2#3#4#5{\def\klicqtarget{#1}\def\klicqtype{MIRInastranu}\klicrow{#3}{#4}{#5}{#2}{\ref[#1]}}
+\def\klicsel#1#2#3#4#5{\def\klicqtarget{#1}\def\klictlab{#1}\def\klicqtype{MIRInastranu}\klicrow{#3}{#4}{#5}{#2}{\ref[#1]}}
 
 %% ---- \klictarget{target}{diagnosis}{description}{item}{choice}{total} ----
 %% prints   description: Diagnosis ...... D<n>
@@ -137,10 +146,10 @@
    \expandafter\xdef\csname kltt:#2\endcsname{#1}%
    \ifnum#2>\klictargetcount \global\klictargetcount=#2 \fi}
 \def\klictarget#1#2#3#4#5#6{%
-  \def\klicqtarget{#1}\def\klicqtype{Dnastrane}%
+  \def\klicqtarget{#1}\def\klicqtype{Dnastrane}\klicresolve{#1}%
   \klicrow{#4}{#5}{#6}%
     {#3:\unskip\nobreak\hfil\penalty71\mezirka\hbox{}\nobreak\hbox{\strut\bf #2}}%
-    {D\minispace\ref[#1]}% label #1 is set by the description file:
+    {D\minispace\ref[\klictlab]}% label #1 is set by the description file:
 }                         % \incr\dgcount \label[#1]\wlabel{\number\dgcount}
 
 %% ---- \klicdescriptions: put at the place where the descriptions belong ----
@@ -163,6 +172,27 @@
      \fi
   \repeat
 }
+
+%% ---- \dgcard{target}: input the description file of a diagnosis only once ----
+%% The file <\dgdir>/<target>.tex is read at the first call only; later calls
+%% (the same diagnosis in several klicitems) do nothing, so pictures and labels
+%% are made once, while \klictarget keeps referring to them from every place.
+%% The \newcount/\newdimen of the description files are skipped when the
+%% register already exists (no new registers for every card).
+\ifx\dgdir\undefined \def\dgdir{.}\fi
+\def\dgnew#1#2{\ifx#2\undefined #1#2\fi}
+\def\dgcard#1{%
+  \ifcsname dgdone:#1\endcsname
+     \message{[dgcard #1: already input]}%
+  \else
+     \expandafter\gdef\csname dgdone:#1\endcsname{}%
+     \begingroup
+       \let\dgonc\newcount \let\dgond\newdimen
+       \def\newcount{\dgnew\dgonc}\def\newdimen{\dgnew\dgond}%
+       \input{\dgdir/#1}%
+       % \input{\dgdir/#1.tex}%
+     \endgroup
+  \fi}
 
 %% ---- page breaking ----
 % after the last choice: good place to break

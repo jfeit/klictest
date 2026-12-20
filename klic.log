@@ -1,4 +1,4 @@
-This is LuaHBTeX, Version 1.22.0 (TeX Live 2025/Debian)  (format=optex 2026.10.10)  20 DEC 2026 11:01
+This is LuaHBTeX, Version 1.22.0 (TeX Live 2025/Debian)  (format=optex 2026.10.10)  20 DEC 2026 16:32
  restricted system commands enabled.
 **klic.tex
 (./klic.tex This is OpTeX (Olsak's Plain TeX), version <1.18 May 2025>
@@ -84,17 +84,913 @@ Loading trick macros for \ignoreinspic
 \soucasnapoloha=\dimen308
 \setboxsep=\dimen309
 \setboxheight=\dimen310
-) (./kl.tex
-WARNING l.7: label [hair_fol_nevus] unknown. Try to TeX me again.
-WARNING l.8: label [nevus_comedonicus] unknown. Try to TeX me again.
-WARNING l.9: label [acc_tragus] unknown. Try to TeX me again.
-! Undefined control sequence.
-l.10   \dgcard
-              {/home/jfeit/atlas/klic/klic2024/dgcards/tex/hair_fol_nevus.tex}
-? 
-! Emergency stop.
-l.10 
-     
-End of file on the terminal!
+) (./kl.tex (././dgcards/tex/hair_fol_nevus.tex
+XMLFILE: ./dgcards/hair_fol_nevus.xml
+\labnum=\count325
+\predchozivysky=\dimen311
+\inboxpicturesnum=\count326
+) (././dgcards/tex/nevus_comedonicus.tex
+XMLFILE: ./dgcards/nevus_comedonicus.xml
+\hstmp=\dimen312
+) (././dgcards/tex/acc_tragus.tex
+XMLFILE: ./dgcards/acc_tragus.xml
+)
+Underfull \hbox (badness 1019) in paragraph at lines 17--17
+|\_tenrm Se-ba-ceous glands ac-com-pa-nied by ab-nor-mal fol-li-cles, epi-der-mi
+s or der-mal stroma
 
-!  ==> Fatal error occurred, no output PDF file produced!
+\hbox(7.09+2.91)x330.77914, glue set 2.17033, direction TLT
+.\localpar
+..\localinterlinepenalty=0
+..\localbrokenpenalty=0
+..\localleftbox=null
+..\localrightbox=null
+.\rule(7.09+2.91)x0.0
+.\_tenrm S
+.\kern0.016 (font)
+.\_tenrm e
+.\discretionary (penalty 50)
+..< \_tenrm -
+..= \kern-0.024 (font)
+.\_tenrm b
+.\kern0.028 (font)
+.\_tenrm a
+.\discretionary (penalty 50)
+..< \_tenrm -
+..= \kern-0.02 (font)
+.\_tenrm c
+.\_tenrm e
+.\kern0.072 (font)
+.\_tenrm o
+.\_tenrm u
+.\_tenrm s
+.\glue(\spaceskip) 1.88 plus 0.94 minus 0.62666
+.\_tenrm g
+.\kern-0.056 (font)
+.\_tenrm l
+.\kern0.016 (font)
+.\_tenrm a
+.\_tenrm n
+.\kern-0.016 (font)
+.\_tenrm d
+.\_tenrm s
+.\glue(\spaceskip) 1.88 plus 0.94 minus 0.62666
+.\_tenrm a
+.\kern-0.02 (font)
+.\_tenrm c
+.\discretionary (penalty 50)
+..< \kern-0.144 (font)
+..< \_tenrm -
+.\_tenrm c
+.\_tenrm o
+.\kern-0.024 (font)
+.\_tenrm m
+.\discretionary (penalty 50)
+..< \kern-0.032 (font)
+..< \_tenrm -
+.\_tenrm p
+.\kern0.028 (font)
+.\_tenrm a
+.\discretionary (penalty 50)
+..< \_tenrm -
+.\_tenrm n
+.\_tenrm i
+.\kern-0.108 (font)
+.\_tenrm e
+.\kern0.072 (font)
+.\_tenrm d
+.\glue(\spaceskip) 1.88 plus 0.94 minus 0.62666
+.\_tenrm b
+.\kern-0.092 (font)
+.\_tenrm y
+.\glue(\spaceskip) 1.744 plus 0.94 minus 0.62666
+.\_tenrm a
+.\kern-0.024 (font)
+.\_tenrm b
+.\discretionary (penalty 50)
+..< \_tenrm -
+..= \kern-0.024 (font)
+.\_tenrm n
+.\kern-0.016 (font)
+.\_tenrm o
+.\kern-0.024 (font)
+.\_tenrm r
+.\discretionary (penalty 50)
+..< \kern-0.216 (font)
+..< \_tenrm -
+.\_tenrm m
+.\_tenrm a
+.\_tenrm l
+.\glue(\spaceskip) 1.8 plus 0.94 minus 0.62666
+.\_tenrm f
+.\kern-0.076 (font)
+.\_tenrm o
+.\kern-0.108 (font)
+.\_tenrm l
+.\discretionary (penalty 50)
+..< \_tenrm -
+.\_tenrm l
+.\_tenrm i
+.\discretionary (penalty 50)
+..< \kern-0.016 (font)
+..< \_tenrm -
+..= \kern-0.108 (font)
+.\_tenrm c
+.\kern-0.104 (font)
+.\_tenrm l
+.\_tenrm e
+.\kern0.056 (font)
+.\_tenrm s
+.\_tenrm ,
+.\glue(\spaceskip) 1.88 plus 1.175 minus 0.50133
+.\_tenrm e
+.\kern-0.032 (font)
+.\_tenrm p
+.\kern0.056 (font)
+.\_tenrm i
+.\discretionary (penalty 50)
+..< \kern-0.016 (font)
+..< \_tenrm -
+..= \kern-0.108 (font)
+.\_tenrm d
+.\_tenrm e
+.\_tenrm r
+.\discretionary (penalty 50)
+..< \kern-0.216 (font)
+..< \_tenrm -
+.\_tenrm m
+.\_tenrm i
+.\_tenrm s
+.\glue(\spaceskip) 1.88 plus 0.94 minus 0.62666
+.\_tenrm o
+.\kern-0.024 (font)
+.\_tenrm r
+.\glue(\spaceskip) 1.88 plus 0.94 minus 0.62666
+.\_tenrm d
+.\_tenrm e
+.\_tenrm r
+.\discretionary (penalty 50)
+..< \kern-0.216 (font)
+..< \_tenrm -
+.\_tenrm m
+.\_tenrm a
+.\_tenrm l
+.\glue(\spaceskip) 1.88 plus 0.94 minus 0.62666
+.\_tenrm s
+.\kern-0.032 (font)
+.\_tenrm t
+.\_tenrm r
+.\kern-0.076 (font)
+.\_tenrm o
+.\kern-0.024 (font)
+.\_tenrm m
+.\_tenrm a
+.\glue(\rightskip) 0.0
+
+[2
+&QPAGENO: 2 - START
+&NEXTQ: HAIRFOLLTRAG MIRInastranu: 2
+&NEXTQ: SEBHAM MIRInastranu: 2
+&NEXTQ: SWEATHAM MIRInastranu: 7
+&QPAGENO: 2 - HAIRFOLLTRAG
+&NEXTQ: hair_fol_nevus Dnastrane: 2
+&NEXTQ: nevus_comedonicus Dnastrane: 2
+&NEXTQ: acc_tragus Dnastrane: 3
+&QPAGENO: 2 - SEBHAM
+&NEXTQ: SHA MIRInastranu: 3
+&NEXTQ: FORDMONTG MIRInastranu: 5
+&NEXTQ: SEBFOLL MIRInastranu: 7
+] [3
+&QPAGENO: 3 - SHA
+&NEXTQ: SEBHYP MIRInastranu: 4
+&NEXTQ: sebaceous_adenoma Dnastrane: 4
+] (././dgcards/tex/sebaceous_adenoma.tex
+XMLFILE: ./dgcards/sebaceous_adenoma.xml
+\setboxwidth=\dimen313
+\setboxhsize=\dimen314
+\horniokrajinboxu=\dimen315
+\psy=\dimen316
+\vyskaobrazku=\dimen317
+INBOX: fe-seb-aden-7846-00-he-40x.jpg
+VYSKAOBRAZKU: 130.70273pt
+PREDCHOZIVYSKY: 0.0pt
+\inpicsepat=\dimen318
+\xx=\dimen319
+\yy=\dimen320
+XX: 275.84811pt~~ YY: 6.99997pt~~ BXW: 91.94937pt
+) (././dgcards/tex/mantleoma.tex
+XMLFILE: ./dgcards/mantleoma.xml
+) (././dgcards/tex/sebaceous_hyperplasia.tex
+XMLFILE: ./dgcards/sebaceous_hyperplasia.xml
+INBOX: subachyp.png
+VYSKAOBRAZKU: 119.80153pt
+PREDCHOZIVYSKY: 0.0pt
+XX: 283.20564pt~~ YY: 6.99997pt~~ BXW: 84.59184pt
+) (././dgcards/tex/rhinophyma.tex
+XMLFILE: ./dgcards/rhinophyma.xml
+) [4
+&NEXTQ: FORDMONTG MIRInastranu: 5
+&NEXTQ: mantleoma Dnastrane: 4
+&QPAGENO: 4 - SEBHYP
+&NEXTQ: sebaceous_hyperplasia Dnastrane: 5
+&NEXTQ: rhinophyma Dnastrane: 5
+] (././dgcards/tex/montgomery.tex
+XMLFILE: ./dgcards/montgomery.xml
+) (././dgcards/tex/fordyce.tex
+XMLFILE: ./dgcards/fordyce.xml
+) [5
+&QPAGENO: 5 - FORDMONTG
+&NEXTQ: montgomery Dnastrane: 6
+&NEXTQ: fordyce Dnastrane: 7
+]
+Underfull \vbox (badness 2961) has occurred while \output is active
+\vbox(557.67403+0.0)x386.42165, glue set 3.0962, direction TLT
+.\vbox(0.0+0.0)x0.0, glue set 25.0fil, direction TLT
+..\kern-25.0
+..\pdfdest name{pg:6} xyz
+..\glue 0.0 plus 1.0fil minus 1.0fil
+.\glue(\splittopskip) 0.0
+.\vbox(0.0+283.81624)x386.42165, direction TLT
+..\hbox(0.0+283.81624)x386.42165, direction TLT
+...\vbox(0.0+283.81624)x283.81624, direction TLT
+....\glue 0.0
+....\hbox(283.81624+0.0)x283.81624, direction TLT
+.....\rule(283.81624+*)x283.81624
+.....\hbox(6.552+2.16)x0.0, glue set - 175.67192fil, shifted -4.444, direction T
+LT
+......\glue 0.0 plus 1.0fil minus 1.0fil
+......\_tenrm o
+......\kern-0.048 (font)
+......\_tenrm b
+......\kern-0.024 (font)
+......\_tenrm r
+......\_tenrm a
+......\_tenrm z
+......\_tenrm k
+......\_tenrm y
+......\kern-0.16 (font)
+......\_tenrm /
+......\_tenrm r
+......\kern-0.02 (font)
+......\_tenrm h
+......\_tenrm i
+......\_tenrm n
+......\kern-0.016 (font)
+......\_tenrm o
+......\kern-0.056 (font)
+......\_tenrm p
+......\kern-0.016 (font)
+......\_tenrm h
+......\kern-0.188 (font)
+......\_tenrm y
+......\kern0.056 (font)
+......\_tenrm m
+......\_tenrm a
+......\discretionary (penalty 50) [] []
+......\_tenrm 2
+......\kern-0.024 (font)
+......\_tenrm 4
+......\kern-0.188 (font)
+......\_tenrm 9
+......\_tenrm 1
+......\_tenrm 8
+......\discretionary (penalty 50) [] []
+......\_tenrm 9
+......\_tenrm 8
+......\discretionary (penalty 50) [] []
+......\_tenrm 2
+......\_tenrm x
+......\discretionary (penalty 50) [] []
+......\_tenrm h
+......\kern-0.016 (font)
+......\_tenrm e
+......\discretionary (penalty 50) [] []
+......\_tenrm 1
+......\_tenrm .
+......\kern-0.172 (font)
+......\_tenrm j
+......\_tenrm p
+......\_tenrm g
+......\glue(\spaceskip) 1.88 plus 0.94 minus 0.62666
+...\glue 8.0
+...\vbox(0.0+14.40254)x94.60541, direction TLT
+....\glue 5.69054
+....\glue(\parskip) 0.0
+....\hbox(6.552+2.16)x94.60541, glue set 7.32701fil, direction TLT
+.....\localpar
+......\localinterlinepenalty=0
+......\localbrokenpenalty=0
+......\localleftbox=null
+......\localrightbox=null
+.....\vbox(0.0+0.0)x0.0, glue set 11.19995fil, direction TLT
+......\kern-11.19995
+......\pdfdest name{ref:pic-rhinophyma-24918-98-2x-he-1} xyz
+......\glue 0.0 plus 1.0fil minus 1.0fil
+.....\write1{\_bslash \_csstring \_Xlabel {pic-rhinophyma-24918-98-2x-he-1}{6}}
+
+.....\_tenbf F
+.....\kern-0.08 (font)
+.....\_tenbf i
+.....\kern-0.108 (font)
+.....\_tenbf g
+.....\discretionary (penalty 50) []
+.....\_tenbf u
+.....\_tenbf r
+.....\kern-0.064 (font)
+.....\_tenbf e
+.....\penalty 10000
+.....\glue(\spaceskip) 2.66638
+.....\_tenbf 6
+.....\kern4.0
+.....\_tenrm R
+.....\_tenrm h
+.....\_tenrm i
+.....\_tenrm n
+.....\kern-0.016 (font)
+.....\_tenrm o
+.....\kern-0.056 (font)
+.....\_tenrm p
+.....\kern-0.016 (font)
+.....\_tenrm h
+.....\kern-0.188 (font)
+.....\_tenrm y
+.....\kern0.056 (font)
+.....\_tenrm m
+.....\_tenrm a
+.....\penalty 10000
+.....\glue(\parfillskip) 0.0 plus 1.0fil
+.....\glue(\rightskip) 0.0 plus 16.0
+.\penalty 10000
+.\glue 5.69054 plus 5.69054 minus 2.84526
+.\penalty 100
+.\vbox(91.881+4.84526)x383.17856, direction TLT
+..\savepos
+..\write1{\_bslash \_csstring \_Xpos {pdftarget:kt:montgomery}{\_the \_pdflastx
+pos \ETC.}
+..\vbox(91.881+4.84526)x383.17856, direction TLT
+...\hbox(91.881+4.84526)x383.17856, direction TLT
+....\kern2.0
+....\vbox(0.0+0.0)x0.0, glue set - 2.84526fil, direction TLT
+.....\kern2.84526
+.....\pdfliteral origin{q 0.850 w 0 0 0 .05 k 0 0 0 .2 K 0 -1.993 m 377.762 -1.
+993 l 378.862 \ETC.}
+.....\glue 0.0 plus 1.0fil minus 1.0fil
+....\hbox(91.881+4.84526)x379.17856, direction TLT
+.....\kern5.69054
+.....\vbox(87.03574+0.0)x367.79749, direction TLT
+......\vbox(0.0+0.0)x0.0, glue set 11.19995fil, direction TLT
+.......\kern-11.19995
+.......\pdfdest name{ref:kt:montgomery} xyz
+.......\glue 0.0 plus 1.0fil minus 1.0fil
+......\write1{\_bslash \_csstring \_Xlabel {kt:montgomery}{8}}
+......\glue(\parskip) 0.0
+......\hbox(7.09+2.91)x363.04059, glue set 233.16002fil, direction TLT
+.......\localpar
+........\localinterlinepenalty=0
+........\localbrokenpenalty=0
+........\localleftbox=null
+........\localrightbox=null
+.......\hbox(0.0+0.0)x0.0, direction TLT
+.......\rule(7.09+2.91)x0.0
+.......\_tenbf D
+.......\glue 0.28453
+.......\pdfstartlink(7.19995+2.40002)x* attr{/Border [0 0 0]} action goto name{
+ref:kt:montgomery}
+.......\_tenbf 8
+.......\pdfendlink
+.......\_tenbf .
+.......\glue(\spaceskip) 2.51733 plus 2.832 minus 0.20978
+.......\_tenbf M
+.......\kern-0.108 (font)
+.......\_tenbf o
+.......\kern-0.056 (font)
+.......\_tenbf n
+.......\kern-0.14 (font)
+.......\_tenbf t
+.......\discretionary (penalty 50) [] []
+.......\_tenbf g
+.......\kern-0.084 (font)
+.......\_tenbf o
+.......\kern-0.056 (font)
+.......\_tenbf m
+.......\kern-0.004 (font)
+.......\_tenbf e
+.......\_tenbf r
+.......\kern0.104 (font)
+.......\_tenbf y
+.......\glue(\spaceskip) 1.704 plus 0.944 minus 0.62933
+.......\_tenbf t
+.......\_tenbf u
+.......\discretionary (penalty 50) [] []
+.......\_tenbf b
+.......\_tenbf e
+.......\_tenbf r
+.......\discretionary (penalty 50) [] []
+.......\_tenbf c
+.......\kern-0.08 (font)
+.......\_tenbf l
+.......\_tenbf e
+.......\glue(\spaceskip) 1.888 plus 0.944 minus 0.62933
+.......\_tenit (
+.......\_tenit F
+.......\_tenit i
+.......\kern-0.032 (font)
+.......\_tenit g
+.......\_tenit .
+.......\glue(\spaceskip) 2.02667 plus 2.27998 minus 0.16888
+.......\pdfstartlink(7.19995+2.40002)x* attr{/Border [0 0 0]} action goto name{
+ref:pic-hypertrofie-montgomeryho-zlazek-areola-mammae-mdgk-9121-2013-\ETC.}
+.......\_tenit 7
+.......\pdfendlink
+.......\_tenit )
+.......\penalty 10000
+.......\glue(\parfillskip) 0.0 plus 1.0fil
+.......\glue(\rightskip) 0.0
+......\glue 2.5 plus 0.83328 minus 0.83328
+......\glue 1.42262
+......\glue(\parskip) 0.0
+......\glue(\baselineskip) 0.0
+......\hbox(7.09+2.91)x367.79749, glue set 8.45274fil, direction TLT
+.......\localpar
+........\localinterlinepenalty=0
+........\localbrokenpenalty=0
+........\localleftbox=null
+........\localrightbox=null
+.......\hbox(0.0+0.0)x0.0, direction TLT
+.......\hbox(7.09+2.91)x359.34474, direction TLT []
+.......\penalty 10000
+.......\glue(\parfillskip) 0.0 plus 1.0fil
+.......\glue(\rightskip) 0.0
+......\glue 1.0 plus 1.0 minus 0.5
+......\glue 1.42262
+......\glue(\parskip) 0.0
+......\glue(\baselineskip) 0.0
+......\hbox(7.09+2.91)x367.79749, glue set 8.45274fil, direction TLT
+.......\localpar
+........\localinterlinepenalty=0
+........\localbrokenpenalty=0
+........\localleftbox=null
+........\localrightbox=null
+.......\hbox(0.0+0.0)x0.0, direction TLT
+.......\hbox(7.09+2.91)x359.34474, direction TLT []
+.......\penalty 10000
+.......\glue(\parfillskip) 0.0 plus 1.0fil
+.......\glue(\rightskip) 0.0
+......\glue 1.0 plus 1.0 minus 0.5
+......\glue 1.42262
+......\glue(\parskip) 0.0
+......\glue(\baselineskip) 0.0
+......\hbox(7.09+2.91)x367.79749, glue set 8.45274fil, direction TLT
+.......\localpar
+........\localinterlinepenalty=0
+........\localbrokenpenalty=0
+........\localleftbox=null
+........\localrightbox=null
+.......\hbox(0.0+0.0)x0.0, direction TLT
+.......\hbox(7.09+2.91)x359.34474, direction TLT []
+.......\penalty 10000
+.......\glue(\parfillskip) 0.0 plus 1.0fil
+.......\glue(\rightskip) 0.0
+......\glue 1.0 plus 1.0 minus 0.5
+......\glue 1.42262
+......\glue(\parskip) 0.0
+......\glue(\baselineskip) 0.0
+......\hbox(7.09+2.91)x367.79749, glue set 8.45274fil, direction TLT
+.......\localpar
+........\localinterlinepenalty=0
+........\localbrokenpenalty=0
+........\localleftbox=null
+........\localrightbox=null
+.......\hbox(0.0+0.0)x0.0, direction TLT
+.......\hbox(7.09+2.91)x359.34474, direction TLT []
+.......\penalty 10000
+.......\glue(\parfillskip) 0.0 plus 1.0fil
+.......\glue(\rightskip) 0.0
+......\glue 1.0 plus 1.0 minus 0.5
+......\glue 1.42262
+......\glue(\parskip) 0.0
+......\glue(\baselineskip) 0.0
+......\hbox(7.09+2.91)x367.79749, glue set 8.45274fil, direction TLT
+.......\localpar
+........\localinterlinepenalty=0
+........\localbrokenpenalty=0
+........\localleftbox=null
+........\localrightbox=null
+.......\hbox(0.0+0.0)x0.0, direction TLT
+.......\hbox(7.09+2.91)x359.34474, direction TLT []
+.......\penalty 10000
+.......\glue(\parfillskip) 0.0 plus 1.0fil
+.......\glue(\rightskip) 0.0
+......\glue 1.0 plus 1.0 minus 0.5
+......\glue 1.42262
+......\glue(\parskip) 0.0
+......\glue(\baselineskip) 0.0
+......\hbox(7.09+2.91)x367.79749, glue set 8.45274fil, direction TLT
+.......\localpar
+........\localinterlinepenalty=0
+........\localbrokenpenalty=0
+........\localleftbox=null
+........\localrightbox=null
+.......\hbox(0.0+0.0)x0.0, direction TLT
+.......\hbox(7.09+2.91)x359.34474, direction TLT []
+.......\penalty 10000
+.......\glue(\parfillskip) 0.0 plus 1.0fil
+.......\glue(\rightskip) 0.0
+......\glue 1.0 plus 1.0 minus 0.5
+....\kern2.0
+..\savepos
+..\write1{\_bslash \_csstring \_Xpos {kt:montgomery:endins}{\_the \_pdflastxpos
+ \ETC.}
+.\penalty 10000
+.\glue 5.69054 plus 5.69054 minus 2.84526
+.\penalty 100
+.\vbox(0.0+107.2027)x386.42165, direction TLT
+..\hbox(0.0+107.2027)x386.42165, direction TLT
+...\vbox(0.0+107.2027)x245.97176, direction TLT
+....\glue 0.0
+....\hbox(107.2027+0.0)x245.97176, direction TLT
+.....\rule(107.2027+*)x245.97176
+.....\hbox(6.636+2.16)x0.0, glue set - 360.08395fil, shifted -4.444, direction T
+LT
+......\glue 0.0 plus 1.0fil minus 1.0fil
+......\_tenrm o
+......\kern-0.048 (font)
+......\_tenrm b
+......\kern-0.024 (font)
+......\_tenrm r
+......\_tenrm a
+......\_tenrm z
+......\_tenrm k
+......\_tenrm y
+......\kern-0.16 (font)
+......\_tenrm /
+......\kern0.16 (font)
+......\_tenrm h
+......\kern-0.188 (font)
+......\_tenrm y
+......\_tenrm p
+......\_tenrm e
+......\_tenrm r
+......\_tenrm t
+......\_tenrm r
+......\kern-0.076 (font)
+......\_tenrm o
+......\kern-0.092 (font)
+......\_tenrm ﬁ
+......\_tenrm e
+......\discretionary (penalty 50) [] []
+......\_tenrm m
+......\kern-0.016 (font)
+......\_tenrm o
+......\kern-0.024 (font)
+......\_tenrm n
+......\kern-0.056 (font)
+......\_tenrm t
+......\kern-0.136 (font)
+......\_tenrm g
+......\kern-0.096 (font)
+......\_tenrm o
+......\kern-0.024 (font)
+......\_tenrm m
+......\kern-0.016 (font)
+......\_tenrm e
+......\_tenrm r
+......\kern0.088 (font)
+......\_tenrm y
+......\kern-0.072 (font)
+......\_tenrm h
+......\kern-0.016 (font)
+......\_tenrm o
+......\discretionary (penalty 50) [] []
+......\_tenrm z
+......\_tenrm l
+......\kern0.016 (font)
+......\_tenrm a
+......\_tenrm z
+......\kern-0.024 (font)
+......\_tenrm e
+......\kern-0.072 (font)
+......\_tenrm k
+......\discretionary (penalty 50) [] []
+......\_tenrm a
+......\_tenrm r
+......\kern-0.076 (font)
+......\_tenrm e
+......\kern0.072 (font)
+......\_tenrm o
+......\kern-0.108 (font)
+......\_tenrm l
+......\kern0.016 (font)
+......\_tenrm a
+......\discretionary (penalty 50) [] []
+......\_tenrm m
+......\_tenrm a
+......\_tenrm m
+......\_tenrm m
+......\_tenrm a
+......\kern-0.02 (font)
+......\_tenrm e
+......\discretionary (penalty 50) [] []
+......\_tenrm m
+......\kern-0.016 (font)
+......\_tenrm d
+......\kern-0.056 (font)
+......\_tenrm g
+......\kern-0.016 (font)
+......\_tenrm k
+......\discretionary (penalty 50) [] []
+......\_tenrm 9
+......\_tenrm 1
+......\_tenrm 2
+......\_tenrm 1
+......\discretionary (penalty 50) [] []
+......\_tenrm 2
+......\_tenrm 0
+......\_tenrm 1
+......\_tenrm 3
+......\discretionary (penalty 50) [] []
+......\_tenrm 6
+......\_tenrm 0
+......\_tenrm x
+......\discretionary (penalty 50) [] []
+......\_tenrm h
+......\kern-0.016 (font)
+......\_tenrm e
+......\kern-0.056 (font)
+......\_tenrm .
+......\kern-0.172 (font)
+......\_tenrm j
+......\_tenrm p
+......\_tenrm g
+......\glue(\spaceskip) 1.88 plus 0.94 minus 0.62666
+...\glue 8.0
+...\vbox(0.0+34.40254)x132.44989, direction TLT
+....\glue 5.69054
+....\glue(\parskip) 0.0
+....\hbox(6.552+2.16)x132.44989, glue set 1.81706, direction TLT
+.....\localpar
+......\localinterlinepenalty=0
+......\localbrokenpenalty=0
+......\localleftbox=null
+......\localrightbox=null
+.....\vbox(0.0+0.0)x0.0, glue set 11.19995fil, direction TLT
+......\kern-11.19995
+......\pdfdest name{ref:pic-hypertrofie-montgomeryho-zlazek-areola-mammae-mdgk-
+9121-2013-\ETC.} xyz
+......\glue 0.0 plus 1.0fil minus 1.0fil
+.....\write1{\_bslash \_csstring \_Xlabel {pic-hypertrofie-montgomeryho-zlazek-
+are\ETC.}
+.....\_tenbf F
+.....\kern-0.08 (font)
+.....\_tenbf i
+.....\kern-0.108 (font)
+.....\_tenbf g
+.....\discretionary (penalty 50) []
+.....\_tenbf u
+.....\_tenbf r
+.....\kern-0.064 (font)
+.....\_tenbf e
+.....\penalty 10000
+.....\glue(\spaceskip) 2.66638
+.....\_tenbf 7
+.....\kern4.0
+.....\_tenrm A
+.....\_tenrm r
+.....\kern-0.076 (font)
+.....\_tenrm e
+.....\kern0.072 (font)
+.....\_tenrm o
+.....\kern-0.108 (font)
+.....\_tenrm l
+.....\kern0.016 (font)
+.....\_tenrm a
+.....\glue(\spaceskip) 2.66638
+.....\_tenrm m
+.....\_tenrm a
+.....\_tenrm m
+.....\discretionary (penalty 50) []
+.....\_tenrm m
+.....\_tenrm a
+.....\kern-0.02 (font)
+.....\_tenrm e
+.....\kern-0.056 (font)
+.....\_tenrm ,
+.....\glue(\rightskip) 0.0 plus 16.0
+....\penalty 20000
+....\glue(\baselineskip) 1.168
+....\hbox(6.672+2.16)x132.44989, glue set 0.94856, direction TLT
+.....\_tenrm h
+.....\kern-0.188 (font)
+.....\_tenrm y
+.....\discretionary (penalty 50) []
+.....\_tenrm p
+.....\_tenrm e
+.....\_tenrm r
+.....\discretionary (penalty 50) []
+.....\_tenrm t
+.....\_tenrm r
+.....\kern-0.076 (font)
+.....\_tenrm o
+.....\discretionary (penalty 50) [] []
+.....\_tenrm p
+.....\kern-0.016 (font)
+.....\_tenrm h
+.....\kern-0.188 (font)
+.....\_tenrm y
+.....\glue(\spaceskip) 2.53038
+.....\_tenrm o
+.....\kern-0.092 (font)
+.....\_tenrm f
+.....\glue(\spaceskip) 2.58638
+.....\_tenrm M
+.....\kern-0.092 (font)
+.....\_tenrm o
+.....\kern-0.024 (font)
+.....\_tenrm n
+.....\kern-0.056 (font)
+.....\_tenrm t
+.....\discretionary (penalty 50) [] []
+.....\_tenrm g
+.....\kern-0.096 (font)
+.....\_tenrm o
+.....\kern-0.024 (font)
+.....\_tenrm m
+.....\kern-0.016 (font)
+.....\_tenrm e
+.....\_tenrm r
+.....\kern0.088 (font)
+.....\_tenrm y
+.....\_tenrm ’
+.....\kern-0.72 (font)
+.....\_tenrm s
+.....\glue(\rightskip) 0.0 plus 16.0
+....\penalty 20000
+....\glue(\baselineskip) 1.288
+....\hbox(6.552+2.16)x132.44989, glue set 106.97789fil, direction TLT
+.....\_tenrm g
+.....\kern-0.056 (font)
+.....\_tenrm l
+.....\kern0.016 (font)
+.....\_tenrm a
+.....\_tenrm n
+.....\kern-0.016 (font)
+.....\_tenrm d
+.....\_tenrm s
+.....\penalty 10000
+.....\glue(\parfillskip) 0.0 plus 1.0fil
+.....\glue(\rightskip) 0.0 plus 16.0
+.\penalty 10000
+.\glue 5.69054 plus 5.69054 minus 2.84526
+.\kern0.0
+.\glue 0.0
+
+ [6]
+(././dgcards/tex/nevus_sebaceus.tex
+XMLFILE: ./dgcards/nevus_sebaceus.xml
+INBOX: nevusseb-inb.png
+VYSKAOBRAZKU: 178.43925pt
+PREDCHOZIVYSKY: 0.0pt
+XX: 275.84811pt~~ YY: 6.99997pt~~ BXW: 91.94937pt
+\tmpdima=\dimen321
+) (././dgcards/tex/folliculosebaceous_hamartoma.tex
+XMLFILE: ./dgcards/folliculosebaceous_hamartoma.xml
+WARNING l.12: label [pic-hamartoma-folliculoseb-11206-97-he-1,25x] unknown. Try
+ to TeX me again.
+)
+WARNING l.55: label [pigmented_apo_ham_vulva] unknown. Try to TeX me again.
+WARNING l.56: label [apocrine_nevus] unknown. Try to TeX me again.
+(././dgcards/tex/apocrine_nevus.tex
+XMLFILE: ./dgcards/apocrine_nevus.xml
+WARNING l.12: label [pic-apokrnevus-prehled] unknown. Try to TeX me again.
+)
+WARNING l.60: label [syringofibroadenoma_ecc] unknown. Try to TeX me again.
+WARNING l.61: label [ecc_ang_ham] unknown. Try to TeX me again.
+WARNING l.62: label [ecc_nevus] unknown. Try to TeX me again.
+(././dgcards/tex/syringofibroadenoma_ecc.tex
+XMLFILE: ./dgcards/syringofibroadenoma_ecc.xml
+WARNING l.15: label [pic-syringofibroadenom-sirotkova-mou-928-06-40x-he] unknow
+n. Try to TeX me again.
+INBOX: syringofibroadenom-inb.png
+VYSKAOBRAZKU: 108.42302pt
+PREDCHOZIVYSKY: 0.0pt
+XX: 257.45712pt~~ YY: 6.99997pt~~ BXW: 110.34036pt
+) (././dgcards/tex/ecc_ang_ham.tex
+XMLFILE: ./dgcards/ecc_ang_ham.xml
+) (././dgcards/tex/ecc_nevus.tex
+XMLFILE: ./dgcards/ecc_nevus.xml
+)
+WARNING l.68: label [supranum_breast] unknown. Try to TeX me again.
+[7
+&QPAGENO: 7 - SEBFOLL
+&NEXTQ: nevus_sebaceus Dnastrane: 8
+&NEXTQ: folliculosebaceous_hamartoma Dnastrane: 8
+&QPAGENO: 7 - SWEATHAM
+&NEXTQ: APOHAM MIRInastranu: 7
+&NEXTQ: ECCHAM MIRInastranu: 7
+&NEXTQ: MAMMAM MIRInastranu: 8
+&QPAGENO: 7 - APOHAM
+&NEXTQ: nevus_sebaceus Dnastrane: 8
+&NEXTQ: APONEVUS MIRInastranu: 7
+&QPAGENO: 7 - APONEVUS
+&WARNING: label [pigmented_apo_ham_vulva] is not defined (no \labelfor it in th
+e previous run)
+&NEXTQ: pigmented_apo_ham_vulva Dnastrane: ?
+&WARNING: label [apocrine_nevus] is not defined (no \labelfor it in the previou
+s run)
+&NEXTQ: apocrine_nevus Dnastrane: ?
+&QPAGENO: 7 - ECCHAM
+&WARNING: label [syringofibroadenoma_ecc] is not defined (no \labelfor it in th
+e previous run)
+&NEXTQ: syringofibroadenoma_ecc Dnastrane: ?
+&WARNING: label [ecc_ang_ham] is not defined (no \labelfor it in the previous r
+un)
+&NEXTQ: ecc_ang_ham Dnastrane: ?
+&WARNING: label [ecc_nevus] is not defined (no \labelfor it in the previous run
+)
+&NEXTQ: ecc_nevus Dnastrane: ?
+]
+WARNING l.69: label [supranumerary_nipple] unknown. Try to TeX me again.
+(././dgcards/tex/supranum_breast.tex
+XMLFILE: ./dgcards/supranum_breast.xml
+INBOX: mamaacc1.png
+VYSKAOBRAZKU: 128.47153pt
+PREDCHOZIVYSKY: 0.0pt
+XX: 220.68074pt~~ YY: 6.99997pt~~ BXW: 147.11674pt
+) (././dgcards/tex/supranumerary_nipple.tex
+XMLFILE: ./dgcards/supranumerary_nipple.xml
+WARNING l.12: label [pic-mamilla-acc-14791-03-20x-he] unknown. Try to TeX me ag
+ain.
+)) [8
+&QPAGENO: 8 - MAMMAM
+&WARNING: label [supranum_breast] is not defined (no \labelfor it in the previo
+us run)
+&NEXTQ: supranum_breast Dnastrane: ?
+&WARNING: label [supranumerary_nipple] is not defined (no \labelfor it in the p
+revious run)
+&NEXTQ: supranumerary_nipple Dnastrane: ?
+]
+WARNING l.60: Try to rerun, klic.ref file was changed.
+\_Xpage{9}{9}
+[9
+\_Xlabel{pic-hamartoma-folliculoseb-11206-97-he-1,25x}{10}
+\_Xpos{pdftarget:kt:apocrine_nevus}{2797019}{25473014}
+\_Xlabel{kt:apocrine_nevus}{12}
+\_Xpos{kt:apocrine_nevus:endins}{2797019}{19132782}
+]
+\_Xpage{10}{10}
+[10
+\_Xlabel{pic-apokrnevus-prehled}{11}
+\_Xpos{pdftarget:kt:syringofibroadenoma_ecc}{2237615}{15445799}
+\_Xlabel{kt:syringofibroadenoma_ecc}{13}
+\_Xpos{itx:kt:syringofibroadenoma_ecc:1}{4052342}{13749997}
+\_Xpos{itx:kt:syringofibroadenoma_ecc:2}{4052342}{12935868}
+\_Xpos{itx:kt:syringofibroadenoma_ecc:3}{4052342}{12121739}
+\_Xpos{itx:kt:syringofibroadenoma_ecc:4}{4052342}{11307610}
+\_Xpos{itx:kt:syringofibroadenoma_ecc:5}{4052342}{9821737}
+\_Xpos{itx:kt:syringofibroadenoma_ecc:6}{4454082}{9821737}
+\_Xpos{itx:kt:syringofibroadenoma_ecc:8}{4454082}{8506913}
+\_Xpos{itx:kt:syringofibroadenoma_ecc:10}{4454082}{7692784}
+\_Xpos{kt:syringofibroadenoma_ecc:endins}{2237615}{7046779}
+]
+\_Xpage{11}{11}
+[11
+\_Xlabel{pic-syringofibroadenom-sirotkova-mou-928-06-40x-he}{12}
+\_Xpos{pdftarget:kt:ecc_ang_ham}{2797019}{30639054}
+\_Xlabel{kt:ecc_ang_ham}{14}
+\_Xpos{kt:ecc_ang_ham:endins}{2797019}{26742389}
+\_Xpos{pdftarget:kt:ecc_nevus}{2797019}{26369454}
+\_Xlabel{kt:ecc_nevus}{15}
+\_Xpos{kt:ecc_nevus:endins}{2797019}{22472789}
+\_Xpos{pdftarget:kt:supranum_breast}{2797019}{22099854}
+\_Xlabel{kt:supranum_breast}{16}
+\_Xpos{itx:kt:supranum_breast:1}{4611746}{20405232}
+\_Xpos{itx:kt:supranum_breast:2}{4611746}{19591103}
+\_Xpos{itx:kt:supranum_breast:3}{4611746}{18776974}
+\_Xpos{itx:kt:supranum_breast:4}{4611746}{17962845}
+\_Xpos{itx:kt:supranum_breast:5}{4611746}{17148716}
+\_Xpos{itx:kt:supranum_breast:6}{5013486}{16400123}
+\_Xpos{itx:kt:supranum_breast:8}{5013486}{15585994}
+\_Xpos{itx:kt:supranum_breast:10}{5013486}{14771865}
+\_Xpos{itx:kt:supranum_breast:12}{5013486}{13957736}
+\_Xpos{itx:kt:supranum_breast:14}{5013486}{13143607}
+\_Xpos{kt:supranum_breast:endins}{2797019}{12487902}
+]
+\_Xpage{12}{12}
+[12
+\_Xpos{pdftarget:kt:supranumerary_nipple}{2237615}{39158276}
+\_Xlabel{kt:supranumerary_nipple}{17}
+\_Xpos{kt:supranumerary_nipple:endins}{2237615}{29746471}
+\_Xlabel{pic-mamilla-acc-14791-03-20x-he}{13}
+])</usr/share/texlive/texmf-dist/fonts/opentype/sorkin/merriweather/Merriweather
+-Italic.otf></usr/share/texlive/texmf-dist/fonts/opentype/sorkin/merriweather/Me
+rriweather-Bold.otf></usr/share/texlive/texmf-dist/fonts/opentype/sorkin/merriwe
+ather/Merriweather-Regular.otf></usr/share/texlive/texmf-dist/fonts/type1/public
+/amsfonts/cm/cmmi8.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfont
+s/cm/cmsy8.pfb>
+Output written on klic.pdf (12 pages, 66477 bytes).
+
+PDF statistics: 226 PDF objects out of 1000 (max. 8388607)
+ 165 compressed objects within 2 object streams
+ 54 named destinations out of 1000 (max. 131072)
+ 1 words of extra memory for PDF output out of 10000 (max. 100000000)
+
