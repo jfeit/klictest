@@ -1,0 +1,185 @@
+%% klic.tex -- dichotomous/multiple-choice identification key for OpTeX
+%% usage: \input klic
+
+%% ---- defaults (your own definitions, loaded before/after, win) ----
+\colordef\LightCyan{.05\Cyan}
+\def\setlightcyanoval{%
+   \ovalparams={\roundness=0pt \fcolor=\LightCyan \lcolor=\LightCyan
+      \lwidth=1pt \shadow=N \overlapmargins=N
+      \hhkern=1mm \vvkern=0.1mm}}
+\ifx\questionpage\undefined \def\questionpage{}\fi % printed before the dots
+\def\zlomtext{}                                    % set by \klicsel
+
+%% ---- registers ----
+\newdimen\labw          \labw=2.7em   % width of "12 a"
+\newdimen\skok          \skok=1.8em   % room for the target number
+\newdimen\sirkatextu                  % computed
+\newcount\cislootazky                 % question (klicitem) number
+\newcount\cislovolby                  % choice number inside the question
+\newcount\pocetvoleb                  % total choices of the question
+\newcount\volbybreak \newcount\klictmp \newcount\klictmpdif
+\newcount\klicseq                     % running number of all klicsel's
+
+%% ---- remember page and vertical position of each klicsel ----
+\openref
+\refdecl{\def\Xklicpos#1#2#3#4{\expandafter\xdef\csname klf:#1\endcsname{#4}\expandafter\xdef\csname klp:#1\endcsname{#2}\expandafter\xdef\csname kly:#1\endcsname{#3}}}
+
+\def\klicsavepos{\pdfsavepos
+  \edef\tmp{\noexpand\csname _wref\noexpand\endcsname\noexpand\Xklicpos
+     {{\the\klicseq}{\noexpand\the\noexpand\gpageno}{\noexpand\the\noexpand\pdflastypos}{\noexpand\folio}}}%
+  \tmp}
+
+%% \ifklicnum: should the question number be printed?
+\newif\ifklicnum
+\def\klictestbreak{%
+  \klicnumfalse
+  \ifnum\cislovolby=1 \klicnumtrue \fi
+  \ifnum\volbybreak=1 \klicnumtrue \fi   % previous \klicsel was last on its page
+  \edef\klicprev{\the\numexpr\klicseq-1\relax}%
+  \ifcsname kly:\klicprev\endcsname \ifcsname kly:\the\klicseq\endcsname
+     % same page, but higher than the previous one => new column
+     \ifnum\csname klp:\the\klicseq\endcsname=\csname klp:\klicprev\endcsname\relax
+       \ifnum\csname kly:\the\klicseq\endcsname>\csname kly:\klicprev\endcsname\relax
+         \klicnumtrue \fi\fi
+  \fi\fi
+  \ifklicnum \def\volbylab{\the\cislootazky}%
+  \else      \def\volbylab{\hphantom{\the\cislootazky}}%
+  \fi
+}
+
+%% ---- \zlomtext: does the next \klicsel lie on a later page? ----
+%% data of the previous run; \volbybreak is the message for the next \klicsel
+\def\klicsetzlom{%
+  \def\zlomtext{}\global\volbybreak=0
+  \edef\klicnext{\the\numexpr\klicseq+1\relax}%
+  \ifcsname klp:\klicnext\endcsname \ifcsname klp:\the\klicseq\endcsname
+    \klictmpdif=\numexpr\csname klp:\klicnext\endcsname-\csname klp:\the\klicseq\endcsname\relax
+    \ifnum\klictmpdif>0
+      \global\volbybreak=1
+     \ifnum\cislovolby<\pocetvoleb % only a block split by the page break
+      \edef\nextlabelpage{\csname klf:\klicnext\endcsname}%
+      \ifnum\klictmpdif=1
+        \def\zlomtext{\unskip\puttext -15mm 0pt {\vbox to 0pt{\vskip 2mm\leavevmode
+           \typosize[5/]\it Continues on the next page\vss}}}%
+      \else
+        \def\zlomtext{\unskip\puttext -15mm 0pt {\vbox to 0pt{\vskip 2mm\leavevmode
+           \typosize[5/]\it Continues on page \nextlabelpage\vss}}}%
+      \fi
+     \fi
+    \fi
+  \fi\fi
+}
+
+%% ---- information for the log file (read by an external sorting script) ----
+%% All lines are \write's executed at shipout, inside the first row of the
+%% block, so \pageno is the page where the row really is and the order of
+%% the lines is the order in the document.
+%%   &QPAGENO: <page> - <klicitem label>
+%%   &NEXTQ: <target> MIRInastranu: <page of the target question>   (\klicsel)
+%%   &NEXTQ: <target> Dnastrane: <page of the diagnosis description> (\klictarget)
+%% pages are taken from the .ref file, i.e. from the previous run ("?" at first)
+\def\klicsecond#1#2{#2}
+\def\klicemitpage{\edef\klicwtmp{\noexpand\write16{\string&QPAGENO: \noexpand\the\pageno\space - \klab}}\klicwtmp}
+\def\klicemitnext{%
+  \ifcsname _pgref:\klicqtarget\endcsname
+     \edef\klicpg{\expandafter\expandafter\expandafter\klicsecond\csname _pgref:\klicqtarget\endcsname}%
+  \else \def\klicpg{?}\fi
+  \edef\klicwtmp{\noexpand\write16{\string&NEXTQ: \klicqtarget\space\klicqtype: \klicpg}}\klicwtmp}
+\def\klab{}\def\klicqtarget{}\def\klicqtype{}
+
+%% ---- \klicitem{label}{title (not printed)}{number} ----
+\def\klicpending{}
+\def\klicitem#1#2#3{\par
+  \gdef\klab{#1}\gdef\klicpending{#1}% the label is set inside the first klicsel,
+  \xdef\klicpendingnum{#3}% so it lands on the same page as that line
+}
+\def\klicsetlabel{%
+  \ifx\klicpending\empty \else
+     \label[\klicpending]\wlabel{\klicpendingnum}%
+     \klicemitpage
+     \gdef\klicpending{}%
+  \fi
+}
+
+%% ---- common row: \klicrow{item}{choice}{total}{text part}{reference part} ----
+\def\klicrow#1#2#3#4#5{\par
+  \cislootazky=#1 \cislovolby=#2 \pocetvoleb=#3
+  \global\advance\klicseq by1
+  \klictestbreak \klicsetzlom
+  \begingroup
+    \lineskiplimit=\maxdimen \lineskip=1pt % constant gap between ovals
+    \setlightcyanoval
+    \inoval{\hbox{%
+      % here \hsize is already reduced by the padding of the oval
+      \sirkatextu=\dimexpr\hsize-\labw-\skok\relax
+      \vtop{\hsize=\labw \noindent\strut\klicsetlabel\klicsavepos\klicemitnext
+         \bf\volbylab\kern.5mm\csname _athe\endcsname\cislovolby}%
+      \vtop{\hsize=\sirkatextu \noindent\strut\rm #4~\questionpage
+         $\dotfill$\kern1mm\rlap{\bf\strut\zlomtext #5}\strut}%
+      \vtop{\hbox to\skok{\hfil}}%
+    }}%
+  \endgroup
+  \klicpenalty
+}
+
+%% ---- \klicsel{target}{text}{item no.}{choice no.}{number of choices} ----
+\def\klicsel#1#2#3#4#5{\def\klicqtarget{#1}\def\klicqtype{MIRInastranu}\klicrow{#3}{#4}{#5}{#2}{\ref[#1]}}
+
+%% ---- \klictarget{target}{diagnosis}{description}{item}{choice}{total} ----
+%% prints   description: Diagnosis ...... D<n>
+%% <target> (lower case, as in klicclaude.xml) gets a number <n> when first met
+%% (or from \klicnumdef{target}{n}); the file D<n>.tex is input by
+%% \klicdescriptions, which also creates the label kt:<target>.
+\newcount\klictargetcount
+\ifx\mezirka\undefined   \def\mezirka{\hskip.6em}\fi
+\ifx\minispace\undefined \def\minispace{\kern.1em}\fi
+\def\klicnumdef#1#2{\expandafter\xdef\csname kltn:#1\endcsname{#2}%
+   \expandafter\xdef\csname kltt:#2\endcsname{#1}%
+   \ifnum#2>\klictargetcount \global\klictargetcount=#2 \fi}
+\def\klictarget#1#2#3#4#5#6{%
+  \def\klicqtarget{#1}\def\klicqtype{Dnastrane}%
+  \klicrow{#4}{#5}{#6}%
+    {#3:\unskip\nobreak\hfil\penalty71\mezirka\hbox{}\nobreak\hbox{\strut\bf #2}}%
+    {D\minispace\ref[#1]}% label #1 is set by the description file:
+}                         % \incr\dgcount \label[#1]\wlabel{\number\dgcount}
+
+%% ---- \klicdescriptions: put at the place where the descriptions belong ----
+%% inputs D1.tex, D2.tex, ... (name given by \klicdescfile) after a heading
+\def\klicdescfile#1{D#1}                       % file name without .tex
+\def\klicdescheading#1{\bigskip\noindent{\bf D\minispace#1}\par\nobreak\smallskip}
+\newcount\klictmpn
+\def\klicdescriptions{%
+  \klictmpn=0
+  \loop \ifnum\klictmpn<\klictargetcount
+     \advance\klictmpn by1
+     \klicdescheading{\the\klictmpn}%
+     \ifcsname kltt:\the\klictmpn\endcsname
+        \label[kt:\csname kltt:\the\klictmpn\endcsname]\wlabel{\the\klictmpn}%
+     \fi
+     \openin0=\klicdescfile{\the\klictmpn}.tex
+     \ifeof0 \message{!!! missing \klicdescfile{\the\klictmpn}.tex}%
+        {\it (description missing)}\par
+     \else \closein0 \input \klicdescfile{\the\klictmpn}.tex \relax \par
+     \fi
+  \repeat
+}
+
+%% ---- page breaking ----
+% after the last choice: good place to break
+% after choice k of n:   allowed only if n>3 and 2 <= k <= n-2
+\def\klicpenalty{%
+  \ifnum\cislovolby=\pocetvoleb
+     \penalty-200 \medskip
+  \else
+     \count255=10000
+     \ifnum\pocetvoleb>3
+       \ifnum\cislovolby>1
+         \ifnum\cislovolby<\numexpr\pocetvoleb-1\relax
+           \count255=100
+         \fi
+       \fi
+     \fi
+     \penalty\count255
+  \fi
+}
+\endinput

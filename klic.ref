@@ -1,0 +1,5 @@
+%% OpTeX <1.18 May 2025> - REF file
+\Xrefversion{6}
+% \refdecl:
+\def\Xklicpos#1#2#3#4{\expandafter\xdef\csname klf:#1\endcsname{#4}\expandafter\xdef\csname klp:#1\endcsname{#2}\expandafter\xdef\csname kly:#1\endcsname{#3}}
+\_Xpage{1}{1}

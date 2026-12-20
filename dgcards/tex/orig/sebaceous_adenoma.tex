@@ -1,0 +1,33 @@
+\topinsert
+\wterm{XMLFILE: ./dgcards/sebaceous_adenoma.xml}
+\def\bnlabel{kt:sebaceous_adenoma}
+\setpos[pdftarget:\bnlabel]
+\newcount\labnum\labnum=1
+\setgreyoval\inoval{\vbox{%
+\newdimen\predchozivysky\predchozivysky=0pt\relax
+\setboxheight=0pt\relax
+\newdimen\setboxwidth\setboxwidth=0.25\hsize
+\newdimen\setboxhsize\setboxhsize=\hsize\advance\setboxhsize by-\setboxwidth\advance\setboxhsize by-3.5em\relax
+\zjistisetboxheighti{fe-seb-aden-7846-00-he-40x.jpg}
+\newcount\inboxpicturesnum\inboxpicturesnum=1
+\incr\dgcount
+\label[kt:sebaceous_adenoma]\wlabel{\number\dgcount}
+\name{D\minispace\ref[sebaceous_adenoma]. Sebaceous adenoma {\rm\it (Fig. \ref[pic-sebacadenom-prehled])}}
+\age{\bnlabel}{\the\labnum}{Elderly}
+\freq{\bnlabel}{\the\labnum}{Uncommon}
+\anat{\bnlabel}{\the\labnum}{Head}
+\bm{\bnlabel}{\the\labnum}{Benign}
+\clin{\bnlabel}{\the\labnum}{Nodule or nodules, size several millimeters}
+\hist{\bnlabel}{\the\labnum}{\vskip-\baselineskip\vskip-\nadpopisemamount\relax
+  \itemx{\bnlabel}{\the\labnum}{large sebaceous nodules}\incr\labnum
+  \itemx{\bnlabel}{\the\labnum}{some connected to the epidermal surface}\incr\labnum
+  \itemx{\bnlabel}{\the\labnum}{basaloid cells on periphery of the lobules (more layers, at least focally)}\incr\labnum
+  \itemx{\bnlabel}{\the\labnum}{sebaceous differentiation in the centre, mature sebaceous cell outnumber basaloid cells}\incr\labnum
+}
+\difdg{\bnlabel}{\the\labnum}{Sebaceous hyperplasia: layer of basaloid cells is thin, regular}
+\ppic{fe-seb-aden-7846-00-he-40x}{jpg}{0.25}{0.15}{0}%
+}}
+\setpos[\bnlabel:endins]
+\endinsert
+\obrhppdim{sebacadenom-prehled.png}{sebacadenom-prehled}{Sebaceous adenoma}{sebacadenom-det.png}{0.59}{0.4}
+\endinput

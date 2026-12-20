@@ -1,0 +1,100 @@
+This is LuaHBTeX, Version 1.22.0 (TeX Live 2025/Debian)  (format=optex 2026.10.10)  20 DEC 2026 11:01
+ restricted system commands enabled.
+**klic.tex
+(./klic.tex This is OpTeX (Olsak's Plain TeX), version <1.18 May 2025>
+(./klic.ref)
+\openout1 = klic.ref
+ (/usr/share/texlive/texmf-dist/tex/optex/base/f-merriweather.opm
+luaotfload | conf : Root cache directory is "/home/jfeit/.texlive2025/texmf-var/
+luatex-cache/generic/names".
+luaotfload | init : Loading fontloader "fontloader-2023-12-28.lua" from kpse-res
+olved path "/usr/share/texlive/texmf-dist/tex/luatex/luaotfload/fontloader-2023-
+12-28.lua".
+"luaotfload@noligature"=\attribute3
+luaotfload | init : Context OpenType loader version 3.134
+"luaotfload_color_attribute"=\attribute4
+luaotfload | conf : Root cache directory is "/home/jfeit/.texlive2025/texmf-var/
+luatex-cache/generic/names".
+"luaotfload.letterspace_done"=\attribute5
+luaotfload | db : Font names database loaded from /home/jfeit/.texlive2025/texmf
+-var/luatex-cache/generic/names/luaotfload-names.luc.gz
+FONT: [Merriweather] -- \Merriweather (Modern shapes, sharp serifs)
+ mods:{\caps \sans \serif } vars:{\lf \li \rm \bf \it \bi \kr \ki } math:{}
+Modifiers:
+ \sans ...... sans serif
+ \serif ..... variants with serifs (default)
+ \caps ...... caps & small caps
+ \nocaps .... no \caps 
+Extended variants:
+ \lf \li .... Light, LightItalic
+ \kf \ki .... Black, BlackItalic
+ 
+) (./picignore.tex
+Loading trick macros for \ignoreinspic
+
+(/usr/share/texlive/texmf-dist/tex/optex/base/optex-tricks.opm
+@:[optex-tricks] OpTeX tricks ready to autoload <2025-03-03>
+))
+(./klicdefsclaude.tex
+\labw=\dimen295
+\skok=\dimen296
+\sirkatextu=\dimen297
+\cislootazky=\count298
+\cislovolby=\count299
+\pocetvoleb=\count300
+\volbybreak=\count301
+\klictmp=\count302
+\klictmpdif=\count303
+\klicseq=\count304
+\klictargetcount=\count305
+\klictmpn=\count306
+) [1{/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map}]
+\prvnistrana=\count307
+\lbwidth=\dimen298
+\jednsep=\dimen299
+
+(./klicdefsdgcards.tex
+\klicitemcount=\count308
+\klicselcount=\count309
+\klicthispage=\count310
+\klicprevpage=\count311
+\klictmp=\count312
+\volbybreak=\count313
+\klictmpdif=\count314
+\seepage=\count315
+\nextquestionpage=\count316
+\labw=\dimen300
+\skok=\dimen301
+\fixhsize=\dimen302
+\sirkatextu=\dimen303
+\nadpopisemamount=\dimen304
+\nadpopisem=\skip275
+\dgcount=\count317
+\rowpicsep=\dimen305
+\totlabnum=\count318
+\thisquestionpage=\count319
+\prevlabelpage=\count320
+\thislabelpage=\count321
+\nextlabelpage=\count322
+\xcoord=\count323
+\ycoord=\count324
+\zlom=\box262
+\lbwidth=\dimen306
+\jednsep=\dimen307
+\soucasnapoloha=\dimen308
+\setboxsep=\dimen309
+\setboxheight=\dimen310
+) (./kl.tex
+WARNING l.7: label [hair_fol_nevus] unknown. Try to TeX me again.
+WARNING l.8: label [nevus_comedonicus] unknown. Try to TeX me again.
+WARNING l.9: label [acc_tragus] unknown. Try to TeX me again.
+! Undefined control sequence.
+l.10   \dgcard
+              {/home/jfeit/atlas/klic/klic2024/dgcards/tex/hair_fol_nevus.tex}
+? 
+! Emergency stop.
+l.10 
+     
+End of file on the terminal!
+
+!  ==> Fatal error occurred, no output PDF file produced!

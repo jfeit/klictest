@@ -1,0 +1,412 @@
+% vložit hned za hlavičku klic.tex
+\def\showlabels{}
+% \showlabels
+% ---------------------------------------------------
+\hyphenation{ba-sa-li-oma ver-ru-ci-for-mis Epi-der-mo-dys-pla-sia Pseu-do-ep-i-the-li-om-a-tous}
+% ---------------------------------------------------
+\parindent0pt
+\hfuzz=21pt
+\parskip=0pt
+\picdir={obrazky/}
+\def\_captionformat#1{}   % aby captions byly zarovnany vlevo
+\newcount\klicitemcount\klicitemcount 0\relax
+\newcount\klicselcount
+\newcount\klicthispage
+\newcount\klicprevpage
+\newcount\klictmp
+\newcount\volbybreak\volbybreak=0
+\newcount\klictmpdif
+\newcount\seepage\seepage=0
+\newcount\nextquestionpage
+\setbox0=\hbox{234aa}\newdimen\labw\labw=\wd0\relax
+\setbox0=\hbox{D188}\newdimen\skok\skok=\wd0\relax
+\newdimen\fixhsize\fixhsize=\hsize\advance\fixhsize by-\skok\advance\fixhsize by3mm
+\newdimen\sirkatextu\sirkatextu=\hsize\advance\sirkatextu by-2\labw\relax\advance\sirkatextu by1.1mm\relax
+% \newdimen\selskipamount\selskipamount=1mm plus 1mm minus 0.2mm
+% \newskip\selskip\selskip=1mm plus 1mm minus 0.2mm
+% \newskip\selskip\selskip=2mm plus 1mm minus 0.5mm
+% \newdimen\nadpopisem\nadpopisem=0.5mm plus0.3mm minus 0.1mm
+% \newskip\nadpopisem\nadpopisem=0.5mm plus 0.3mm minus 0.1mm
+% \newskip\nadpopisem\nadpopisem=0.5mm\relax
+% \_newskip\_smallskipamount \_smallskipamount=3pt plus 1pt minus 1pt
+\newdimen\nadpopisemamount\nadpopisemamount=0.5mm
+\newskip\nadpopisem\nadpopisem=\nadpopisemamount
+% \def\nadpopisem{\vskip 0.5mm plus0.3mm minus 0.1mm}
+% \def\selskip{\vskip 1mm plus 1mm minus 0.2mm}
+\newcount\dgcount\dgcount 0\relax
+\newdimen\rowpicsep\rowpicsep=1mm
+\newcount\totlabnum\totlabnum=1
+\newcount\thisquestionpage
+\newcount\prevlabelpage
+\newcount\thislabelpage
+\newcount\nextlabelpage
+\newcount\xcoord
+\newcount\ycoord
+\newbox\zlom
+\bigskipamount=2mm plus 2mm minus 1mm
+\def\getbase #1.#2;{#1}%      obr.png;  -> obr
+\def\getext #1.#2;{#2}%       obr.png;  -> png
+\def\tinyskip{\vskip 1pt plus 1pt minus 0.5pt}
+\def\mezirka{\hskip 0.25em plus 0.1em minus 0.075em}
+\def\minispace{\hskip 0.1mm}
+\def\oddo{\unskip\nobreak\mezirka\--\nobreak\mezirka}
+\def\emdash{\unskip\mezirka\---\mezirka}
+\def\mm{\nobreak\hskip 1mm\relax}
+\def\proc{\%}
+\newdimen\lbwidth\lbwidth=2.5em % sirka labelu HI: atd. 
+\def\klicstart{\label[strt]\bf Klíč pro cysty\bigskip}
+\def\emph#1{{\em #1}}
+\def\textbf#1{{\bf #1}}
+\newdimen\jednsep\jednsep=0.15em\relax
+\def\cm{\hbox{\hskip\jednsep cm}}
+\def\mm{\hbox{\hskip\jednsep mm}}
+\def\mim{\hbox{\hskip\jednsep $\mu\hbox{m}$}}
+\def\nula{0}
+\def\arrr{{\bf →}}
+\def\krat{$\times$}
+\def\see#1{%
+   see~D\ref[#1]\onpage
+}
+\def\seefig#1{%
+   see~Fig.~\ref[#1]\onpage
+}
+\def\onpage{\label[x?\_lastreflabel]\wlabel{}%
+   \ea\ifx\csname _pgref:x?\_lastreflabel\ea\endcsname
+          \csname _pgref:\_lastreflabel\endcsname
+   \else\space on page \pgref[\_lastreflabel]\fi
+}
+% ---------------------------------------------------
+\def\zakazinsert{%
+   \ifnum\prvnistrana=\pageno
+      \global\dimen\topins=0pt
+   \else
+      \global\dimen\topins=\vsize
+   \fi
+}
+
+% ---------------------------------------------------
+\colordef\LightCyan{.05\Cyan}
+% ---------------------------------------------------
+\def\maybebreak{\afterassignment\maybebreakA\tmpdim=}
+\def\maybebreakA{\ifvmode \vskip0pt plus\tmpdim \penalty-130 \vskip0pt plus-\tmpdim
+ \else \hskip0pt plus\tmpdim \penalty-130 \hskip0pt plus-\tmpdim \fi \relax
+}
+% ---------------------------------------------------
+\newif\ifprintquestions\printquestionsfalse
+% ===================================================
+\def\setlightcyanoval{%
+   \ovalparams={\roundness=0pt % diameter of circles in the corners
+   \fcolor=\LightCyan % color used for filling oval
+   \lcolor=\LightCyan % line color used in the border
+   \lwidth=1pt % line width in the border
+   \shadow=N % use a shadow effect
+   \overlapmargins=N % ignore margins by surrounding text
+   \hhkern=1mm \vvkern=0.1mm
+   } % left-right margin, top-bottom margin
+}
+% ---------------------------------------------------
+\def\name#1{{\bf\strut #1}\smallskip\par}
+\def\syn#1#2#3{\popisx{#1}{#2}{#3}{SY}}
+\def\txt#1#2#3{\popisx{#1}{#2}{#3}{TX}}
+\def\age#1#2#3{\popisx{#1}{#2}{#3}{AG}}
+\def\freq#1#2#3{\popisx{#1}{#2}{#3}{FR}}
+\def\anat#1#2#3{\popisx{#1}{#2}{#3}{LO}}
+\def\fm#1#2#3{\popisx{#1}{#2}{#3}{PR}}
+\def\gen#1#2#3{\popisx{#1}{#2}{#3}{GE}}
+\def\bm#1#2#3{\popisx{#1}{#2}{#3}{BM}}
+\def\clin#1#2#3{\popisx{#1}{#2}{#3}{CL}}
+\def\etio#1#2#3{\popisx{#1}{#2}{#3}{ET}}
+\def\hist#1#2#3{\popisx{#1}{#2}{#3}{HI}}
+\def\spec#1#2#3{\popisx{#1}{#2}{#3}{SP}}
+\def\imm#1#2#3{\popisx{#1}{#2}{#3}{IM}}
+\def\mol#1#2#3{\popisx{#1}{#2}{#3}{MO}}
+\def\difdg#1#2#3{\popisx{#1}{#2}{#3}{DD}}
+% --------< pro itemize v sedych boxech >------------------------------------------
+\def\itemx#1#2#3{%
+   \vskip \nadpopisemamount\relax      % aby bylo itemize trochu řidší
+   \hsize=\fixhsize\leavevmode
+   \hskip0em\relax
+   \raise.1ex\hbox{$\bullet$}~\vtop{%
+      \hskip0pt\advance\hsize by-1cm\relax
+      \ifnum\inboxpicturesnum>0  % resi se, jestli text musi uhnout pred vlozenym obrazkem
+         \newdimen\psy\psy=\posy[#1:endins]%
+         \newdimen\horniokrajinboxu\horniokrajinboxu=\posy[#1:endins]
+         \advance\horniokrajinboxu by\setboxheight
+         \advance\horniokrajinboxu by0.5\baselineskip
+         \setpos[itx:#1:#2]%
+         \newdimen\soucasnapoloha\soucasnapoloha=\posy[itx:#1:#2]%
+         \ifdim\soucasnapoloha<\horniokrajinboxu
+            \hsize=\setboxhsize
+         \fi
+         \incr\labnum
+      \fi #3}%
+   \tinyskip
+}
+% --------< pro normalni text v sedych boxech >------------------------------------------
+\def\popisx#1#2#3#4{%
+   \vskip\nadpopisemamount\relax   % aby byly popisy HI: ET: atd. trochu řidší
+   \hsize=\fixhsize\leavevmode
+   \hbox{%
+      \vtop{\hskip0pt\hsize=\lbwidth\bf\strut #4:}%
+      \vtop{\hskip0pt\advance\hsize by-1cm\relax
+      \ifnum\inboxpicturesnum>0  % resi se, jestli text musi uhnout pred vlozenym obrazkem - pokud jsou
+         \newdimen\horniokrajinboxu\horniokrajinboxu=\posy[#1:endins]
+         \advance\horniokrajinboxu by\setboxheight
+         \advance\horniokrajinboxu by0.5\baselineskip
+         \setpos[itx:#1:#2]%
+         \newdimen\soucasnapoloha\soucasnapoloha=\posy[itx:#1:#2]
+         \ifdim\soucasnapoloha<\horniokrajinboxu
+            \hsize=\setboxhsize
+         \fi
+         \incr\labnum
+      \fi
+      \unskip\strut #3}%
+   }%
+   \tinyskip
+}
+% -------< zatim nepouzite, velky obrazek je videt malym okenkem >----------------
+\def\clippic#1#2#3{%
+   \setbox0=\hbox{\inspic{#1}}
+   \wterm{W: \the\wd0}
+   \wterm{H: \the\ht0}
+   \newdimen\clw\clw=0.35146\wd0
+   \newdimen\clh\clh=0.35146\ht0
+   \clipbox 25mm0mm25mm #2\clw#3\clh{\picwidth=\clw\inspic{#1}}
+}
+% -------< seda pole pro popisy diagnos >-------------------------------------------
+\def\VeryLightGrey {\_setcmykcolor{0 0 0 .05}}
+\def\setgreyoval{\ovalparams={\roundness=2pt % diameter of circles in the corners
+\fcolor=\VeryLightGrey % color used for filling oval
+\lcolor=\LightGrey % line color used in the border
+\lwidth=0.3mm % line width in the border
+\shadow=N % use a shadow effect
+\overlapmargins=N % ignore margins by surrounding text
+\hhkern=2mm \vvkern=1mm}} % left-righ margin, top-bottom margin
+% -------< vraci  vypocet v lua, zatim nepouzito >-------------------------------------------
+\def\mycalc#1{\directlua{tex.sprint(#1)}}
+% ===================================================
+% ------< obrazek na celou sirku textu, popisek dole >--------------------------------------------
+\def\obrh#1#2#3{\topinsert
+   \newdimen\tmpdima\tmpdima=\hsize\advance\tmpdima by 2mm\picwidth=\tmpdima\inspic{#1}
+   \label[pic-#2]\caption/f{#3}\endinsert}
+% ------< dva obrazky na celou sirku textu, popisky dole >--------------------------------------------
+% 1: picname 2: atom pro label 3: caption 4: sirka vlevo 5-8 totez pro pravy obrazek
+\def\obrhh#1#2#3#4#5#6#7#8{\topinsert\iindent=0pt\hbox{%
+   \picwidth=#4\hsize\inspic{#1}\hskip\rowpicsep%
+   \picwidth=#8\hsize\inspic{#5}}\par
+   \unskip\noindent\label[pic-#2]\caption/f{#3}\hfill\par
+   \noindent\label[pic-#6]\caption/f{#7}\hfill
+\endinsert}
+% ------< dva obrazky vedle sebe na celou stranku, sirka se upravi aby mely stejnou vysku >------------
+% nepouziva se, misto toho rowtwo s vypoctenou sirkou
+\def\obrhhsameheighttwo#1#2#3#4#5#6#7{\topinsert\iindent=0pt\hbox{%
+   \picheight=#4\inspic{#1}\mezirka%
+   \picheight=#4\inspic{#5}}\par
+   \unskip\noindent\label[pic-#2]\caption/f{#3}\hfill\par
+   \noindent\label[pic-#6]\caption/f{#7}\hfill
+\endinsert}
+% ------< popisek obrazku paralelne vpravo >--------------------------------------------
+% 1: picname 2: atom pro label 3: caption vedle obrazku
+\def\obrhp#1#2#3#4{\topinsert
+\hbox{%
+   \vtop{\vskip 0pt\picwidth=#3\hsize\inspic{#1}}\hskip 1em
+   \vtop{\hsize=\number\mycalc{1-#3}\hsize\vskip 2mm\label[pic-#2]\raggedright\caption/f{#4}}}%
+\endinsert}
+% ------< popisek obrazku paralelne vpravo, pod nim dalsi obrazek >------------------------------
+% 1: picname 2: atom pro label 3: caption vedle obrazku 4: obrazek pod caption #5 sirka maleho obr
+% caption sirka je dana: 0.35  obr sirka je dana: 0.65
+\def\obrhpp#1#2#3#4#5{\topinsert
+\newdimen\hstmp\hstmp=\hsize
+\hbox{%
+   \vtop{\vskip 0pt\picwidth=0.65\hsize\inspic{#1}}\hskip 1em
+      \vtop{\hsize=0.35\hsize\vskip 2mm\label[pic-#2]\raggedright\caption/f{#3}
+      \vskip 2ex\relax
+   \picwidth=#5\hstmp\inspic{#4}
+   }}%
+\endinsert}
+% 1: picname 2: atom pro label 3: caption vedle obrazku 4: obrazek pod caption #5 sirka velkeho obr  #6 sirka maleho obr vc capt 
+% caption sirka i  obr sirka je v parametrech
+\def\obrhppdim#1#2#3#4#5#6{\topinsert
+\newdimen\hstmp\hstmp=\hsize
+\hbox{%
+   \vtop{\vskip 0pt\picwidth=#5\hstmp\inspic{#1}}\hskip 1em
+   \vtop{\hsize=#6\hstmp\vskip 2mm\label[pic-#2]\raggedright\caption/f{#3}
+      \vskip 2ex\relax
+      \picwidth=#6\hstmp\inspic{#4}
+   }}%
+\endinsert}
+% ------< popisek obrazku paralelne vpravo, pod nim dalsi dva obrazky >----------------------------
+% 1: picname 2: atom pro label 3: captiontext vedle obrazku 4: obrazek pod caption, 5: dalsi pod caption 6: sirka hl. obrazku 7: sirka1 pod caption 8: sirka2 pod caption
+% label je spolecny, je jen pro ten hlavni obrazek vlevo
+% \\obrhppp{$picid.$picext}{$picid}{$caption}{$picid1.$picext1}{$picid2.$picext2}{$picwidth}{$picwidth1}{$picwidth2});
+% zde se ale sirka prvniho obrazku (#6) ignoruje, nastavi se automaticky na 0.65\hsize (v XML WIDTH=0)
+\def\obrhppp#1#2#3#4#5#6#7#8{\topinsert
+\newdimen\hstmp\hstmp=\hsize
+\hbox{%
+   \vtop{\vskip 0pt\picwidth=0.65\hstmp\inspic{#1}}\hskip 1em
+   \vtop{\hsize=0.35\hstmp\vskip 2mm\label[pic-#2]\raggedright\caption/f{#3}
+   \vskip 2ex\relax
+   \picwidth=#7\hstmp\inspic{#4}\vskip 2mm
+   \picwidth=#8\hstmp\inspic{#5}
+   }}%
+\endinsert}
+% ------< popisek obrazku paralelne vpravo, pod nim dalsi dva obrazky >----------------------------
+% 1: picname 2: atom pro label 3: captiontext vedle obrazku 4: obrazek pod caption, 5: dalsi pod caption 6: sirka hl. obrazku 7: sirka1 pod caption 8: sirka2 pod caption
+% label je spolecny, jen ten hlavni obrazek vlevo
+% \\obrhpppdim{$picid.$picext}{$picid}{$caption}{$picid1.$picext1}{$picid2.$picext2}{$picwidth}{$picwidth1}{$picwidth2});
+\def\obrhpppdim#1#2#3#4#5#6#7#8{\topinsert
+\newdimen\hstmp\hstmp=\hsize
+\hbox{%
+   \vtop{\vskip 0pt\picwidth=#6\hstmp\inspic{#1}}\hskip 1em
+   \vtop{\hsize=#7\hstmp\vskip 2mm\label[pic-#2]\raggedright\caption/f{#3}
+   \vskip 2ex\relax
+   \picwidth=#7\hstmp\inspic{#4}\vskip 2ex
+   \picwidth=#8\hstmp\inspic{#5}
+   }}%
+\endinsert}
+% ------< popisek obrazku paralelne vpravo, pod nim dalsi tri obrazky >----------------------------
+% 1: picname 2: atom pro label 3: captiontext vedle obrazku 4: obrazek pod caption, 5: dalsi pod caption 6: sirka hl. obrazku 7: sirka1 pod caption 8: sirka2 pod caption
+% label je spolecny, jen ten hlavni obrazek vlevo
+%                      1           2             3                 4                 5              6          7           8           9
+% \\obrhppppdim{$picid.$picext}{$caption}{$picid1.$picext1}{$picid2.$picext2}{$picid3.$picext3}{$picwidth}{$picwidth1}{$picwidth2}{$picwidth3});
+\def\obrhppppdim#1#2#3#4#5#6#7#8#9{\topinsert
+   \newdimen\hstmp\hstmp=\hsize
+   \hbox{%
+      \vtop{\vskip 0pt\picwidth=#6\hstmp\inspic{#1}}\hskip 1em
+      \vtop{\hsize=#7\hstmp\vskip 2mm\label[pic-\getbase #1;]\raggedright\caption/f{#2}
+      \vskip 2ex\relax
+      \picwidth=#7\hstmp\inspic{#3}\vskip 2ex
+      \picwidth=#8\hstmp\inspic{#4}\vskip 2ex
+      \picwidth=#9\hstmp\inspic{#5}
+      }}%
+\endinsert}
+% ------< dva obrazky s paralelnim popiskem vpravo  jsou pod sebou, nepouziva se >-------------------
+% 1: picname 2: atom pro label 3: caption vedle obrazku, 4 - 6 pro dalsi
+\def\obrvpvp#1#2#3#4#5#6{\topinsert
+   \hbox{%
+      \vtop{\vskip 0pt\picwidth=0.65\hsize\inspic{#1}}\hskip 1em
+      \vtop{\hsize=0.3\hsize\vskip 5mm\label[pic-#2]\raggedright\caption/f{#3}}}\par
+   \hbox{%
+      \vtop{\vskip 0pt\picwidth=0.65\hsize\inspic{#4}}\hskip 1em
+      \vtop{\hsize=0.3\hsize\vskip 5mm\label[pic-#5]\raggedright\caption/f{#6}}}%
+\endinsert}
+% ------< vkladani obrazků do sedeho pole doprava >--------------------------------------------
+% POZOR: obrazky jsou nad sebou tak, jak jsou v xml - tedy prvni je NAHORE
+% POZOR: pro sirku celeho sloupecku vkladanych obrazku se bere sirka PRVNIHO obrazku: 40 -> 0.4\hsize
+% vsechny vkladane obrazky maji stejnou sirku
+\def\ppic#1#2#3#4#5{\leavevmode%
+   \setbox0=\vbox{\picwidth=#3\hsize\inspic{#1.#2}}%
+   \newdimen\vyskaobrazku\vyskaobrazku=\ht0
+   \wterm{INBOX: #1.#2}%
+   \wterm{VYSKAOBRAZKU: \the\vyskaobrazku}%
+   \wterm{PREDCHOZIVYSKY: \the\predchozivysky}%
+   \newdimen\setboxwidth\setboxwidth=\wd0
+   \newdimen\inpicsepat\inpicsepat=1mm
+   \newdimen\xx
+   \newdimen\yy\yy=0pt
+   \advance\yy by \predchozivysky
+   \advance\yy by 0.7\baselineskip
+   \xx=\hsize\advance\xx by -\setboxwidth
+   \wterm{XX: \the\xx ~~  YY: \the\yy  ~~  BXW: \the\setboxwidth}%
+   \unskip\putpic \xx \yy \setboxwidth \nospec {#1.#2}
+   \global\advance\predchozivysky by \vyskaobrazku
+   \global\advance\predchozivysky by \inpicsepat
+}
+% ------< dva obrazky vedle sebe, sirka se da ovlivnit, nejlepe automatem >-----------
+% bas1 ext1 bas2 ext2 withkoef1 widthkoef2 label1 label2
+\def\rowtwo#1#2#3#4#5#6#7#8{\topinsert%
+\advance\hsize by\rowpicsep
+\hbox{\picwidth=#5\hsize\inspic{#1.#2}\hskip\rowpicsep\picwidth=#6\hsize\inspic{#3.#4}}%
+\unskip\noindent\label[pic-#1]\caption/f{#7}\hfill\par
+\noindent\label[pic-#3]\caption/f{#8}\hfill
+\endinsert}
+% ------< dva obrazky vedle sebe, sirka se da ovlivnit, nejlepe automatem, druhy obrazek nema caption >-----------
+% bas1 ext1 bas2 ext2 withkoef1 widthkoef2 label1 label2
+\def\rowtwonocap#1#2#3#4#5#6#7{\topinsert%
+\advance\hsize by\rowpicsep
+\hbox{\picwidth=#5\hsize\inspic{#1.#2}\hskip\rowpicsep\picwidth=#6\hsize\inspic{#3.#4}}%
+\unskip\noindent\label[pic-#1]\caption/f{#7}\hfill\par
+\noindent\label[pic-#3]\hfill
+\endinsert}
+% ------< tři obrazky vedle sebe, sirka automatem, spolecny caption >-----------
+%     #1          #2          #3          #4          #5           #6          #7
+% {bas1.ext1} {bas2.ext2} {bas3.ext3} {withkoef1} {widthkoef2} {widthkoef3} {caption}
+\def\rowthreenocap#1#2#3#4#5#6#7{\topinsert%
+\newdimen\hstmp\hstmp=\hsize
+\advance\hsize by2\rowpicsep
+\hbox{%
+   \picwidth=#4\hstmp\inspic{#1}%
+   \hskip\rowpicsep\picwidth=#5\hstmp\inspic{#2}%
+   \hskip\rowpicsep\picwidth=#6\hstmp\inspic{#3}%
+}%
+\unskip\noindent\label[pic-\getbase #1;]
+\caption/f{#7}\hfill\par
+\noindent\label[pic-\getbase #2;]\label[pic-\getbase #3;]\hfill
+\endinsert}
+% ------< tři obrazky vedle sebe, sirka automatem, 3x caption >-----------
+%     #1          #2          #3          #4          #5           #6          #7         #8       #9
+% {bas1.ext1} {bas2.ext2} {bas3.ext3} {withkoef1} {widthkoef2} {widthkoef3} {caption} {caption} {caption}
+\def\rowthree#1#2#3#4#5#6#7#8#9{\topinsert%
+\newdimen\hstmp\hstmp=\hsize
+\advance\hsize by2\rowpicsep
+\hbox{%
+   \picwidth=#4\hstmp\inspic{#1}%
+   \hskip\rowpicsep\picwidth=#5\hstmp\inspic{#2}%
+   \hskip\rowpicsep\picwidth=#6\hstmp\inspic{#3}%
+}%
+\unskip\noindent\label[pic-\getbase #1;]\caption/f{#7}\hfill\par
+\unskip\noindent\label[pic-\getbase #2;]\caption/f{#8}\hfill\par
+\unskip\noindent\label[pic-\getbase #3;]\caption/f{#9}\hfill\par
+% \noindent\label[pic-\getbase #2;]\label[pic-\getbase #3;]\hfill
+\endinsert}
+% ------< čtyři obrazky vedle sebe, sirka automatem, spolecny caption >-----------
+%     #1          #2          #3          #4          #5           #6          #7            #8         #9
+% {bas1.ext1} {bas2.ext2} {bas3.ext3} {bas4.ext4} {withkoef1} {widthkoef2} {widthkoef3} {widthkoef4} {caption}
+\def\rowfournocap#1#2#3#4#5#6#7#8#9{\topinsert%
+\newdimen\hstmp\hstmp=\hsize
+\advance\hsize by3\rowpicsep
+\hbox{%
+   \picwidth=#5\hstmp\inspic{#1}%
+   \hskip\rowpicsep\picwidth=#6\hstmp\inspic{#2}%
+   \hskip\rowpicsep\picwidth=#7\hstmp\inspic{#3}%
+   \hskip\rowpicsep\picwidth=#8\hstmp\inspic{#4}%
+}%
+\unskip\noindent\label[pic-\getbase #1;]\caption/f{#9}\hfill\par
+\noindent\label[pic-\getbase #2;]\label[pic-\getbase #3;]\label[pic-\getbase #4;]\hfill
+\endinsert}
+% ------< zjistuje vysku sloupecku inboxu >--------------------------------------------
+\newdimen\soucasnapoloha
+\newdimen\setboxsep\setboxsep=1em
+\newdimen\setboxheight\setboxheight=0pt
+\def\zjistisetboxheighti#1{%
+\picwidth=\setboxwidth\setbox0=\inspic{#1}
+\global\advance\setboxheight by\ht0
+\global\advance\setboxheight by\setboxsep}
+
+\def\zjistisetboxheightii#1#2{%
+\global\setboxheight=0pt
+\zjistisetboxheighti{#1}
+\zjistisetboxheighti{#2}}
+
+\def\zjistisetboxheightiii#1#2#3{%
+\global\setboxheight=0pt
+\zjistisetboxheighti{#1}
+\zjistisetboxheighti{#2}
+\zjistisetboxheighti{#3}}
+
+% ---------------------------------------------------
+
+\_def\_printsec#1{\_par
+ \_abovetitle{\_penalty-151}\_bigskip
+ {\_secfont \_noindent \_raggedright #1\_nbpar}%
+ \_nobreak \_belowtitle{\_medskip}%
+ \_firstnoindent
+}
+\_def\_printsecc#1{\_par
+ \_abovetitle{\_penalty-101}{\_medskip\_smallskip}
+ {\_seccfont \_noindent \_raggedright #1\_nbpar}%
+ \_nobreak \_belowtitle{\_medskip}%
+ \_firstnoindent
+}
+
+\endinput

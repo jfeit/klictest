@@ -1,0 +1,17 @@
+ln ../../../dgcards/tex/acc_tragus.tex
+ln ../../../dgcards/tex/apocrine_nevus.tex
+ln ../../../dgcards/tex/ecc_ang_ham.tex
+ln ../../../dgcards/tex/ecc_nevus.tex
+ln ../../../dgcards/tex/folliculosebaceous_hamartoma.tex
+ln ../../../dgcards/tex/fordyce.tex
+ln ../../../dgcards/tex/hair_fol_nevus.tex
+ln ../../../dgcards/tex/mantleoma.tex
+ln ../../../dgcards/tex/montgomery.tex
+ln ../../../dgcards/tex/nevus_comedonicus.tex
+ln ../../../dgcards/tex/nevus_sebaceus.tex
+ln ../../../dgcards/tex/rhinophyma.tex
+ln ../../../dgcards/tex/sebaceous_adenoma.tex
+ln ../../../dgcards/tex/sebaceous_hyperplasia.tex
+ln ../../../dgcards/tex/supranum_breast.tex
+ln ../../../dgcards/tex/supranumerary_nipple.tex
+ln ../../../dgcards/tex/syringofibroadenoma_ecc.tex

@@ -1,0 +1,60 @@
+\fontfam[Merriweather]           %
+% \fontfam[LMfonts]              % Default font family: Latin Modern
+
+\sdef{_pgs:kl}{(160,220)mm}
+\margins/2 kl (15,12,10,14)mm    % klic paper set
+\typosize[8/10]                  % 
+% \typosize[9/10.5]              % 9pt font / 10.5pt baselineskip
+\parindent=0pt                   % typesetting parameters
+\enlang
+
+\input{picignore}
+\input{klicdefsclaude}
+\hyperlinks \Blue \Green
+
+{\bf\typoscale[1800/1800] Contents}\bigskip
+% \input{obsah}
+
+\vfill\break
+
+\newcount\prvnistrana\prvnistrana \pageno
+
+\bigskipamount=2mm plus 2mm minus 1mm
+\def\getbase #1.#2;{#1}%      obr.png;  -> obr
+\def\getext #1.#2;{#2}%       obr.png;  -> png
+\def\tinyskip{\vskip 1pt plus 1pt minus 0.5pt}
+\def\mezirka{\hskip 0.25em plus 0.1em minus 0.075em}
+\def\minispace{\hskip 0.1mm}
+\def\oddo{\unskip\nobreak\mezirka\--\nobreak\mezirka}
+\def\emdash{\unskip\mezirka\---\mezirka}
+\def\mm{\nobreak\hskip 1mm\relax}
+\def\proc{\%}
+\newdimen\lbwidth\lbwidth=2.5em % sirka labelu HI: atd. 
+\def\klicstart{\label[strt]\bf Klíč pro cysty\bigskip}
+\def\emph#1{{\em #1}}
+\def\textbf#1{{\bf #1}}
+\newdimen\jednsep\jednsep=0.15em\relax
+\def\cm{\hbox{\hskip\jednsep cm}}
+\def\mm{\hbox{\hskip\jednsep mm}}
+\def\mim{\hbox{\hskip\jednsep $\mu\hbox{m}$}}
+\def\nula{0}
+\def\arrr{{\bf →}}
+\def\krat{$\times$}
+\def\see#1{%
+   see~D\ref[#1]\onpage
+}
+\def\seefig#1{%
+   see~Fig.~\ref[#1]\onpage
+}
+\def\onpage{\label[x?\_lastreflabel]\wlabel{}%
+   \ea\ifx\csname _pgref:x?\_lastreflabel\ea\endcsname
+          \csname _pgref:\_lastreflabel\endcsname
+   \else\space on page \pgref[\_lastreflabel]\fi
+}
+\labw=3.2em   % width of "12 a"
+
+\input{klicdefsdgcards}
+
+\input{kl}
+
+\bye
