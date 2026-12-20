@@ -1,4 +1,4 @@
-This is LuaHBTeX, Version 1.22.0 (TeX Live 2025/Debian)  (format=optex 2026.10.10)  20 DEC 2026 16:32
+This is LuaHBTeX, Version 1.22.0 (TeX Live 2025/Debian)  (format=optex 2026.10.10)  20 DEC 2026 22:50
  restricted system commands enabled.
 **klic.tex
 (./klic.tex This is OpTeX (Olsak's Plain TeX), version <1.18 May 2025>
@@ -929,7 +929,6 @@ us run)
 revious run)
 &NEXTQ: supranumerary_nipple Dnastrane: ?
 ]
-WARNING l.60: Try to rerun, klic.ref file was changed.
 \_Xpage{9}{9}
 [9
 \_Xlabel{pic-hamartoma-folliculoseb-11206-97-he-1,25x}{10}
