@@ -1,4 +1,4 @@
-This is LuaHBTeX, Version 1.22.0 (TeX Live 2025/Debian)  (format=optex 2026.10.10)  21 DEC 2026 17:36
+This is LuaHBTeX, Version 1.22.0 (TeX Live 2025/Debian)  (format=optex 2026.10.10)  21 DEC 2026 19:29
  restricted system commands enabled.
 **klic.tex
 (./klic.tex This is OpTeX (Olsak's Plain TeX), version <1.18 May 2025>
@@ -935,12 +935,12 @@ revious run)
 \_Xpage{9}{9}
 [9
 \_Xlabel{pic-hamartoma-folliculoseb-11206-97-he-1,25x}{10}
-\_Xpos{pdftarget:kt:pigmented_apo_ham_vulva}{2797019}{25473014}
+\_Xpos{pdftarget:kt:pigmented_apo_ham_vulva}{2797019}{25466257}
 \_Xlabel{kt:pigmented_apo_ham_vulva}{12}
-\_Xpos{kt:pigmented_apo_ham_vulva:endins}{2797019}{18663545}
-\_Xpos{pdftarget:kt:apocrine_nevus}{2797019}{18290610}
+\_Xpos{kt:pigmented_apo_ham_vulva:endins}{2797019}{18656788}
+\_Xpos{pdftarget:kt:apocrine_nevus}{2797019}{18283853}
 \_Xlabel{kt:apocrine_nevus}{13}
-\_Xpos{kt:apocrine_nevus:endins}{2797019}{11950378}
+\_Xpos{kt:apocrine_nevus:endins}{2797019}{11943621}
 ]
 \_Xpage{10}{10}
 [10
@@ -960,25 +960,25 @@ revious run)
 \_Xpage{11}{11}
 [11
 \_Xlabel{pic-syringofibroadenom-sirotkova-mou-928-06-40x-he}{12}
-\_Xpos{pdftarget:kt:ecc_ang_ham}{2797019}{30639054}
+\_Xpos{pdftarget:kt:ecc_ang_ham}{2797019}{30629710}
 \_Xlabel{kt:ecc_ang_ham}{15}
-\_Xpos{kt:ecc_ang_ham:endins}{2797019}{26742389}
-\_Xpos{pdftarget:kt:ecc_nevus}{2797019}{26369454}
+\_Xpos{kt:ecc_ang_ham:endins}{2797019}{26733045}
+\_Xpos{pdftarget:kt:ecc_nevus}{2797019}{26360110}
 \_Xlabel{kt:ecc_nevus}{16}
-\_Xpos{kt:ecc_nevus:endins}{2797019}{22472789}
-\_Xpos{pdftarget:kt:supranum_breast}{2797019}{22099854}
+\_Xpos{kt:ecc_nevus:endins}{2797019}{22463445}
+\_Xpos{pdftarget:kt:supranum_breast}{2797019}{22090510}
 \_Xlabel{kt:supranum_breast}{17}
-\_Xpos{itx:kt:supranum_breast:1}{4611746}{20405232}
-\_Xpos{itx:kt:supranum_breast:2}{4611746}{19591103}
-\_Xpos{itx:kt:supranum_breast:3}{4611746}{18776974}
-\_Xpos{itx:kt:supranum_breast:4}{4611746}{17962845}
-\_Xpos{itx:kt:supranum_breast:5}{4611746}{17148716}
-\_Xpos{itx:kt:supranum_breast:6}{5013486}{16400123}
-\_Xpos{itx:kt:supranum_breast:8}{5013486}{15585994}
-\_Xpos{itx:kt:supranum_breast:10}{5013486}{14771865}
-\_Xpos{itx:kt:supranum_breast:12}{5013486}{13957736}
-\_Xpos{itx:kt:supranum_breast:14}{5013486}{13143607}
-\_Xpos{kt:supranum_breast:endins}{2797019}{12487902}
+\_Xpos{itx:kt:supranum_breast:1}{4611746}{20395888}
+\_Xpos{itx:kt:supranum_breast:2}{4611746}{19581759}
+\_Xpos{itx:kt:supranum_breast:3}{4611746}{18767630}
+\_Xpos{itx:kt:supranum_breast:4}{4611746}{17953501}
+\_Xpos{itx:kt:supranum_breast:5}{4611746}{17139372}
+\_Xpos{itx:kt:supranum_breast:6}{5013486}{16390779}
+\_Xpos{itx:kt:supranum_breast:8}{5013486}{15576650}
+\_Xpos{itx:kt:supranum_breast:10}{5013486}{14762521}
+\_Xpos{itx:kt:supranum_breast:12}{5013486}{13948392}
+\_Xpos{itx:kt:supranum_breast:14}{5013486}{13134263}
+\_Xpos{kt:supranum_breast:endins}{2797019}{12478558}
 ]
 \_Xpage{12}{12}
 [12
@@ -992,9 +992,9 @@ rriweather-Bold.otf></usr/share/texlive/texmf-dist/fonts/opentype/sorkin/merriwe
 ather/Merriweather-Regular.otf></usr/share/texlive/texmf-dist/fonts/type1/public
 /amsfonts/cm/cmmi8.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfont
 s/cm/cmsy8.pfb>
-Output written on klic.pdf (12 pages, 67133 bytes).
+Output written on klic.pdf (12 pages, 67025 bytes).
 
-PDF statistics: 228 PDF objects out of 1000 (max. 8388607)
+PDF statistics: 231 PDF objects out of 1000 (max. 8388607)
  167 compressed objects within 2 object streams
  55 named destinations out of 1000 (max. 131072)
  1 words of extra memory for PDF output out of 10000 (max. 100000000)
