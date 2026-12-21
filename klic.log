@@ -1,4 +1,4 @@
-This is LuaHBTeX, Version 1.22.0 (TeX Live 2025/Debian)  (format=optex 2026.10.10)  20 DEC 2026 22:50
+This is LuaHBTeX, Version 1.22.0 (TeX Live 2025/Debian)  (format=optex 2026.10.10)  21 DEC 2026 17:36
  restricted system commands enabled.
 **klic.tex
 (./klic.tex This is OpTeX (Olsak's Plain TeX), version <1.18 May 2025>
@@ -858,14 +858,17 @@ WARNING l.12: label [pic-hamartoma-folliculoseb-11206-97-he-1,25x] unknown. Try
  to TeX me again.
 )
 WARNING l.55: label [pigmented_apo_ham_vulva] unknown. Try to TeX me again.
-WARNING l.56: label [apocrine_nevus] unknown. Try to TeX me again.
+(././dgcards/tex/pigmented_apo_ham_vulva.tex
+XMLFILE: dgcards/pigmented_apo_ham_vulva.xml
+)
+WARNING l.57: label [apocrine_nevus] unknown. Try to TeX me again.
 (././dgcards/tex/apocrine_nevus.tex
 XMLFILE: ./dgcards/apocrine_nevus.xml
 WARNING l.12: label [pic-apokrnevus-prehled] unknown. Try to TeX me again.
 )
-WARNING l.60: label [syringofibroadenoma_ecc] unknown. Try to TeX me again.
-WARNING l.61: label [ecc_ang_ham] unknown. Try to TeX me again.
-WARNING l.62: label [ecc_nevus] unknown. Try to TeX me again.
+WARNING l.61: label [syringofibroadenoma_ecc] unknown. Try to TeX me again.
+WARNING l.62: label [ecc_ang_ham] unknown. Try to TeX me again.
+WARNING l.63: label [ecc_nevus] unknown. Try to TeX me again.
 (././dgcards/tex/syringofibroadenoma_ecc.tex
 XMLFILE: ./dgcards/syringofibroadenoma_ecc.xml
 WARNING l.15: label [pic-syringofibroadenom-sirotkova-mou-928-06-40x-he] unknow
@@ -879,7 +882,7 @@ XMLFILE: ./dgcards/ecc_ang_ham.xml
 ) (././dgcards/tex/ecc_nevus.tex
 XMLFILE: ./dgcards/ecc_nevus.xml
 )
-WARNING l.68: label [supranum_breast] unknown. Try to TeX me again.
+WARNING l.69: label [supranum_breast] unknown. Try to TeX me again.
 [7
 &QPAGENO: 7 - SEBFOLL
 &NEXTQ: nevus_sebaceus Dnastrane: 8
@@ -909,7 +912,7 @@ un)
 )
 &NEXTQ: ecc_nevus Dnastrane: ?
 ]
-WARNING l.69: label [supranumerary_nipple] unknown. Try to TeX me again.
+WARNING l.70: label [supranumerary_nipple] unknown. Try to TeX me again.
 (././dgcards/tex/supranum_breast.tex
 XMLFILE: ./dgcards/supranum_breast.xml
 INBOX: mamaacc1.png
@@ -932,15 +935,18 @@ revious run)
 \_Xpage{9}{9}
 [9
 \_Xlabel{pic-hamartoma-folliculoseb-11206-97-he-1,25x}{10}
-\_Xpos{pdftarget:kt:apocrine_nevus}{2797019}{25473014}
-\_Xlabel{kt:apocrine_nevus}{12}
-\_Xpos{kt:apocrine_nevus:endins}{2797019}{19132782}
+\_Xpos{pdftarget:kt:pigmented_apo_ham_vulva}{2797019}{25473014}
+\_Xlabel{kt:pigmented_apo_ham_vulva}{12}
+\_Xpos{kt:pigmented_apo_ham_vulva:endins}{2797019}{18663545}
+\_Xpos{pdftarget:kt:apocrine_nevus}{2797019}{18290610}
+\_Xlabel{kt:apocrine_nevus}{13}
+\_Xpos{kt:apocrine_nevus:endins}{2797019}{11950378}
 ]
 \_Xpage{10}{10}
 [10
 \_Xlabel{pic-apokrnevus-prehled}{11}
 \_Xpos{pdftarget:kt:syringofibroadenoma_ecc}{2237615}{15445799}
-\_Xlabel{kt:syringofibroadenoma_ecc}{13}
+\_Xlabel{kt:syringofibroadenoma_ecc}{14}
 \_Xpos{itx:kt:syringofibroadenoma_ecc:1}{4052342}{13749997}
 \_Xpos{itx:kt:syringofibroadenoma_ecc:2}{4052342}{12935868}
 \_Xpos{itx:kt:syringofibroadenoma_ecc:3}{4052342}{12121739}
@@ -955,13 +961,13 @@ revious run)
 [11
 \_Xlabel{pic-syringofibroadenom-sirotkova-mou-928-06-40x-he}{12}
 \_Xpos{pdftarget:kt:ecc_ang_ham}{2797019}{30639054}
-\_Xlabel{kt:ecc_ang_ham}{14}
+\_Xlabel{kt:ecc_ang_ham}{15}
 \_Xpos{kt:ecc_ang_ham:endins}{2797019}{26742389}
 \_Xpos{pdftarget:kt:ecc_nevus}{2797019}{26369454}
-\_Xlabel{kt:ecc_nevus}{15}
+\_Xlabel{kt:ecc_nevus}{16}
 \_Xpos{kt:ecc_nevus:endins}{2797019}{22472789}
 \_Xpos{pdftarget:kt:supranum_breast}{2797019}{22099854}
-\_Xlabel{kt:supranum_breast}{16}
+\_Xlabel{kt:supranum_breast}{17}
 \_Xpos{itx:kt:supranum_breast:1}{4611746}{20405232}
 \_Xpos{itx:kt:supranum_breast:2}{4611746}{19591103}
 \_Xpos{itx:kt:supranum_breast:3}{4611746}{18776974}
@@ -977,7 +983,7 @@ revious run)
 \_Xpage{12}{12}
 [12
 \_Xpos{pdftarget:kt:supranumerary_nipple}{2237615}{39158276}
-\_Xlabel{kt:supranumerary_nipple}{17}
+\_Xlabel{kt:supranumerary_nipple}{18}
 \_Xpos{kt:supranumerary_nipple:endins}{2237615}{29746471}
 \_Xlabel{pic-mamilla-acc-14791-03-20x-he}{13}
 ])</usr/share/texlive/texmf-dist/fonts/opentype/sorkin/merriweather/Merriweather
@@ -986,10 +992,10 @@ rriweather-Bold.otf></usr/share/texlive/texmf-dist/fonts/opentype/sorkin/merriwe
 ather/Merriweather-Regular.otf></usr/share/texlive/texmf-dist/fonts/type1/public
 /amsfonts/cm/cmmi8.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfont
 s/cm/cmsy8.pfb>
-Output written on klic.pdf (12 pages, 66477 bytes).
+Output written on klic.pdf (12 pages, 67133 bytes).
 
-PDF statistics: 226 PDF objects out of 1000 (max. 8388607)
- 165 compressed objects within 2 object streams
- 54 named destinations out of 1000 (max. 131072)
+PDF statistics: 228 PDF objects out of 1000 (max. 8388607)
+ 167 compressed objects within 2 object streams
+ 55 named destinations out of 1000 (max. 131072)
  1 words of extra memory for PDF output out of 10000 (max. 100000000)
 
