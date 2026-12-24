@@ -1,0 +1,57 @@
+<DGCARD ATOM="sig_ring_meta">
+   <NAME L="en">Metastatic signet ring carcinoma</NAME>
+
+   <SYN></SYN>
+   <TXT></TXT>
+
+   <AGE>Adults, elderly</AGE>
+   <FREQ>Uncommon</FREQ>
+   <ANAT>Usually near the primary tumor</ANAT>
+   <FM></FM>
+   <BM>Malignant, metastasis</BM>
+   <GEN></GEN>
+   <ETIO>
+      Primaries: breast, colon, stomach
+   </ETIO>
+   <CLIN>Dermal infiltration, skin induration, ulceration</CLIN>
+
+   <HIST>
+      <UL>
+         <LI>usually diffuse infiltration</LI>
+         <LI>glandular structures may be present</LI>
+         <LI>signet ring cells with large cytoplasmic vacuole</LI>
+      </UL>
+   </HIST>
+   <SPEC>PAS+</SPEC>
+   <IMM>According to the primary</IMM>
+   <MOL></MOL>
+
+   <DIFDG></DIFDG>
+
+   <PICLIST>
+      <PICGROUP TPS="rowsameheight3">
+         <PICKL ID="ca-mammae-32496-97-10x-he" CAPTPOS="b"
+            EXT="jpg" WIDTH="15"  HEIGHT="15">
+            Breast carcinoma NOS, HE
+         </PICKL>
+         <PICKL ID="ca-mammae-32496-97-40x-he" CAPTPOS="b"
+            EXT="jpg" WIDTH="15"  HEIGHT="15">
+            Breast carcinoma, HE, detail
+         </PICKL>
+         <PICKL ID="ca-zaludku-2309-98-20x-pas" CAPTPOS="b"
+            EXT="jpg" WIDTH="15"  HEIGHT="15">
+            Diffuse carcinoma of the stomach, PAS
+         </PICKL>
+      </PICGROUP>
+      <PICGROUP TPS="inbox">
+         <PICKL ID="mamma-meta-signring-inb-he" CAPTPOS="0"
+            EXT="png" WIDTH="20"  HEIGHT="15">
+            Breast carcinoma, HE, detail
+         </PICKL>
+         <PICKL ID="zal-meta-signring-inb-pas" CAPTPOS="0"
+            EXT="png" WIDTH="20"  HEIGHT="15">
+            Carcinoma of the stomach, PAS
+         </PICKL>
+      </PICGROUP>
+   </PICLIST>
+</DGCARD>

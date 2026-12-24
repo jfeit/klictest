@@ -1,0 +1,48 @@
+<DGCARD ATOM="median_raphe_cyst">
+   <NAME L="en">Median raphe cyst</NAME>
+
+   <SYN></SYN>
+   <TXT></TXT>
+
+   <AGE></AGE>
+   <FREQ>Rare</FREQ>
+   <ANAT>Between urethral oriffice and anus, mostly on ventral aspect of the penis</ANAT>
+   <FM>Males</FM>
+   <BM>Benign</BM>
+   <ETIO>Developmental abnormality</ETIO>
+   <CLIN>Small cyst</CLIN>
+
+   <HIST>
+      <UL>
+      <LI>pseudostratified columnar epithelium</LI>
+      <LI>sometimes cilia, sometimes mucinous cells</LI>
+      <LI>may be pigmented (melanocytes), squamous metaplasia after inflammations</LI>
+      </UL>
+   </HIST>
+   <SPEC></SPEC>
+   <IMM>CK, CK13</IMM>
+   <MOL></MOL>
+
+   <DIFDG></DIFDG>
+
+   <PICLIST>
+      <PICGROUP TPS="fulwidth">
+         <PICKL ID="cystis-raphe-penis-pock-12378-00-40x-he" CAPTPOS="pp"
+            EXT="jpg" WIDTH="0"  HEIGHT="15">
+            Median raphe cyst
+         </PICKL>
+         <PICKL ID="raphedcyst-det1" CAPTPOS="next"
+            EXT="png" WIDTH="35"  HEIGHT="15">
+            Median raphe cyst
+         </PICKL>
+      </PICGROUP>
+      <PICGROUP TPS="inbox">
+         <PICKL ID="raphedcyst-det2" CAPTPOS="0"
+            EXT="png" WIDTH="20"  HEIGHT="15">
+            Median raphe cyst
+         </PICKL>
+      </PICGROUP>
+
+   </PICLIST>
+
+</DGCARD>

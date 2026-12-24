@@ -1,0 +1,32 @@
+<DGCARD ATOM="spinaliom_myx">
+   <NAME L="en">Squamous cell carcinoma, myxoid</NAME>
+
+   <SYN></SYN>
+   <TXT></TXT>
+
+   <AGE></AGE>
+   <FREQ>Rare</FREQ>
+   <ANAT></ANAT>
+   <FM></FM>
+   <BM></BM>
+   <ETIO></ETIO>
+   <CLIN></CLIN>
+
+   <HIST>Usually only focal myxoid change: nests of epithelial cells within
+      vascular myxoid stroma</HIST>
+   <SPEC></SPEC>
+   <IMM></IMM>
+   <MOL></MOL>
+
+   <DIFDG></DIFDG>
+
+   <PICLIST>
+      <PICGROUP TPS="inbox">
+         <PICKL ID="scc-myxoid" CAPTPOS="0"
+            EXT="png" WIDTH="15"  HEIGHT="15">
+            Squamous cell carcinoma, myxoid
+         </PICKL>
+      </PICGROUP>
+   </PICLIST>
+
+</DGCARD>

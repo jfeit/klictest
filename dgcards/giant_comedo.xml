@@ -1,0 +1,50 @@
+<DGCARD ATOM="giant_comedo">
+   <NAME L="en">Giant comedo</NAME>
+
+   <SYN></SYN>
+   <TXT></TXT>
+
+   <AGE></AGE>
+   <FREQ>Rare</FREQ>
+   <ANAT></ANAT>
+   <FM></FM>
+   <BM>Benign</BM>
+   <GEN></GEN>
+   <ETIO></ETIO>
+   <CLIN>Chronic comedo, size up to 2\cm</CLIN>
+
+   <HIST>Dilated follicle, laminated keratin, hair sometimes,
+   usually no inflammation; communicates with epidermal surface</HIST>
+   <SPEC></SPEC>
+   <IMM></IMM>
+   <MOL></MOL>
+
+   <DIFDG>Closely resembles epidermal cyst, which also may communicate
+      with epidermal surface</DIFDG>
+
+   <PICLIST>
+      <PICGROUP TPS="rowsameheight2nocap">
+         <PICKL ID="comedo-giant-16385-99-40x-he" CAPTPOS="b"
+            EXT="jpg" WIDTH="15"  HEIGHT="15">
+            Giant comedo
+         </PICKL>
+         <PICKL ID="giant-comedo-5807-86" CAPTPOS="b"
+            EXT="jpg" WIDTH="15"  HEIGHT="15">
+            Giant comedo
+         </PICKL>
+      </PICGROUP>
+
+   </PICLIST>
+
+</DGCARD>
+
+<!-- <PICGROUP TPS="fulwidth">                                  -->
+<!--    <PICKL ID="comedo-giant-16385-99-40x-he" CAPTPOS="pp"   -->
+<!--       EXT="jpg" WIDTH="0"  HEIGHT="15">                    -->
+<!--       Giant comedo                                         -->
+<!--    </PICKL>                                                -->
+<!--    <PICKL ID="comedo-giant-11845-99-he-20x" CAPTPOS="next" -->
+<!--       EXT="jpg" WIDTH="34"  HEIGHT="15">                   -->
+<!--       Giant comedo                                         -->
+<!--    </PICKL>                                                -->
+<!-- </PICGROUP>                                                -->

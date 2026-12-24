@@ -1,0 +1,32 @@
+<DGCARD ATOM="acrokeratosis_verruciformis_hopf">
+   <NAME L="en">Acrokeratosis verruciformis of Hopf</NAME>
+
+   <SYN></SYN>
+   <TXT></TXT>
+
+   <AGE></AGE>
+   <FREQ>Rare</FREQ>
+   <ANAT>Dorsal aspects of hands, fingers, forearms, legs</ANAT>
+   <FM>More common in males</FM>
+   <BM></BM>
+   <GEN>Autosomal dominant</GEN>
+   <ETIO>Common in people with Darier's disease</ETIO>
+   <CLIN>Multiple small papules, may be associated with nail abnormalities</CLIN>
+
+   <HIST>Low papillomatosis (church spires), acanthosis, hyperkeratosis.</HIST>
+   <SPEC></SPEC>
+   <IMM></IMM>
+   <MOL></MOL>
+
+   <DIFDG></DIFDG>
+
+   <PICLIST>
+      <PICGROUP TPS="fulwidth">
+         <PICKL ID="hopf" CAPTPOS="p"
+            EXT="png" WIDTH="75"  HEIGHT="15">
+            Acrokeratosis verruciformis of Hopf
+         </PICKL>
+      </PICGROUP>
+   </PICLIST>
+
+</DGCARD>

@@ -1,0 +1,60 @@
+<DGCARD ATOM="queyrat">
+   <NAME L="en">Queyrat's carcinoma of the penis</NAME>
+
+   <SYN>Penile intraepithelial neoplasia (PeIN)</SYN>
+   <TXT></TXT>
+
+   <AGE>Adult</AGE>
+   <FREQ>Rare</FREQ>
+   <ANAT>Penis</ANAT>
+   <FM>Males</FM>
+   <BM>Malignant, in situ</BM>
+   <GEN></GEN>
+   <ETIO>Basophilic and warty types are HPV related, differentiated non-HPV is related to lichen sclerosus</ETIO>
+   <CLIN>Erythematous plaques, sometimes hyperkeratotic, may be multicentric</CLIN>
+
+   <HIST>Several subtypes:
+      <UL>
+         <LI><EM>differentiated, non-HPV related:</EM> hyperkeratosis, acanthosis, atypia is often mild;
+               combined with lichen sclerosus et atrophicus</LI>
+         <LI><EM>basaloid (most frequent):</EM> basophilic cells, irregular acanthosis, mitotic activity may be high</LI>
+         <LI><EM>warty:</EM> exophytic, hyperkeratotic, squamos maturation, koilocytosis</LI>
+         <LI><EM>warty basaloid:</EM> combination of warty and basaloid types</LI>
+      </UL>
+   </HIST>
+   <SPEC></SPEC>
+   <IMM></IMM>
+   <MOL></MOL>
+
+   <DIFDG>Infiltrating squamous cell carcinoma</DIFDG>
+
+   <PICLIST>
+      <PICGROUP TPS="fulwidth">
+         <PICKL ID="ca-in-situ-basal-penis-jfeit-3766-2012-60x-he" CAPTPOS="ppp"
+            EXT="jpg" WIDTH="0"  HEIGHT="15">
+            PeIN, Queyrat carcinoma, basaloid type
+         </PICKL>
+         <PICKL ID="quey-basaltype-det" CAPTPOS="next"
+            EXT="png" WIDTH="34"  HEIGHT="15">
+            PeIN, Queyrat carcinoma, basaloid type
+         </PICKL>
+         <PICKL ID="quey-basaltype-det1" CAPTPOS="next"
+            EXT="png" WIDTH="34"  HEIGHT="15">
+            PeIN, Queyrat carcinoma, basaloid type
+         </PICKL>
+      </PICGROUP>
+      <PICGROUP TPS="inbox">
+         <PICKL ID="quey-inb" CAPTPOS="0"
+            EXT="png" WIDTH="40"  HEIGHT="15">
+            PeIN, Queyrat carcinoma, basaloid type
+         </PICKL>
+         <PICKL ID="fe-queyrath-8295-01-he-20x" CAPTPOS="0"
+            EXT="jpg" WIDTH="40"  HEIGHT="15">
+            PeIN, Queyrat carcinoma, basaloid type
+         </PICKL>
+      </PICGROUP>
+
+   </PICLIST>
+
+</DGCARD>
+

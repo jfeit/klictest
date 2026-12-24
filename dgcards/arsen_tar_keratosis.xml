@@ -1,0 +1,24 @@
+<DGCARD ATOM="arsen_tar_keratosis">
+   <NAME L="en">Keratosis caused by tar or arsenic</NAME>
+
+   <SYN></SYN>
+   <TXT></TXT>
+
+   <AGE>Elderly (arsenic containg drugs are not used anymore)</AGE>
+   <FREQ>Rare</FREQ>
+   <ANAT></ANAT>
+   <FM></FM>
+   <BM>Benign, but precancerosis</BM>
+   <GEN></GEN>
+   <ETIO>Arsenic (oral, therapy or poisoning) or tar (local) exposure</ETIO>
+   <CLIN>Pigmentations, hyperkeratotic verrucous lesions</CLIN>
+
+   <HIST>Hyperkeratosis, papillomatosis, irregular shallow acanthosis;
+      usually no or little atypia</HIST>
+   <SPEC></SPEC>
+   <IMM></IMM>
+   <MOL></MOL>
+
+   <DIFDG>Seborrhoic keratosis</DIFDG>
+
+</DGCARD>

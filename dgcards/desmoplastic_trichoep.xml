@@ -1,0 +1,52 @@
+<DGCARD ATOM="desmoplastic_trichoep">
+   <NAME L="en">Desmoplastic trichoepithelioma</NAME>
+
+   <SYN></SYN>
+   <TXT></TXT>
+
+   <AGE>Young</AGE>
+   <FREQ>Uncommon</FREQ>
+   <ANAT>Face</ANAT>
+   <FM>Female predilection</FM>
+   <BM>Benign</BM>
+   <GEN></GEN>
+   <ETIO></ETIO>
+   <CLIN>Small (cca 5\mm) pale plaques with central depression</CLIN>
+
+   <HIST>
+      <UL>
+         <LI>small nests and cords of basaloid cells limited to the upper half of the corium</LI>
+         <LI>tiny cysts with squamous lining</LI>
+         <LI>sclerotic/desmoplastic stroma</LI>
+         <LI>no borders</LI>
+         <LI>tiny calcifications sometimes</LI>
+         <LI>Merkel cells are often present</LI>
+      </UL>
+   </HIST>
+   <SPEC></SPEC>
+   <IMM></IMM>
+   <MOL></MOL>
+
+   <DIFDG>Morphea type basalioma, micronodular trichoblastoma,
+      syringoma, microcystic adnexal carcinoma</DIFDG>
+
+   <PICLIST>
+      <PICGROUP TPS="fulwidth">
+         <PICKL ID="desmoplastic-trichoep-prehled" CAPTPOS="pp"
+            EXT="png" WIDTH="71"  HEIGHT="15">
+            Desmoplastic trichoepithelioma
+         </PICKL>
+         <PICKL ID="desmoplastic-trichoep-det" CAPTPOS="next"
+            EXT="png" WIDTH="28"  HEIGHT="15">
+            Desmoplastic trichoepithelioma
+         </PICKL>
+      </PICGROUP>
+      <PICGROUP TPS="inbox">
+         <PICKL ID="desmoplastic-trichoep-inb" CAPTPOS="0"
+            EXT="png" WIDTH="30"  HEIGHT="15">
+            Desmoplastic trichoepithelioma
+         </PICKL>
+      </PICGROUP>
+   </PICLIST>
+
+</DGCARD>

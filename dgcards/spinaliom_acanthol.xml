@@ -1,0 +1,37 @@
+<DGCARD ATOM="spinaliom_acanthol">
+   <NAME L="en">Squamous cell carcinoma, acantholytic</NAME>
+
+   <SYN>Adenoid squamous cell carcinoma</SYN>
+   <TXT></TXT>
+
+   <AGE></AGE>
+   <FREQ>Uncommon</FREQ>
+   <ANAT>Usually head and neck</ANAT>
+   <FM></FM>
+   <BM>High risk squamous cell carcinoma variant</BM>
+   <ETIO></ETIO>
+   <CLIN></CLIN>
+
+   <HIST>
+      <UL>
+         <LI>free roundish acantholytic keratinocytes (sometimes only focally)</LI>
+         <LI>variable solid areas</LI>
+         <LI>usually mixed inflammation with plasma cells</LI>
+      </UL>
+   </HIST>
+   <SPEC></SPEC>
+   <IMM></IMM>
+   <MOL></MOL>
+
+   <DIFDG></DIFDG>
+
+   <PICLIST>
+      <PICGROUP TPS="inbox">
+         <PICKL ID="scc-acanthol-inbox" CAPTPOS="0"
+            EXT="png" WIDTH="30"  HEIGHT="15">
+            Acantholytic SCC
+         </PICKL>
+      </PICGROUP>
+   </PICLIST>
+
+</DGCARD>

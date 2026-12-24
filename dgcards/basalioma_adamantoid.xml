@@ -1,0 +1,45 @@
+<DGCARD ATOM="basalioma_adamantoid">
+   <NAME L="en">Adamantoid basalioma</NAME>
+
+   <SYN></SYN>
+   <TXT></TXT>
+
+   <AGE></AGE>
+   <FREQ>Rare</FREQ>
+   <ANAT></ANAT>
+   <FM></FM>
+   <BM>Malignant</BM>
+   <ETIO></ETIO>
+   <CLIN></CLIN>
+
+   <HIST>Configuration similar to nodular basalioma with peripheral
+   palisading, but cells within the nodes have pale or clear cytoplasm;
+   these cells should be found in majority of tumor tissue
+   (local such changes are common).</HIST>
+   <SPEC></SPEC>
+   <IMM></IMM>
+   <MOL></MOL>
+
+   <DIFDG></DIFDG>
+
+   <PICLIST>
+      <PICGROUP TPS="fulwidth">
+         <PICKL ID="basal-adamant-92407-2025-cgb-20x-he-prehled" CAPTPOS="pp"
+            EXT="png" WIDTH="70"  HEIGHT="15">
+         Adamantoid basalioma
+         </PICKL>
+         <PICKL ID="basal-adamant-92407-2025-cgb-20x-he-det" CAPTPOS="next"
+            EXT="png" WIDTH="29"  HEIGHT="15">
+         Adamantoid basalioma
+         </PICKL>
+      </PICGROUP>
+
+      <PICGROUP TPS="inbox">
+         <PICKL ID="basal-adamant-92407-2025-cgb-20x-he-inb" CAPTPOS="0"
+            EXT="png" WIDTH="20"  HEIGHT="15">
+         Adamantoid basalioma
+         </PICKL>
+      </PICGROUP>
+   </PICLIST>
+
+</DGCARD>

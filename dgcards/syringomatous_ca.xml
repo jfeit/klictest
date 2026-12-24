@@ -1,0 +1,57 @@
+<DGCARD ATOM="syringomatous_ca">
+   <NAME L="en">Syringomatous carcinoma</NAME>
+
+   <SYN></SYN>
+   <TXT></TXT>
+
+   <AGE></AGE>
+   <FREQ>Rare</FREQ>
+   <ANAT>Scalp, extremities, trunk</ANAT>
+   <FM></FM>
+   <BM>Malignant</BM>
+   <GEN></GEN>
+   <ETIO></ETIO>
+   <CLIN>Large plaques, deep infiltration</CLIN>
+
+   <HIST>
+      <UL>
+         <LI>deep infiltrative growth</LI>
+         <LI>mitotic activity</LI>
+         <LI>tubules, cellular nests</LI>
+         <LI>perineural spread common (AE1/3 \arrr)</LI>
+      </UL>
+   </HIST>
+   <SPEC></SPEC>
+   <IMM>AE1/3+</IMM>
+   <MOL></MOL>
+
+   <DIFDG>Microcystic adnexal carcinoma (very similar, more squamoid)</DIFDG>
+
+   <PICLIST>
+      <PICGROUP TPS="fulwidth">
+         <PICKL ID="syringoidca-hotarkova-6579-2014-60x-he-1" CAPTPOS="pppp"
+            EXT="jpg" WIDTH="67"  HEIGHT="15">
+            Syringomatous carcinoma
+         </PICKL>
+         <PICKL ID="syrinoca-sval-det-he" CAPTPOS="next"
+            EXT="png" WIDTH="32"  HEIGHT="15">
+            Syringomatous carcinoma
+         </PICKL>
+         <PICKL ID="syrinoca-sval-det1-he" CAPTPOS="next"
+            EXT="png" WIDTH="32"  HEIGHT="15">
+            Syringomatous carcinoma
+         </PICKL>
+         <PICKL ID="syringoca-det2" CAPTPOS="next"
+            EXT="png" WIDTH="32"  HEIGHT="15">
+            Syringomatous carcinoma
+         </PICKL>
+      </PICGROUP>
+      <PICGROUP TPS="inbox">
+         <PICKL ID="syrinoca-perineu-ae13" CAPTPOS="0"
+            EXT="png" WIDTH="35"  HEIGHT="15">
+            Syringomatous carcinoma
+         </PICKL>
+      </PICGROUP>
+   </PICLIST>
+</DGCARD>
+

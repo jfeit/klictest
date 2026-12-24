@@ -1,0 +1,53 @@
+<DGCARD ATOM="prim_mucinous_adenoca">
+   <NAME L="en">Primary mucinous adenocarcinoma</NAME>
+
+   <SYN></SYN>
+   <TXT></TXT>
+
+   <AGE>Middle aged, elderly</AGE>
+   <FREQ>Rare</FREQ>
+   <ANAT>Eyelid, face, head, axilla</ANAT>
+   <FM></FM>
+   <BM>Malignant</BM>
+   <GEN></GEN>
+   <ETIO></ETIO>
+   <CLIN>Nodule, usually large</CLIN>
+
+   <HIST>
+      Small cribriform, tubular or adenoid formations within prominent pools of mucin.
+      Sometimes intraepidermal spread.
+   </HIST>
+   <SPEC>Mucin: PAS+, alcian blue positive</SPEC>
+   <IMM>Cells: CK7, CAM5.5, CEA, p63 (in situ component), GATA3, ER, PR</IMM>
+   <MOL></MOL>
+
+   <DIFDG>Secondary mucinous carcinoma (colon, breast): p63-</DIFDG>
+
+   <PICLIST>
+      <PICGROUP TPS="rowsameheight4nocap">
+         <PICKL ID="mucinosni-ca-kuze-vicko-7188-2014-60x-he" CAPTPOS="b"
+            EXT="jpg" WIDTH="15"  HEIGHT="15">
+            Primary mucinous adenocarcinoma of the eyelid, HE, HE, PAS, Alcian blue
+         </PICKL>
+         <PICKL ID="primmucadenoca-polodet" CAPTPOS="next"
+            EXT="png" WIDTH="15"  HEIGHT="15">
+            Primary mucinous adenocarcinoma of the eyelid
+         </PICKL>
+         <PICKL ID="mucinosni-ca-kuze-vicko-7188-2014-20x-pas" CAPTPOS="next"
+            EXT="jpg" WIDTH="15"  HEIGHT="15">
+            Primary mucinous adenocarcinoma of the eyelid
+         </PICKL>
+         <PICKL ID="mucinosni-ca-kuze-vicko-7188-2014-20x-alc" CAPTPOS="next"
+            EXT="jpg" WIDTH="15"  HEIGHT="15">
+            Primary mucinous adenocarcinoma of the eyelid
+         </PICKL>
+      </PICGROUP>
+      <PICGROUP TPS="inbox">
+         <PICKL ID="primmucadenoca-inb" CAPTPOS="0"
+            EXT="png" WIDTH="28"  HEIGHT="15">
+            Primary mucinous adenocarcinoma of the eyelid
+         </PICKL>
+      </PICGROUP>
+   </PICLIST>
+
+</DGCARD>

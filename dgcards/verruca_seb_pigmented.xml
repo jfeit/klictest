@@ -1,0 +1,38 @@
+<DGCARD ATOM="verruca_seb_pigmented">
+   <NAME L="en">Verruca seborrhoica, pigmented</NAME>
+
+   <SYN></SYN>
+   <TXT></TXT>
+
+   <AGE>Elderly</AGE>
+   <FREQ>Common</FREQ>
+   <ANAT>More on sun damaged skin, never on palms or soles</ANAT>
+   <FM></FM>
+   <BM>Benign</BM>
+   <GEN></GEN>
+   <ETIO>Actinic damage; Leser-Trélat syndrome: multiple seborrhoic keratoses as paraneoplastic process</ETIO>
+   <CLIN>Dark brown papules, size up to 1\cm</CLIN>
+
+   <HIST>As in common acanthotic form, but with melanin pigment and increased number
+         of melanocytes</HIST>
+   <SPEC></SPEC>
+   <IMM></IMM>
+   <MOL></MOL>
+
+   <DIFDG>Melanocytic tumors</DIFDG>
+
+   <PICLIST>
+      <PICGROUP TPS="fulwidth">
+         <PICKL ID="vs-pigmented" CAPTPOS="p"
+            EXT="png" WIDTH="65"  HEIGHT="15">
+            Verruca seborrhoica, acanthotic, pigmented
+         </PICKL>
+      </PICGROUP>
+      <PICGROUP TPS="inbox">
+         <PICKL ID="vspigm" CAPTPOS="0"
+            EXT="png" WIDTH="20"  HEIGHT="15">
+            Verruca seborrhoica, acanthotic, pigmented
+         </PICKL>
+      </PICGROUP>
+   </PICLIST>
+</DGCARD>

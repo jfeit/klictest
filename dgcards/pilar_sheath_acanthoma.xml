@@ -1,0 +1,48 @@
+<DGCARD ATOM="pilar_sheath_acanthoma">
+   <NAME L="en">Pilar sheath acanthoma</NAME>
+
+   <SYN></SYN>
+   <TXT></TXT>
+
+   <AGE>Elderly</AGE>
+   <FREQ>Rare</FREQ>
+   <ANAT>Upper lip</ANAT>
+   <FM></FM>
+   <BM>Benign</BM>
+   <GEN></GEN>
+   <ETIO></ETIO>
+   <CLIN>Papule, central keratious plug</CLIN>
+
+   <HIST>Dilated follicle containing keratin, usually bulbous epithelial proliferation.</HIST>
+   <SPEC></SPEC>
+   <IMM></IMM>
+   <MOL></MOL>
+
+   <DIFDG></DIFDG>
+
+   <PICLIST>
+      <PICGROUP TPS="rowsameheight2nocap">
+         <PICKL ID="pilar-sheath-acanthoma-158-2017-jedl-20x-he" CAPTPOS="b"
+            EXT="jpg" WIDTH="15"  HEIGHT="15">
+            Pilar sheath acanthoma
+         </PICKL>
+         <PICKL ID="pilarshaca-polodet" CAPTPOS="next"
+            EXT="png" WIDTH="15"  HEIGHT="15">
+            Pilar sheath acanthoma
+         </PICKL>
+      </PICGROUP>
+      <PICGROUP TPS="inbox">
+         <PICKL ID="pilar-sheath-acanthoma-6474-he-5x" CAPTPOS="0"
+            EXT="jpg" WIDTH="17"  HEIGHT="15">
+            Pilar sheath acanthoma
+         </PICKL>
+      </PICGROUP>
+
+   </PICLIST>
+
+</DGCARD>
+
+<!-- pilarshaca-polodet.png                          -->
+<!-- pilar-sheath-acanthoma-158-2017-jedl-20x-he.jpg -->
+<!-- pilar-sheath-acanthoma-6474-he-5x -->
+

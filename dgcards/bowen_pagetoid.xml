@@ -1,0 +1,47 @@
+<DGCARD ATOM="bowen_pagetoid">
+   <NAME L="en">Bowen's carcinoma, pagetoid</NAME>
+
+   <SYN></SYN>
+   <TXT></TXT>
+
+   <AGE>Elderly</AGE>
+   <FREQ>Uncommon</FREQ>
+   <ANAT>More often on sun exposed areas</ANAT>
+   <FM></FM>
+   <BM>In situ squamous cell carcinoma</BM>
+   <GEN></GEN>
+   <ETIO></ETIO>
+   <CLIN>As in common Bowen's carcinoma</CLIN>
+
+   <HIST>
+   Intraepidermaal groups of pale, large and variably atypical keratinocytes
+   (intercellular bridges\arrr).
+   </HIST>
+   <SPEC>PAS is negative</SPEC>
+   <IMM>CK10, CAM5.5, p16</IMM>
+   <MOL></MOL>
+
+   <DIFDG>
+   Paget's disease, extramammary Paget's disease
+   </DIFDG>
+
+   <PICLIST>
+      <PICGROUP TPS="rowsameheight2nocap">
+         <PICKL ID="bow-pag-prehled" CAPTPOS="pp"
+            EXT="png" WIDTH="0"  HEIGHT="15">
+            Bowen's carcinoma, pagetoid
+         </PICKL>
+         <PICKL ID="bow-pag-det" CAPTPOS="next"
+            EXT="png" WIDTH="30"  HEIGHT="15">
+            Bowen's carcinoma, pagetoid
+         </PICKL>
+      </PICGROUP>
+      <PICGROUP TPS="inbox">
+         <PICKL ID="bow-pag-inbox" CAPTPOS="0"
+            EXT="png" WIDTH="30"  HEIGHT="15">
+            Bowen's carcinoma, pagetoid
+         </PICKL>
+      </PICGROUP>
+   </PICLIST>
+
+</DGCARD>

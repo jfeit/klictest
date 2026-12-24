@@ -1,0 +1,35 @@
+<DGCARD ATOM="basal_keratotic">
+   <NAME L="en">Basalioma, keratinizing</NAME>
+
+   <SYN></SYN>
+   <TXT></TXT>
+
+   <AGE></AGE>
+   <FREQ>Uncommon</FREQ>
+   <ANAT></ANAT>
+   <FM></FM>
+   <BM></BM>
+   <CLIN></CLIN>
+
+   <HIST>Basalioma with focal metaplastic keratinisation.</HIST>
+   <SPEC></SPEC>
+   <IMM></IMM>
+   <MOL></MOL>
+
+   <DIFDG>Metatypic carcinoma (both basaloid and squamous components are malignant)</DIFDG>
+
+   <PICLIST>
+      <PICGROUP TPS="fulwidth">
+         <PICKL ID="basker-prehled" CAPTPOS="pp"
+            EXT="png" WIDTH="0"  HEIGHT="15">
+            Keratinizing basalioma
+         </PICKL>
+         <PICKL ID="basker-det" CAPTPOS="next"
+            EXT="png" WIDTH="35"  HEIGHT="15">
+            Keratinizing basalioma
+         </PICKL>
+      </PICGROUP>
+   </PICLIST>
+
+</DGCARD>
+

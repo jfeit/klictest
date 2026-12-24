@@ -1,0 +1,66 @@
+<DGCARD ATOM="seb_ca">
+   <NAME L="en">Sebaceous carcinoma</NAME>
+
+   <SYN></SYN>
+   <TXT></TXT>
+
+   <AGE>Elderly</AGE>
+   <FREQ>Rare</FREQ>
+   <ANAT>
+      <UL>
+         <LI><EM>periocular:</EM> eyelids</LI>
+         <LI><EM>extraocular:</EM> head, neck, other</LI>
+      </UL>
+   </ANAT>
+   <FM></FM>
+   <BM>Malignant</BM>
+   <GEN></GEN>
+   <ETIO></ETIO>
+   <CLIN>
+      <UL>
+         <LI><EM>periocular:</EM> papule (hordeolum)</LI>
+         <LI><EM>extraocular:</EM> papule, nodule, ulceration</LI>
+      </UL>
+   </CLIN>
+
+   <HIST>
+      <UL>
+         <LI><EM>low grade:</EM> mature sebocytes dominate</LI>
+         <LI><EM>high grade:</EM> basaloid cells, mitotic activity, atypia, necroses</LI>
+         <LI>sometimes intraepidermal pagetoid growth</LI>
+         <LI>sometimes focal keratinization or apocrine differentiation</LI>
+      </UL>
+   </HIST>
+   <SPEC>PAS+ in some cells</SPEC>
+   <IMM>EMA+, AR+</IMM>
+   <MOL></MOL>
+
+   <DIFDG>Sebaceoma, basalioma with sebaceous differentiation</DIFDG>
+
+   <PICLIST>
+      <PICGROUP TPS="rowsameheight3nocap">
+         <PICKL ID="sebac-carc-burg-9105-87" CAPTPOS="b"
+            EXT="jpg" WIDTH="15"  HEIGHT="15">
+            Sebaceous carcinoma
+         </PICKL>
+         <PICKL ID="sebca-det" CAPTPOS="next"
+            EXT="png" WIDTH="15"  HEIGHT="15">
+            Sebaceous carcinoma
+         </PICKL>
+         <PICKL ID="sebca-det1" CAPTPOS="next"
+            EXT="png" WIDTH="15"  HEIGHT="15">
+            Sebaceous carcinoma
+         </PICKL>
+      </PICGROUP>
+      <PICGROUP TPS="inbox">
+         <PICKL ID="sebca-inb" CAPTPOS="0"
+            EXT="png" WIDTH="25"  HEIGHT="15">
+            Sebaceous carcinoma
+         </PICKL>
+         <!-- <PICKL ID="sebca-det2" CAPTPOS="0"    -->
+         <!--    EXT="png" WIDTH="25"  HEIGHT="15"> -->
+         <!--    Sebaceous carcinoma                -->
+         <!-- </PICKL>                              -->
+      </PICGROUP>
+   </PICLIST>
+</DGCARD>

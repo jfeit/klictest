@@ -1,0 +1,50 @@
+<DGCARD ATOM="winer">
+   <NAME L="en">Dilated pore of Winer</NAME>
+
+   <SYN></SYN>
+   <TXT></TXT>
+
+   <AGE>Elderly</AGE>
+   <FREQ>Uncommon</FREQ>
+   <ANAT>Head, upper trunk</ANAT>
+   <FM></FM>
+   <BM>Benign</BM>
+   <GEN></GEN>
+   <ETIO></ETIO>
+   <CLIN></CLIN>
+
+   <HIST>
+      <UL>
+         <LI>wide open comedo-like cavity</LI>
+         <LI>contents: keratin</LI>
+         <LI>lining: epidermoid with irregular acanthotic projections, sometimes verrucous</LI>
+      </UL>
+   </HIST>
+   <SPEC></SPEC>
+   <IMM></IMM>
+   <MOL></MOL>
+
+   <DIFDG>Wide open epidermal cyst or
+      open comedo (no epithelial projections), trichofolliculoma
+      (usually is not wide open, projections mature into follicles),
+      pilar sheeth acanthoma</DIFDG>
+
+   <PICLIST>
+      <PICGROUP TPS="rowsameheight2nocap">
+         <PICKL ID="winer-5308-96-ss" CAPTPOS="b"
+            EXT="jpg" WIDTH="15"  HEIGHT="15">
+            Dilated pore of Winer
+         </PICKL>
+         <PICKL ID="winer-polodet" CAPTPOS="next"
+            EXT="png" WIDTH="15"  HEIGHT="15">
+            Dilated pore of Winer
+         </PICKL>
+      </PICGROUP>
+      <PICGROUP TPS="inbox">
+         <PICKL ID="winer-inb" CAPTPOS="0"
+            EXT="png" WIDTH="30"  HEIGHT="15">
+            Dilated pore of Winer
+         </PICKL>
+      </PICGROUP>
+   </PICLIST>
+</DGCARD>

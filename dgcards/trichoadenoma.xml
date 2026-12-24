@@ -1,0 +1,45 @@
+<DGCARD ATOM="trichoadenoma">
+   <NAME L="en">Trichoadenoma</NAME>
+
+   <SYN></SYN>
+   <TXT></TXT>
+
+   <AGE></AGE>
+   <FREQ>Rare</FREQ>
+   <ANAT>Face, buttocks</ANAT>
+   <FM></FM>
+   <BM>Benign</BM>
+   <GEN></GEN>
+   <ETIO></ETIO>
+   <CLIN></CLIN>
+
+   <HIST>
+      Accumulation of small epidermal cysts containing keratin
+      and islands of squamous epithelium.
+   </HIST>
+   <SPEC></SPEC>
+   <IMM></IMM>
+   <MOL></MOL>
+
+   <DIFDG></DIFDG>
+
+   <PICLIST>
+      <PICGROUP TPS="fulwidth">
+         <PICKL ID="trichoadenom-prehled" CAPTPOS="pp"
+            EXT="png" WIDTH="60"  HEIGHT="15">
+            Trichoadenoma
+         </PICKL>
+         <PICKL ID="trichoadenom-polodet" CAPTPOS="next"
+            EXT="png" WIDTH="39"  HEIGHT="15">
+            Trichoadenoma
+         </PICKL>
+      </PICGROUP>
+      <PICGROUP TPS="inbox">
+         <PICKL ID="trichoadenom-inb" CAPTPOS="0"
+            EXT="png" WIDTH="20"  HEIGHT="15">
+            Trichoadenoma
+         </PICKL>
+      </PICGROUP>
+   </PICLIST>
+
+</DGCARD>

@@ -1,0 +1,42 @@
+<DGCARD ATOM="folliculosebaceous_hamartoma">
+   <NAME L="en">Folliculosebaceous (cystic) hamartoma</NAME>
+
+   <SYN></SYN>
+   <TXT></TXT>
+
+   <AGE>(Young) adults</AGE>
+   <FREQ>Rare</FREQ>
+   <ANAT>Face and other locations</ANAT>
+   <FM></FM>
+   <BM>Benign</BM>
+   <GEN></GEN>
+   <ETIO></ETIO>
+   <CLIN>Papule up to 2\cm</CLIN>
+
+   <HIST>
+      <UL>
+         <LI>dilated or cystic follicular infundibulum</LI>
+         <LI>radiating sebaceous gland</LI>
+         <LI>surrounded by mesenchymal tissues (connective tissue, smooth muscle, fat\dots)</LI>
+      </UL>
+   </HIST>
+   <SPEC></SPEC>
+   <IMM></IMM>
+   <MOL></MOL>
+
+   <DIFDG></DIFDG>
+
+   <PICLIST>
+      <PICGROUP TPS="rowsameheight2nocap">
+         <PICKL ID="hamartoma-folliculoseb-11206-97-he-1,25x" CAPTPOS="b"
+            EXT="jpg" WIDTH="15"  HEIGHT="15">
+            Folliculosebaceous hamartoma
+         </PICKL>
+         <PICKL ID="hamartoma-folliculoseb-11206-97-he-10x" CAPTPOS="b"
+            EXT="jpg" WIDTH="15"  HEIGHT="15">
+            Folliculosebaceous (cystic) hamartoma
+         </PICKL>
+      </PICGROUP>
+   </PICLIST>
+
+</DGCARD>

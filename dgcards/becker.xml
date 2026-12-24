@@ -1,0 +1,34 @@
+<DGCARD ATOM="becker">
+   <NAME L="en">Melanosis of Becker</NAME>
+
+   <SYN>Becker's nevus</SYN>
+   <TXT></TXT>
+
+   <AGE>Adolescency, sometimes congenital</AGE>
+   <FREQ>Rare</FREQ>
+   <ANAT>Back, shoulder</ANAT>
+   <FM>More common in males</FM>
+   <BM>Benign</BM>
+   <GEN>Becker's nevus syndrome is combined with other abnormities.</GEN>
+   <ETIO></ETIO>
+   <CLIN>Unilateral large brown macule, sometimes hairy.</CLIN>
+
+   <HIST>Acanthosis, hyperpigmentation of the basal layer ot the epidermis,
+         slight hyperkeratosis, mild papillomatosis. Sometimes hypertrichosis and increased
+         number of smooth muscles in the reticular corium.</HIST>
+   <SPEC></SPEC>
+   <IMM></IMM>
+   <MOL></MOL>
+
+   <DIFDG></DIFDG>
+
+   <PICLIST>
+      <PICGROUP TPS="fulwidth">
+         <PICKL ID="becker" CAPTPOS="b"
+            EXT="png" WIDTH="15"  HEIGHT="15">
+            Melanosis Becker
+         </PICKL>
+      </PICGROUP>
+   </PICLIST>
+
+</DGCARD>

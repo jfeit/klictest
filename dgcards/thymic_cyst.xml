@@ -1,0 +1,28 @@
+<DGCARD ATOM="thymic_cyst">
+   <NAME L="en">Thymic cyst</NAME>
+
+   <SYN></SYN>
+   <TXT></TXT>
+
+   <AGE></AGE>
+   <FREQ>Rare</FREQ>
+   <ANAT>Mediastinum, neck (near thymus)</ANAT>
+   <FM></FM>
+   <BM>Benign</BM>
+   <ETIO></ETIO>
+   <CLIN></CLIN>
+
+   <HIST>
+      <UL>
+         <LI>lining of the cyst: squamous, cubic, cylindric, pseudostratified epithelium;</LI>
+         <LI>thymic tissue with Hassal bodies</LI>
+         <LI>resorptive granulomas with cholesterol clefts</LI>
+      </UL>
+   </HIST>
+   <SPEC></SPEC>
+   <IMM></IMM>
+   <MOL></MOL>
+
+   <DIFDG></DIFDG>
+
+</DGCARD>

@@ -1,0 +1,61 @@
+<DGCARD ATOM="vellus_hair_cyst">
+   <NAME L="en">Velus hair cyst</NAME>
+
+   <SYN></SYN>
+   <TXT></TXT>
+
+   <AGE>Children, young adults</AGE>
+   <FREQ>Uncommon</FREQ>
+   <ANAT>Chest, axillae, other</ANAT>
+   <FM></FM>
+   <BM>Benign</BM>
+   <GEN></GEN>
+   <ETIO></ETIO>
+   <CLIN>Multiple papules, up to 5\mm</CLIN>
+
+   <HIST>
+      <UL>
+         <LI>small cysts with thin epidermal lining</LI>
+         <LI>often no granular layer</LI>
+         <LI>contents: keratin and many thin velus hairs on cross section</LI>
+         <LI>sometimes focal trichilemmal keratinization (hybrid cysts)</LI>
+      </UL>
+   </HIST>
+   <SPEC></SPEC>
+   <IMM></IMM>
+   <MOL></MOL>
+
+   <DIFDG>Epidermal cysts, milia, steatocystoma</DIFDG>
+
+   <PICLIST>
+      <PICGROUP TPS="rowsameheight3nocap">
+         <PICKL ID="velushaircyst2" CAPTPOS="b"
+            EXT="png" WIDTH="15"  HEIGHT="15">
+            Velus hair cyst
+         </PICKL>
+         <PICKL ID="vellus-hair-cyst-658-2018-60x-he" CAPTPOS="next"
+            EXT="jpg" WIDTH="15"  HEIGHT="15">
+            Velus hair cyst
+         </PICKL>
+         <PICKL ID="velushaircystpolodetsch" CAPTPOS="next"
+            EXT="png" WIDTH="15"  HEIGHT="15">
+            Velus hair cyst
+         </PICKL>
+      </PICGROUP>
+      <PICGROUP TPS="inbox">
+         <PICKL ID="fe-vellus-hair-cyst-6431-01-he-20x" CAPTPOS="0"
+            EXT="jpg" WIDTH="18"  HEIGHT="15">
+            Velus hair cyst
+         </PICKL>
+      </PICGROUP>
+   </PICLIST>
+
+</DGCARD>
+
+
+<!-- vellus-hair-cyst-658-2018-60x-he.jpg        -->
+<!-- velushaircyst2.png                          -->
+<!-- velushaircyst-det.png                       -->
+<!-- vellus-hair-cyst-scharer-1765-05-40x-he.jpg -->
+<!-- fe-vellus-hair-cyst-6431-01-he-20x.jpg      -->
+<!-- velushaircystpolodetsch.png                 -->

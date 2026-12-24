@@ -1,0 +1,53 @@
+<DGCARD ATOM="adenoid_cystic_ca">
+   <NAME L="en">Adenoid cystic carcinoma</NAME>
+
+   <SYN></SYN>
+   <TXT></TXT>
+
+   <AGE>Elderly</AGE>
+   <FREQ>Rare</FREQ>
+   <ANAT>Scalp, neck, chest and other</ANAT>
+   <FM></FM>
+   <BM>Malignant, reccurs, metastases are rare</BM>
+   <GEN></GEN>
+   <ETIO></ETIO>
+   <CLIN>Slowly growing tumor, may ulcerate</CLIN>
+
+   <HIST>3 histological types: tubular, cribriform, solid.
+      <UL>
+         <LI>basaloid cells</LI>
+         <LI>cysts with mucin</LI>
+         <LI>grade 1: none or low atypia and mitotic activity</LI>
+         <LI>grade 3: mitotic activity, cellular atypia, necroses</LI>
+         <LI>perineural propagation</LI>
+      </UL>
+   </HIST>
+   <SPEC>Alcian blue, mucicarmine, colloidal iron</SPEC>
+   <IMM>EMA+, CK7+, CD117+, CD43+</IMM>
+   <MOL></MOL>
+
+   <DIFDG>
+      <UL>
+         <LI>primary cutaneous carcinoma: tubules with inner epithelial cells (EMA, Ber-EP4, CEA, CD117, CK7) and outer myoepithelial cells (p63, SMA, calponin)</LI>
+             cribriform carcinoma of the skin (CD43-)
+         <LI>directly from salivary gland (face)</LI>
+         <LI>metastasis (rare)</LI>
+         <LI>adenoid cystic basalioma</LI>
+      </UL>
+   </DIFDG>
+
+   <PICLIST>
+      <PICGROUP TPS="fulwidth">
+         <PICKL ID="acc-prehled" CAPTPOS="pp"
+            EXT="png" WIDTH="0"  HEIGHT="15">
+            Adenoid cystic carcinoma
+         </PICKL>
+         <PICKL ID="acc-det" CAPTPOS="next"
+            EXT="png" WIDTH="35"  HEIGHT="15">
+            Adenoid cystic carcinoma
+         </PICKL>
+      </PICGROUP>
+   </PICLIST>
+
+</DGCARD>
+

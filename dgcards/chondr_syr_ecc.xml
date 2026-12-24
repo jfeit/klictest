@@ -1,0 +1,54 @@
+<DGCARD ATOM="chondr_syr_ecc">
+   <NAME L="en">Chondroid syringoma, eccrine</NAME>
+
+   <SYN>Eccrine mixed tumor of sweat gland</SYN>
+   <TXT></TXT>
+
+   <AGE>Middle aged or elderly</AGE>
+   <FREQ>Rare</FREQ>
+   <ANAT>Mostly head, neck, extremities</ANAT>
+   <FM></FM>
+   <BM>Benign</BM>
+   <GEN></GEN>
+   <ETIO></ETIO>
+   <CLIN>Subcutaneous nodule</CLIN>
+
+   <HIST>
+      <UL>
+         <LI>small tubules</LI>
+         <LI>stroma is myxoid and/or chondroid</LI>
+         <LI>tumour is well circumscribed</LI>
+         <LI>stroma myxoid or chondroid</LI>
+         <LI>sometimes calcifications</LI>
+      </UL>
+   </HIST>
+   <SPEC>Stroma: alcian blue</SPEC>
+   <IMM>AE1/3, CK7, S100</IMM>
+   <MOL></MOL>
+
+   <DIFDG>Myoepithelioma</DIFDG>
+
+   <PICLIST>
+      <PICGROUP TPS="rowsameheight3nocap">
+         <PICKL ID="chondr-syr-eccr-6734-25-20x-he-prehled" CAPTPOS="b"
+            EXT="png" WIDTH="15"  HEIGHT="15">
+            Eccrine chondroid syringoma
+         </PICKL>
+         <PICKL ID="chondr-syr-eccr-6734-25-uni-20x-he-polodet" CAPTPOS="b"
+            EXT="png" WIDTH="15"  HEIGHT="15">
+            Eccrine chondroid syringoma
+         </PICKL>
+         <PICKL ID="chondr-syr-eccr-6734-25-uni-20x-he-chondropolodet" CAPTPOS="b"
+            EXT="png" WIDTH="15"  HEIGHT="15">
+            Eccrine chondroid syringoma
+         </PICKL>
+      </PICGROUP>
+      <PICGROUP TPS="inbox">
+         <PICKL ID="chondr-syr-eccr-6734-25-uni-20x-he-det" CAPTPOS="0"
+            EXT="png" WIDTH="35"  HEIGHT="15">
+            Eccrine chondroid syringoma
+         </PICKL>
+      </PICGROUP>
+   </PICLIST>
+
+</DGCARD>

@@ -1,0 +1,56 @@
+<DGCARD ATOM="m_paget">
+   <NAME L="en">Paget disease of the breast</NAME>
+
+   <SYN></SYN>
+   <TXT></TXT>
+
+   <AGE>Adults, elderly</AGE>
+   <FREQ>Uncommon</FREQ>
+   <ANAT>Areola mammae</ANAT>
+   <FM>Females</FM>
+   <BM>Malignant</BM>
+   <GEN></GEN>
+   <ETIO>Usually intraepidermal spread of ductal (NOS) or lobular carcinoma</ETIO>
+   <CLIN>Eczematoid changes of areola mammae</CLIN>
+
+   <HIST>
+      <UL>
+         <LI>atypical intraepidermal cells single or in groups in all levels of the epidermis</LI>
+         <LI>cells with large nuclei, pale cytoplasm, nucleoli</LI>
+         <LI>mitotic activity</LI>
+         <LI>variable acanthosis, sometimes hyperkeratosis, inflammation</LI>
+         <LI>sometimes deeper located breast carcinoma may be present</LI>
+      </UL>
+   </HIST>
+   <SPEC>PAS</SPEC>
+   <IMM>CK7, HER2, CAM5.2, EMA, ER sometimes</IMM>
+   <MOL></MOL>
+
+   <DIFDG>Extramammary Paget's disease, other intraepidermal pagetoid proliferations</DIFDG>
+
+   <PICLIST>
+      <PICGROUP TPS="fulwidth">
+         <PICKL ID="pagmam-prehled" CAPTPOS="b"
+            EXT="png" WIDTH="15"  HEIGHT="15">
+            Paget's disease
+         </PICKL>
+      </PICGROUP>
+      <PICGROUP TPS="fulwidth">
+         <PICKL ID="pagmam-pas" CAPTPOS="pp"
+            EXT="png" WIDTH="0"  HEIGHT="15">
+            Paget's disease, PAS and CK7
+         </PICKL>
+         <PICKL ID="pagmam-ck7" CAPTPOS="next"
+            EXT="png" WIDTH="34"  HEIGHT="15">
+            Paget's disease
+         </PICKL>
+      </PICGROUP>
+      <PICGROUP TPS="inbox">
+         <PICKL ID="pagmam-inb" CAPTPOS="0"
+            EXT="png" WIDTH="30"  HEIGHT="15">
+            Paget's disease
+         </PICKL>
+      </PICGROUP>
+   </PICLIST>
+
+</DGCARD>

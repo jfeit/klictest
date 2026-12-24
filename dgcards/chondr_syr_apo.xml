@@ -1,0 +1,50 @@
+<DGCARD ATOM="chondr_syr_apo">
+   <NAME L="en">Chondroid syringoma, apocrine</NAME>
+
+   <SYN>Apocrine mixed tumor of sweat gland</SYN>
+   <TXT></TXT>
+
+   <AGE>Middle aged or elderly</AGE>
+   <FREQ>Uncommon</FREQ>
+   <ANAT>Mostly head, neck</ANAT>
+   <FM></FM>
+   <BM>Benign</BM>
+   <GEN></GEN>
+   <ETIO></ETIO>
+   <CLIN>Subcutaneous nodule, up to 2\cm</CLIN>
+
+   <HIST>
+      <UL>
+         <LI>irregular and branching ducts or solid nests</LI>
+         <LI>apocrine differentiation</LI>
+         <LI>stroma is myxoid and/or chondroid</LI>
+         <LI>tumour is well circumscribed</LI>
+         <LI>sometimes keratinisation, hyalin globules, calcifications</LI>
+      </UL>
+   </HIST>
+   <SPEC>Stroma: alcian blue</SPEC>
+   <IMM>AE1/3, CEA, vimentin</IMM>
+   <MOL></MOL>
+
+   <DIFDG>Mixed tumor of salivary gland, myoepithelioma, chondroma</DIFDG>
+
+   <PICLIST>
+      <PICGROUP TPS="fulwidth">
+         <PICKL ID="chondorid-syringom-3510mdgk-6968-11-60x-he" CAPTPOS="pp"
+            EXT="jpg" WIDTH="0"  HEIGHT="15">
+            Chondroid syringoma, apocrine
+         </PICKL>
+         <PICKL ID="cho-syr-det" CAPTPOS="next"
+            EXT="png" WIDTH="35"  HEIGHT="15">
+            Chondroid syringoma, apocrine
+         </PICKL>
+      </PICGROUP>
+      <PICGROUP TPS="inbox">
+         <PICKL ID="cho-syr-inb" CAPTPOS="0"
+            EXT="png" WIDTH="30"  HEIGHT="15">
+            Chondroid syringoma, apocrine
+         </PICKL>
+      </PICGROUP>
+   </PICLIST>
+
+</DGCARD>

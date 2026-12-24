@@ -1,0 +1,52 @@
+<DGCARD ATOM="verruca_seb_clonal">
+   <NAME L="en">Clonal verruca seborrhoica</NAME>
+
+   <SYN>Clonal seborrhoic keratosis</SYN>
+   <TXT></TXT>
+
+   <AGE></AGE>
+   <FREQ>Uncommon</FREQ>
+   <ANAT></ANAT>
+   <FM></FM>
+   <BM></BM>
+   <GEN></GEN>
+   <ETIO></ETIO>
+   <CLIN></CLIN>
+
+   <HIST>
+      Borst-Jadassohn phenomenon: intraepidermal nests of somewhat paler cells
+      than those in surrouding epidermis; nuclei are regular, no mitotic activity.
+   </HIST>
+   <SPEC>PAS-</SPEC>
+   <IMM>CD10-, GATA3+</IMM>
+   <MOL></MOL>
+
+   <DIFDG>Intraepidermal poroma (hidroacanthoma) benign and malignant,
+      pagetoid Bowen's disease</DIFDG>
+
+   <PICLIST>
+      <PICGROUP TPS="fulwidth">
+         <PICKL ID="clonal-seb-ker-burgcoll69-60x-he" CAPTPOS="b"
+            EXT="jpg" WIDTH="15"  HEIGHT="15">
+            Clonal seborrhoic keratosis
+         </PICKL>
+      </PICGROUP>
+      <PICGROUP TPS="rowsameheight2nocap">
+         <PICKL ID="verseb-clonal1" CAPTPOS="b"
+            EXT="png" WIDTH="15"  HEIGHT="15">
+            Clonal seborrhoic keratosis
+         </PICKL>
+         <PICKL ID="verseb-clonal2" CAPTPOS="next"
+            EXT="png" WIDTH="15"  HEIGHT="15">
+            Clonal seborrhoic keratosis
+         </PICKL>
+      </PICGROUP>
+      <PICGROUP TPS="inbox">
+         <PICKL ID="verseb-clonal-inb" CAPTPOS="0"
+            EXT="png" WIDTH="25"  HEIGHT="15">
+            Clonal seborrhoic keratosis
+         </PICKL>
+      </PICGROUP>
+   </PICLIST>
+
+</DGCARD>

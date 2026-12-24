@@ -1,0 +1,68 @@
+<DGCARD ATOM="knucklepads">
+   <NAME L="en">Knuckle pads</NAME>
+
+   <SYN></SYN>
+   <TXT></TXT>
+
+   <AGE></AGE>
+   <FREQ>Rare</FREQ>
+   <ANAT>Interphalangeal and metacarpophalangeal joints of the hands</ANAT>
+   <FM></FM>
+   <BM>Benign</BM>
+   <GEN></GEN>
+   <ETIO>
+      <UL>
+         <LI>Reactive reactive epidermal change</LI>
+         <LI>Fibromatosis</LI>
+         <LI>Familial</LI>
+      </UL>
+   </ETIO>
+   <CLIN>
+      <EM>Dorsal</EM> aspects of the joints
+      <UL>
+         <LI><EM>Reactive hyperkeratoses</EM> affecting the epidermis only~\arrr</LI>
+         <LI><EM>Fibromatosis:</EM> deep fibrotic nodules and reactive epidermal changes</LI>
+      </UL>
+   </CLIN>
+
+   <HIST>
+      <UL>
+         <LI><EM>Hyperkeratotic:</EM> thickened epidermis with thickened granular layer and hyperkeratosis</LI>
+         <LI><EM>Fibromatous:</EM> deep fibrotic nodules of variable cellularity</LI>
+      </UL>
+   </HIST>
+   <SPEC></SPEC>
+   <IMM>SMA+ in fibromatous variant</IMM>
+   <MOL></MOL>
+
+   <DIFDG><EM>Pachydermodactyly:</EM> fibrous thickenning of <EM>lateral</EM> aspects of the interphalangeal joints</DIFDG>
+
+   <PICLIST>
+      <PICGROUP TPS="inbox">
+         <PICKL ID="knucklepads-inb" CAPTPOS="0"
+            EXT="png" WIDTH="15"  HEIGHT="15">
+            Knuckle pads, hyperkeratosis
+         </PICKL>
+      </PICGROUP>
+      <PICGROUP TPS="rowsameheight2nocap">
+         <PICKL ID="knuckle-pads-81489-25-20x-he-2-prehled" CAPTPOS="b"
+            EXT="png" WIDTH="15"  HEIGHT="15">
+            Knuckle pads, deep fibromatous nodules
+         </PICKL>
+         <PICKL ID="knuckle-pads-81489-25-20x-he-5-det" CAPTPOS="b"
+            EXT="png" WIDTH="15"  HEIGHT="15">
+            Knuckle pads, deep fibromatous nodules
+         </PICKL>
+      </PICGROUP>
+   </PICLIST>
+
+</DGCARD>
+
+<!-- knuckle-pads-81489-25-20x-he-2-prehled.png -->
+<!-- knuckle-pads-81489-25-20x-he-5-det.png     -->
+<!-- knuckle-pads-81489-25-20x-he-2-det.png     -->
+<!-- knuckle-pads-81489-25-20x-he-5-prehled.png -->
+<!-- knuckle-pads-81489-25-20x-he-5-det1.png    -->
+<!-- knuckle-pads-81489-25-20x-he-7-prehled.png -->
+<!-- knuckle-pads-81489-25-20x-he-7-det.png     -->
+

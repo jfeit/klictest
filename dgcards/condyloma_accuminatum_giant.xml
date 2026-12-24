@@ -1,0 +1,37 @@
+<DGCARD ATOM="condyloma_accuminatum_giant">
+   <NAME L="en">Condyloma giant of Buschke Lowenstein</NAME>
+
+   <SYN></SYN>
+   <TXT></TXT>
+
+   <AGE>Any</AGE>
+   <FREQ>Rare</FREQ>
+   <ANAT>Anogenital area</ANAT>
+   <FM></FM>
+   <BM>Low malignancy, may change into common squamous cell carcinoma</BM>
+   <ETIO>HPV (6, 11 usually, 16, 18 with higher risk)</ETIO>
+   <CLIN>Exophytic, cauliflower tumor larger than 3~cm</CLIN>
+
+   <HIST>Resembles large condyloma (shape, koilocytic changes); mitotic
+   activity is usually low.</HIST>
+   <SPEC></SPEC>
+   <IMM></IMM>
+   <MOL>HPV</MOL>
+
+   <DIFDG></DIFDG>
+
+   <PICLIST>
+      <PICGROUP TPS="fulwidth">
+         <PICKL ID="condyl-giant-3798-01-40x-he" CAPTPOS="pp"
+            EXT="jpg" WIDTH="0"  HEIGHT="15">
+            Giant condyloma accuminatum
+         </PICKL>
+         <PICKL ID="giant-cond-cut" CAPTPOS="next"
+            EXT="png" WIDTH="35"  HEIGHT="15">
+            Giant condyloma accuminatum
+         </PICKL>
+      </PICGROUP>
+   </PICLIST>
+
+</DGCARD>
+

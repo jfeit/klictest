@@ -1,0 +1,49 @@
+<DGCARD ATOM="malherb_mal">
+   <NAME L="en">Malignant pilomatricoma</NAME>
+
+   <SYN>Pilomatrical carcinoma</SYN>
+   <TXT></TXT>
+
+   <AGE></AGE>
+   <FREQ>Rare</FREQ>
+   <ANAT></ANAT>
+   <FM></FM>
+   <BM>Malignant</BM>
+   <GEN></GEN>
+   <ETIO></ETIO>
+   <CLIN>Malignant tumor, size  to several centimeters.</CLIN>
+
+   <HIST>Malignant infiltrative tumor with focal keratinisation
+      and ghost cells. High mitotic activity, necroses (but mitotic
+      activity in basophilic areas is not sign of malignancy).
+   </HIST>
+   <SPEC></SPEC>
+   <IMM></IMM>
+   <MOL></MOL>
+
+   <DIFDG>Squamous cell carcinoma</DIFDG>
+
+   <PICLIST>
+      <PICGROUP TPS="rowsameheight3nocap">
+         <PICKL ID="malh-ca-prehled" CAPTPOS="b"
+            EXT="png" WIDTH="15"  HEIGHT="15">
+            Trichomatrical carcinoma
+         </PICKL>
+         <PICKL ID="malh-ca-det1" CAPTPOS="next"
+            EXT="png" WIDTH="15"  HEIGHT="15">
+            Trichomatrical carcinoma
+         </PICKL>
+         <PICKL ID="malh-ca-det2" CAPTPOS="next"
+            EXT="png" WIDTH="15"  HEIGHT="15">
+            Trichomatrical carcinoma
+         </PICKL>
+      </PICGROUP>
+      <PICGROUP TPS="inbox">
+         <PICKL ID="malh-ca-inb-mit" CAPTPOS="0"
+            EXT="png" WIDTH="25"  HEIGHT="15">
+            Trichomatrical carcinoma
+         </PICKL>
+      </PICGROUP>
+   </PICLIST>
+
+</DGCARD>

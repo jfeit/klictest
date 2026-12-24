@@ -1,0 +1,47 @@
+<DGCARD ATOM="mal_nod_hidrad">
+   <NAME L="en">Nodular hidradenoma, malignant</NAME>
+
+   <SYN></SYN>
+   <TXT></TXT>
+
+   <AGE></AGE>
+   <FREQ>Very rare</FREQ>
+   <ANAT></ANAT>
+   <FM></FM>
+   <BM>Malignant</BM>
+   <ETIO>Malignant transformation of hidradenoma or de novo</ETIO>
+   <CLIN></CLIN>
+
+   <HIST>Large tumor with high mitotic activity, infiltrative growth</HIST>
+   <SPEC></SPEC>
+   <IMM></IMM>
+   <MOL></MOL>
+
+   <DIFDG>Other adenocarcinomas</DIFDG>
+
+   <PICLIST>
+      <PICGROUP TPS="fulwidth">
+         <PICKL ID="apo-hidrad-ca-burg-vp2-6294-84" CAPTPOS="pp"
+            EXT="jpg" WIDTH="0"  HEIGHT="15">
+            Hidradenocarcinoma
+         </PICKL>
+         <PICKL ID="malhidrad-det" CAPTPOS="next"
+            EXT="png" WIDTH="35"  HEIGHT="15">
+            Hidradenocarcinoma
+         </PICKL>
+      </PICGROUP>
+      <PICGROUP TPS="inbox">
+         <PICKL ID="malhidrad-infi" CAPTPOS="0"
+            EXT="png" WIDTH="25"  HEIGHT="15">
+            Hidradenocarcinoma
+         </PICKL>
+      </PICGROUP>
+
+   </PICLIST>
+
+</DGCARD>
+
+<!-- <PICKL ID="malhidrad" CAPTPOS="0"     -->
+<!--    EXT="png" WIDTH="25"  HEIGHT="15"> -->
+<!--    Hidradenocarcinoma                 -->
+<!-- </PICKL>                              -->

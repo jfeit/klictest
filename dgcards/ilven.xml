@@ -1,0 +1,39 @@
+<DGCARD ATOM="ilven">
+   <NAME L="en">Inflammatory linear epidermal nevus (ILVEN)</NAME>
+
+   <SYN></SYN>
+   <TXT>Variant of epidermal nevus.</TXT>
+
+   <AGE>Children</AGE>
+   <FREQ>Rare</FREQ>
+   <ANAT>Mostly lower extremities and buttocks</ANAT>
+   <FM></FM>
+   <BM>Benign</BM>
+   <ETIO></ETIO>
+   <CLIN>Pruritic hyperkeratotic papules along the Blaschko lines, unilateral.</CLIN>
+   <HIST>
+      <UL>
+         <LI>psoriasiform acanthosis</LI>
+         <LI>dilatation of papillae, focal parakeratosis (resembles psoriasis)</LI>
+         <LI>variable inflammatory infiltrate, sometimes spongiosis</LI>
+      </UL>
+   </HIST>
+   <SPEC></SPEC>
+   <IMM></IMM>
+   <MOL></MOL>
+
+   <DIFDG>Psoriasis (clinical information is important)</DIFDG>
+
+   <PICLIST>
+      <PICGROUP TPS="fulwidth">
+         <PICKL ID="ilven1" CAPTPOS="pp"
+            EXT="png" WIDTH="66"  HEIGHT="15">
+            Inflammatory linear epidermal nevus (ILVEN)
+         </PICKL>
+         <PICKL ID="ilvendet" CAPTPOS="next"
+            EXT="png" WIDTH="33"  HEIGHT="15">
+         </PICKL>
+      </PICGROUP>
+   </PICLIST>
+
+</DGCARD>

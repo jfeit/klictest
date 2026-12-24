@@ -1,0 +1,65 @@
+<DGCARD ATOM="epidermolytic_acanthoma">
+   <NAME L="en">Epidermolytic acanthoma</NAME>
+
+   <SYN></SYN>
+   <TXT></TXT>
+
+   <AGE></AGE>
+   <FREQ>Uncommon</FREQ>
+   <ANAT></ANAT>
+   <FM></FM>
+   <BM></BM>
+   <GEN></GEN>
+   <ETIO></ETIO>
+   <CLIN>
+   Wart-like lesions, solitary or multiple
+   </CLIN>
+
+   <HIST>Epidermolytic hyperkeratosis:
+      <UL>
+         <LI>hyperkeratosis</LI>
+         <LI>granular and vacuolar degeneration of the upper parts of the epidermis</LI>
+         <LI>increased mitotic activity of lower parts of the epidermis</LI>
+         <LI>bacterial colonisation</LI>
+      </UL>
+   </HIST>
+   <SPEC></SPEC>
+   <IMM></IMM>
+   <MOL></MOL>
+
+   <DIFDG>Distribution:
+      <UL>
+         <LI>generalized\emdash ichthyosis hystrix, bulous ichthyosis</LI>
+         <LI>widespread\emdash epidermal nevus</LI>
+         <LI>focal: epidermolytic acanthoma</LI>
+         <LI>small (accidental) epidermal foci seen sometimes in skin biopsies near other lesions (tumors, verrucae\dots)</LI>
+         <LI>other (see special literature)</LI>
+      </UL>
+   </DIFDG>
+
+   <PICLIST>
+      <PICGROUP TPS="fulwidth">
+         <PICKL ID="epiddermol-aka-prehled" CAPTPOS="pp"
+            EXT="png" WIDTH="0"  HEIGHT="15">
+            Epidermolytic acanthoma
+         </PICKL>
+         <PICKL ID="epiddermol-aka-det" CAPTPOS="next"
+            EXT="png" WIDTH="34"  HEIGHT="15">
+            Epidermolytic acanthoma
+         </PICKL>
+      </PICGROUP>
+      <PICGROUP TPS="fulwidth">
+         <PICKL ID="epidermolyt-akantom-82389-2026-20x-he-prehled" CAPTPOS="b"
+            EXT="png" WIDTH="0"  HEIGHT="15">
+            Epidermolytic acanthoma
+         </PICKL>
+      </PICGROUP>
+      <PICGROUP TPS="inbox">
+         <PICKL ID="epiddermol-aka-inb" CAPTPOS="0"
+            EXT="png" WIDTH="30"  HEIGHT="15">
+            Epidermolytic acanthoma
+         </PICKL>
+      </PICGROUP>
+   </PICLIST>
+
+</DGCARD>

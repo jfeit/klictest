@@ -1,0 +1,67 @@
+<DGCARD ATOM="grawitz_meta">
+   <NAME L="en">Grawitz carcinoma, metastasis</NAME>
+
+   <SYN></SYN>
+   <TXT></TXT>
+
+   <AGE></AGE>
+   <FREQ>Rare</FREQ>
+   <ANAT></ANAT>
+   <FM></FM>
+   <BM>Malignant\emdash metastasis</BM>
+   <GEN></GEN>
+   <ETIO></ETIO>
+   <CLIN>Nodules of variable size</CLIN>
+
+   <HIST>
+      <UL>
+         <LI>usually solid tumor, at least partially of pale cells</LI>
+         <LI>sarcomatoid variant: high grade anaplastic tumor, spindle cells</LI>
+         <LI>mitotic activity is variable</LI>
+      </UL>
+   </HIST>
+   <SPEC>Pale cells are PAS+</SPEC>
+   <IMM>Vimentin+, CD10+, AE1/3+, RCC+, PAX8+</IMM>
+   <MOL></MOL>
+
+   <DIFDG>Clear cell nodular hidrocystoma, clear cell angiofibroma,
+      perivascular epithelioid cell tumor (PEComa), clear cell sarcoma</DIFDG>
+
+   <PICLIST>
+      <PICGROUP TPS="fulwidth">
+         <PICKL ID="grawmeta-2827-25-unil-20x-he-prehled" CAPTPOS="pp"
+            EXT="png" WIDTH="0"  HEIGHT="15">
+            Grawitz carcinoma, metastasis
+         </PICKL>
+         <PICKL ID="grawmeta-2827-25-unil-20x-he-det" CAPTPOS="next"
+            EXT="png" WIDTH="34"  HEIGHT="15">
+            Grawitz carcinoma, metastasis
+         </PICKL>
+      </PICGROUP>
+      <PICGROUP TPS="inbox">
+         <PICKL ID="grawmeta-2827-25-unil-20x-he-inb" CAPTPOS="0"
+            EXT="png" WIDTH="22"  HEIGHT="15">
+            Grawitz carcinoma, metastasis
+         </PICKL>
+      </PICGROUP>
+      <PICGROUP TPS="rowsameheight4nocap">
+         <PICKL ID="grawmeta-2827-25-unil-20x-vim-det" CAPTPOS="b"
+            EXT="png" WIDTH="0"  HEIGHT="15">
+            Grawitz carcinoma, metastasis: vimentin, AE1/3, CD10 and PAX2
+         </PICKL>
+         <PICKL ID="grawitz-meta-930-25-20x-ae13-det" CAPTPOS="b"
+            EXT="png" WIDTH="0"  HEIGHT="15">
+            Grawitz carcinoma, metastasis
+         </PICKL>
+         <PICKL ID="grawmeta-2827-25-unil-20x-cd10-det" CAPTPOS="b"
+            EXT="png" WIDTH="0"  HEIGHT="15">
+            Grawitz carcinoma, metastasis
+         </PICKL>
+         <PICKL ID="grawmeta-2827-25-unil-20x-pax2-det" CAPTPOS="b"
+            EXT="png" WIDTH="0"  HEIGHT="15">
+            Grawitz carcinoma, metastasis
+         </PICKL>
+      </PICGROUP>
+   </PICLIST>
+
+</DGCARD>

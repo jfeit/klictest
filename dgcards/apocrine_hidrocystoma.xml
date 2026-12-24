@@ -1,0 +1,44 @@
+<DGCARD ATOM="apocrine_hidrocystoma">
+   <NAME L="en">Hidrocystoma, apocrine</NAME>
+
+   <SYN></SYN>
+   <TXT></TXT>
+
+   <AGE></AGE>
+   <FREQ>Uncommon</FREQ>
+   <ANAT></ANAT>
+   <FM></FM>
+   <BM>Benign</BM>
+   <ETIO></ETIO>
+   <CLIN>Nodule, size up to 1\cm</CLIN>
+
+   <HIST>
+   Solitary cyst with usually flattened lining, focally with apocrine secretion.
+   </HIST>
+   <SPEC></SPEC>
+   <IMM></IMM>
+   <MOL></MOL>
+
+   <DIFDG></DIFDG>
+
+   <PICLIST>
+      <PICGROUP TPS="fulwidth">
+         <PICKL ID="apocrine-hidrocystoma-scharer-17762-03-40x-he" CAPTPOS="pp"
+            EXT="jpg" WIDTH="0"  HEIGHT="15">
+            Apocrine hidrocystoma
+         </PICKL>
+         <PICKL ID="hidrocystoma-det2" CAPTPOS="next"
+            EXT="png" WIDTH="35"  HEIGHT="15">
+            Apocrine hidrocystoma
+         </PICKL>
+      </PICGROUP>
+      <PICGROUP TPS="inbox">
+         <PICKL ID="hidrocystoma-det1" CAPTPOS="0"
+            EXT="png" WIDTH="22"  HEIGHT="15">
+            Apocrine hidrocystoma
+         </PICKL>
+      </PICGROUP>
+
+   </PICLIST>
+
+</DGCARD>

@@ -1,0 +1,41 @@
+<DGCARD ATOM="metaplastic_synovial_cyst">
+   <NAME L="en">Metaplastic synovial cyst</NAME>
+
+   <SYN></SYN>
+   <TXT></TXT>
+
+   <AGE></AGE>
+   <FREQ>Rare</FREQ>
+   <ANAT></ANAT>
+   <FM></FM>
+   <BM>Benign</BM>
+   <ETIO>Trauma, chronic irritation</ETIO>
+   <CLIN>Areas of scarring after surgery or trauma; cystic lesion</CLIN>
+
+   <HIST>
+   Cyst lined with (papillary) metaplastic synovia, scarring.
+   </HIST>
+   <SPEC></SPEC>
+   <IMM>AE1/3 neg, vimentin positive, D2-40 positive</IMM>
+   <MOL></MOL>
+
+   <PICLIST>
+      <PICGROUP TPS="fulwidth">
+         <PICKL ID="metapl-synov-cysta-81017-25-20x-he-prehled" CAPTPOS="pp"
+            EXT="png" WIDTH="0"  HEIGHT="15">
+            Metaplastic synovial cyst, HE and D2-40 (lining and lymphatics are positive, blood vessels negative)
+         </PICKL>
+         <PICKL ID="metapl-synov-cysta-81017-25-20x-d240-det" CAPTPOS="next"
+            EXT="png" WIDTH="34"  HEIGHT="15">
+         </PICKL>
+      </PICGROUP>
+      <PICGROUP TPS="inbox">
+         <PICKL ID="metapl-synov-cysta-81017-25-20x-he-inb" CAPTPOS="0"
+            EXT="png" WIDTH="16"  HEIGHT="15">
+         </PICKL>
+      </PICGROUP>
+   </PICLIST>
+
+   <DIFDG></DIFDG>
+
+</DGCARD>

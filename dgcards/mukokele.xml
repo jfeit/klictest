@@ -1,0 +1,42 @@
+<DGCARD ATOM="mukokele">
+   <NAME L="en">Mucocele</NAME>
+
+   <SYN></SYN>
+   <TXT></TXT>
+
+   <AGE></AGE>
+   <FREQ>Common</FREQ>
+   <ANAT>Lip, buccal mucosa, sublingual</ANAT>
+   <GEN></GEN>
+   <BM>Benign</BM>
+   <ETIO>Mucous escape (trauma of the salivary duct)</ETIO>
+   <CLIN></CLIN>
+
+   <HIST>Mucin escape, histiocytes, inflammation</HIST>
+   <SPEC>Alcian blue</SPEC>
+   <IMM></IMM>
+   <MOL></MOL>
+
+   <DIFDG>Cystic dilatation of obstructed salivary duct:
+      has epithelial lining (columnar, cuboidal, metaplastic squamous)</DIFDG>
+
+   <PICLIST>
+      <PICGROUP TPS="rowsameheight2">
+         <PICKL ID="mukoidcyste-299-92-he-1,25x" CAPTPOS="b"
+            EXT="jpg" WIDTH="60"  HEIGHT="40">
+            Mucocele
+         </PICKL>
+         <PICKL ID="mucocele-8294-01-he-10x" CAPTPOS="b"
+            EXT="jpg" WIDTH="35"  HEIGHT="40">
+            Mucocele, detail, mucophages (right)
+         </PICKL>
+      </PICGROUP>
+      <PICGROUP TPS="inbox">
+         <PICKL ID="fe-mukoidcyste-299-92-alcbl-20x-rot" CAPTPOS="0"
+            EXT="jpg" WIDTH="12"  HEIGHT="15">
+            Mucocele
+         </PICKL>
+      </PICGROUP>
+   </PICLIST>
+
+</DGCARD>

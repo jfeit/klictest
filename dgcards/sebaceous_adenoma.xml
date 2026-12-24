@@ -1,0 +1,49 @@
+<DGCARD ATOM="sebaceous_adenoma">
+   <NAME L="en">Sebaceous adenoma</NAME>
+
+   <SYN></SYN>
+   <TXT></TXT>
+
+   <AGE>Elderly</AGE>
+   <FREQ>Uncommon</FREQ>
+   <ANAT>Head</ANAT>
+   <FM></FM>
+   <BM>Benign</BM>
+   <GEN></GEN>
+   <ETIO></ETIO>
+   <CLIN>Nodule or nodules, size several millimeters</CLIN>
+
+   <HIST>
+      <UL>
+         <LI>large sebaceous nodules</LI>
+         <LI>some connected to the epidermal surface</LI>
+         <LI>basaloid cells on periphery of the lobules (more layers, at least focally)</LI>
+         <LI>sebaceous differentiation in the centre, mature sebaceous cell outnumber basaloid cells</LI>
+      </UL>
+   </HIST>
+   <SPEC></SPEC>
+   <IMM></IMM>
+   <MOL></MOL>
+
+   <DIFDG>Sebaceous hyperplasia: layer of basaloid cells is thin, regular</DIFDG>
+
+   <PICLIST>
+      <PICGROUP TPS="fulwidth">
+         <PICKL ID="sebacadenom-prehled" CAPTPOS="pp"
+            EXT="png" WIDTH="59"  HEIGHT="15">
+            Sebaceous adenoma
+         </PICKL>
+         <PICKL ID="sebacadenom-det" CAPTPOS="next"
+            EXT="png" WIDTH="40"  HEIGHT="15">
+            Sebaceous adenoma
+         </PICKL>
+      </PICGROUP>
+      <PICGROUP TPS="inbox">
+         <PICKL ID="fe-seb-aden-7846-00-he-40x" CAPTPOS="0"
+            EXT="jpg" WIDTH="25"  HEIGHT="15">
+            Sebaceous adenoma
+         </PICKL>
+      </PICGROUP>
+   </PICLIST>
+
+</DGCARD>

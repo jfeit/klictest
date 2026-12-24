@@ -1,0 +1,46 @@
+<DGCARD ATOM="verruca_vulgaris">
+   <NAME L="en">Verruca vulgaris</NAME>
+
+   <SYN></SYN>
+   <TXT></TXT>
+
+   <AGE></AGE>
+   <FREQ>Common</FREQ>
+   <ANAT></ANAT>
+   <FM></FM>
+   <BM>Benign</BM>
+   <GEN></GEN>
+   <ETIO>HPV 2, ,1, 4, 27, 7</ETIO>
+   <CLIN>Papule, usually hyperkeratotic surface</CLIN>
+
+   <HIST>Epidermas papilloma with christmas tree parakeratosis.
+   Sometimes irritation, lymphocytic or lichenoid infiltrate,
+   bleeding within keratin.</HIST>
+   <SPEC></SPEC>
+   <IMM></IMM>
+   <MOL></MOL>
+
+   <DIFDG></DIFDG>
+
+   <PICLIST>
+      <PICGROUP TPS="fulwidth">
+         <PICKL ID="verr-vulg-cornu-cutaneum-jfeit-16181-07-20x-he" CAPTPOS="pp"
+            EXT="jpg" WIDTH="0"  HEIGHT="15">
+            Hyperkeratotic vulgar verruca; bellow anti-HPV antibody
+         </PICKL>
+         <PICKL ID="fe-verruca-hpv-posit-40x" CAPTPOS="next"
+            EXT="jpg" WIDTH="35"  HEIGHT="15">
+         </PICKL>
+         <!-- <PICKL ID="vervulgstrompara" CAPTPOS="next" -->
+         <!--    EXT="png" WIDTH="35"  HEIGHT="15">       -->
+         <!-- </PICKL>                                    -->
+      </PICGROUP>
+      <PICGROUP TPS="inbox">
+         <PICKL ID="verrvulg-koil" CAPTPOS="0"
+            EXT="png" WIDTH="25"  HEIGHT="15">
+         </PICKL>
+      </PICGROUP>
+   </PICLIST>
+
+</DGCARD>
+

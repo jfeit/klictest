@@ -1,0 +1,32 @@
+<DGCARD ATOM="malignant_poroma">
+   <NAME L="en">Poroma, malignant</NAME>
+
+   <SYN>Porocarcinoma</SYN>
+   <TXT></TXT>
+
+   <AGE>Elderly</AGE>
+   <FREQ>Rare</FREQ>
+   <ANAT>Extremities</ANAT>
+   <FM></FM>
+   <BM>Malignant, metastases</BM>
+   <GEN></GEN>
+   <ETIO></ETIO>
+   <CLIN></CLIN>
+
+   <HIST>Intraepidermal and dermal growth, mitotic activity:
+      <UL>
+         <LI><EM>intraepidermal part:</EM> atypical cells and nests of cells</LI>
+         <LI><EM>dermal part:</EM> sheets and nodules of atypical cells connected
+            to the epidermis</LI>
+         <LI>duct formation</LI>
+         <LI>sometimes squamous differentiation</LI>
+         <LI>rarely high grade sarcomatoid areas</LI>
+      </UL>
+   </HIST>
+   <SPEC></SPEC>
+   <IMM>p16+</IMM>
+   <MOL></MOL>
+
+   <DIFDG></DIFDG>
+
+</DGCARD>

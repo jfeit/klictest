@@ -1,0 +1,53 @@
+<DGCARD ATOM="lymphom_pagetoid">
+   <NAME L="en">Pagetoid lymphoma</NAME>
+
+   <SYN></SYN>
+   <TXT>T~skin lymphomas with epidermotropism (mycosis fungoides, pagetoid reticulosis\dots);
+      out of scope of this book</TXT>
+
+   <AGE></AGE>
+   <FREQ></FREQ>
+   <ANAT></ANAT>
+   <FM></FM>
+   <BM>Malignant</BM>
+   <GEN></GEN>
+   <ETIO></ETIO>
+   <CLIN></CLIN>
+
+   <HIST>
+   Atypical lymphocytes within the (superficial) corium entering into the epidermis.
+   </HIST>
+   <SPEC></SPEC>
+   <IMM>
+      T-cell markers (CD3)
+   </IMM>
+   <MOL></MOL>
+
+   <DIFDG></DIFDG>
+
+   <PICLIST>
+      <PICGROUP TPS="fulwidth">
+         <PICKL ID="mf-pagetoid" CAPTPOS="b"
+            EXT="png" WIDTH="15"  HEIGHT="15">
+            Pagetoid T-lymphoma: mycosis fungoides
+         </PICKL>
+      </PICGROUP>
+      <PICGROUP TPS="fulwidth">
+         <PICKL ID="pagret1" CAPTPOS="b"
+            EXT="png" WIDTH="15"  HEIGHT="15">
+            Pagetoid T-lymphoma: pagetoid reticulosis
+         </PICKL>
+      </PICGROUP>
+      <PICGROUP TPS="rowsameheight2">
+         <PICKL ID="pagret-bu-he" CAPTPOS="b"
+            EXT="png" WIDTH="15"  HEIGHT="15">
+            Pagetoid reticulosis, HE
+         </PICKL>
+         <PICKL ID="pagret-bu-cd3" CAPTPOS="b"
+            EXT="png" WIDTH="15"  HEIGHT="15">
+            Pagetoid reticulosis, CD3
+         </PICKL>
+      </PICGROUP>
+   </PICLIST>
+
+</DGCARD>

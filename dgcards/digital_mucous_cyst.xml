@@ -1,0 +1,41 @@
+
+<DGCARD ATOM="digital_mucous_cyst">
+   <NAME L="en">Digital mucous pseudocyst</NAME>
+
+   <SYN>Digital myxoid cyst</SYN>
+   <TXT></TXT>
+
+   <AGE>Elderly, more common in women</AGE>
+   <FREQ>Sporadic</FREQ>
+   <ANAT>Distal phalangs, near the nail, nailbed</ANAT>
+   <FM></FM>
+   <BM>Benign</BM>
+   <CLIN>Papule, no pain</CLIN>
+
+   <HIST>Mucin accumulation, fibroblasts, no lining
+      <INPIC ID="dorsal-mukoid-cyste-burg-2029-89-alc-cut"
+         POS="r" WIDTH="0.1"></INPIC>
+   </HIST>
+   <SPEC>Alcian blue</SPEC>
+   <IMM></IMM>
+   <MOL></MOL>
+
+   <DIFDG>Similar to ganglion (which may occur in other locations)</DIFDG>
+
+   <PICLIST>
+      <PICGROUP TPS="fulwidth">
+         <PICKL ID="muc-pseudocysta-prstu-1693-2018-20x-he" CAPTPOS="pp"
+            EXT="jpg" WIDTH="0">Mucinous pseudocyst of the finger
+         </PICKL>
+         <PICKL ID="dorsal-mukoid-cyste-burg-2029-89-alc-cut" CAPTPOS="next"
+            EXT="jpg" WIDTH="35">Mucinous pseudocyst of the finger
+         </PICKL>
+      </PICGROUP>
+      <PICGROUP TPS="inbox">
+         <PICKL ID="muc-pseudocysta-prstu-1693-2018-20x-he-cut" CAPTPOS="0"
+            EXT="png" WIDTH="30" HEIGHT="15">Mucinous pseudocyst of the finger
+         </PICKL>
+      </PICGROUP>
+   </PICLIST>
+
+</DGCARD>

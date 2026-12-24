@@ -1,0 +1,51 @@
+<DGCARD ATOM="nevus_sebaceus">
+   <NAME L="en">Nevus sebaceus of Jadassohn</NAME>
+
+   <SYN></SYN>
+   <TXT></TXT>
+
+   <AGE>Congenital</AGE>
+   <FREQ>Uncomon</FREQ>
+   <ANAT>Scalp, face, forehead, rarely other location</ANAT>
+   <GEN>Some congenital syndromes signs include nevus sebaceus</GEN>
+   <BM>Benign</BM>
+   <ETIO></ETIO>
+   <CLIN>Patch or tumor of variable size (up to several centimeters), sometimes accompanied by
+      other (benign) skin tumor; enlarging during puberty</CLIN>
+
+   <HIST>
+   <UL>
+      <LI>flat to verrucous</LI>
+      <LI>irregular acanthosis, ev. papillomatosis</LI>
+      <LI>hyperkeratosis (no parakeratosis unless irritated)</LI>
+      <LI>sebaceous glands (after puberty)</LI>
+      <LI>other possible changes: pigmentation, combination with other tumors (e.g. syringocystadenoma papilliferum), eccrine sweat glands anomalies</LI>
+   </UL>
+   </HIST>
+   <SPEC></SPEC>
+   <IMM></IMM>
+   <MOL></MOL>
+
+   <DIFDG>
+      <UL>
+      <LI>\emph{Epidermal nevus:} no sebaceous glands, location: extremities, trunk</LI>
+      <LI>\emph{Sebaceous hyperplasia:} no epidermal anomalies, not papillomatous</LI>
+      </UL>
+   </DIFDG>
+
+   <PICLIST>
+      <PICGROUP TPS="fulwidth">
+         <PICKL ID="sebac-nevus-6678-03-20x-he" CAPTPOS="b"
+            EXT="jpg" WIDTH="15"  HEIGHT="15">
+            Nevus sebaceus of Jadassohn
+         </PICKL>
+      </PICGROUP>
+      <PICGROUP TPS="inbox">
+         <PICKL ID="nevusseb-inb" CAPTPOS="0"
+            EXT="png" WIDTH="25"  HEIGHT="15">
+            Nevus sebaceus of Jadassohn
+         </PICKL>
+      </PICGROUP>
+   </PICLIST>
+
+</DGCARD>

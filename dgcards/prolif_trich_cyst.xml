@@ -1,0 +1,49 @@
+<DGCARD ATOM="prolif_trich_cyst">
+   <NAME L="en">Proliferating trichilemmal cyst</NAME>
+
+   <SYN></SYN>
+   <TXT></TXT>
+
+   <AGE>Middle age or elderly</AGE>
+   <FREQ>Uncommon</FREQ>
+   <ANAT>Scalp is the most common location</ANAT>
+   <FM>More common in females</FM>
+   <BM>Benign</BM>
+   <GEN></GEN>
+   <ETIO></ETIO>
+   <CLIN>Single or multiple subcutaneous nodules, size up to 10\cm</CLIN>
+
+   <HIST>
+      <UL>
+         <LI><EM>cystic part:</EM> lined by squamous epithelium with trichilemmal keratinisation</LI>
+         <LI><EM>contents:</EM> eosinophilic homogenous keratin</LI>
+         <LI><EM>solid part:</EM> large keratinocytes with eosinophilic cytoplasm, mitoses, slight atypia (\arrr)</LI>
+         <LI>sometimes calcifications</LI>
+         <LI>sometimes granulomatous reaction with cholesterol clefts</LI>
+      </UL>
+   </HIST>
+   <SPEC></SPEC>
+   <IMM></IMM>
+   <MOL></MOL>
+
+   <DIFDG>Malignant variant: mitoses, atypia, prominent infiltrative growth</DIFDG>
+
+   <PICLIST>
+      <PICGROUP TPS="rowsameheight2nocap">
+         <PICKL ID="trichilem-cysta-prolif-20419-04-10x-he" CAPTPOS="b"
+            EXT="jpg" WIDTH="15"  HEIGHT="15">
+            Proliferating trichilemmal cyst
+         </PICKL>
+         <PICKL ID="prolif-trichc-polodet" CAPTPOS="next"
+            EXT="png" WIDTH="15"  HEIGHT="15">
+            Proliferating trichilemmal cyst
+         </PICKL>
+      </PICGROUP>
+      <PICGROUP TPS="inbox">
+         <PICKL ID="prolif-trichc-inb" CAPTPOS="0"
+            EXT="png" WIDTH="35"  HEIGHT="15">
+            Proliferating trichilemmal cyst
+         </PICKL>
+      </PICGROUP>
+   </PICLIST>
+</DGCARD>

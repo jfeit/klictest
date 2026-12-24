@@ -1,0 +1,30 @@
+<DGCARD ATOM="basal_infil">
+   <NAME L="en">Basalioma, infiltrating</NAME>
+
+   <SYN></SYN>
+   <TXT></TXT>
+
+   <AGE>Elderly</AGE>
+   <FREQ>Less common basalioma variant</FREQ>
+   <ANAT>More common on insolated areas</ANAT>
+   <FM></FM>
+   <BM>Malignant, infiltrating, dangerous esp. on the face (high risk category]</BM>
+   <CLIN>Infiltrated areas, sometimes ulcerated; the extent of infiltration
+      is often difficult to establish prior to surgery</CLIN>
+
+   <HIST>
+      Sometimes ulcerated area of infiltrating small nests of epitelial cells
+      <UL>
+      <LI>nests of (sometimes) basophilic cells, focally with hints of peripheral palisading</LI>
+      <LI>usually no periepithelial clefts</LI>
+      <LI>stroma not sclerotic</LI>
+      <LI>sometimes some areas of nodular basalioma are present</LI>
+      </UL>
+   </HIST>
+
+   <SPEC></SPEC>
+   <IMM>+AE1/3, +BerEP4</IMM>
+   <MOL></MOL>
+
+   <DIFDG>Morpheiform and micronodular basalioma, microcystic adnexal carcinoma</DIFDG>
+</DGCARD>

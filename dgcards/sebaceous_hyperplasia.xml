@@ -1,0 +1,42 @@
+<DGCARD ATOM="sebaceous_hyperplasia">
+   <NAME L="en">Sebaceous hyperplasia</NAME>
+
+   <SYN></SYN>
+   <TXT></TXT>
+
+   <AGE>Elderly</AGE>
+   <FREQ>Common</FREQ>
+   <ANAT>Forehead, cheeks, nose</ANAT>
+   <FM></FM>
+   <BM>Benign</BM>
+   <GEN></GEN>
+   <ETIO></ETIO>
+   <CLIN>Usually multiple yellowish umbilicated papules up to several millimeters</CLIN>
+
+   <HIST>
+      <UL>
+         <LI>central duct surrounded by enlarged sebaceous glands</LI>
+         <LI>peripheral layer of basaloid cells is thin</LI>
+      </UL>
+   </HIST>
+   <SPEC></SPEC>
+   <IMM></IMM>
+   <MOL></MOL>
+
+   <DIFDG>Sebaceous adenoma has thicker layer of peripheral basaloid cells</DIFDG>
+
+   <PICLIST>
+      <PICGROUP TPS="fulwidth">
+         <PICKL ID="sebaceosni-hyperplasie-16256-04-40x-he" CAPTPOS="p"
+            EXT="jpg" WIDTH="80"  HEIGHT="15">
+            Sebaceous hyperplasia
+         </PICKL>
+      </PICGROUP>
+      <PICGROUP TPS="inbox">
+         <PICKL ID="subachyp" CAPTPOS="0"
+            EXT="png" WIDTH="23"  HEIGHT="15">
+            Sebaceous hyperplasia
+         </PICKL>
+      </PICGROUP>
+   </PICLIST>
+</DGCARD>

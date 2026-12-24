@@ -1,0 +1,63 @@
+<DGCARD ATOM="apocrine_hidradenoma">
+   <NAME L="en">Hidradenoma, apocrine</NAME>
+
+   <SYN>Nodular hidradenoma</SYN>
+   <TXT></TXT>
+
+   <AGE>30\oddo 50~y mostly</AGE>
+   <FREQ>Sporadic</FREQ>
+   <ANAT>Head, limbs, other</ANAT>
+   <FM></FM>
+   <BM>Benign</BM>
+   <ETIO></ETIO>
+   <CLIN>Subcutaneous nodule</CLIN>
+
+   <HIST>Nodule or nodules, up to 2\cm
+      <UL>
+         <LI>intradermal nodules</LI>
+         <LI>no epidermal connection</LI>
+         <LI>variable cystic component (degeneration)</LI>
+         <LI>sometimes small lumina, apocrine secretion may be seen</LI>
+         <LI>stroma is usually partially hyalinized</LI>
+         <LI>roundish basophilic cells</LI>
+         <LI>variable admixture of cells with clear cytoplasm</LI>
+         <LI>variable squamos metaplasia, squamous eddies, keratin</LI>
+         <LI>slight mitotic activity</LI>
+         <LI>sometimes pigmentation</LI>
+         <LI>mucin production sometimes (variant\emdash mucinous hidradenoma)</LI>
+      </UL>
+   </HIST>
+   <SPEC></SPEC>
+   <IMM>EMA, CEA, panCK</IMM>
+   <MOL></MOL>
+
+   <DIFDG></DIFDG>
+
+   <PICLIST>
+      <PICGROUP TPS="fulwidth">
+         <PICKL ID="hidradenom-cyst-14538-03-40x-he" CAPTPOS="pp"
+            EXT="jpg" WIDTH="0"  HEIGHT="15">
+            Nodular (apocrine) hidradenoma
+         </PICKL>
+         <PICKL ID="nodhidrad-det1" CAPTPOS="next"
+            EXT="png" WIDTH="35"  HEIGHT="15">
+            Nodular (apocrine) hidradenoma
+         </PICKL>
+      </PICGROUP>
+      <PICGROUP TPS="inbox">
+         <PICKL ID="nodhidrad-det2" CAPTPOS="0"
+            EXT="png" WIDTH="23"  HEIGHT="15">
+            Nodular (apocrine) hidradenoma
+         </PICKL>
+         <PICKL ID="nodhidrad-det3" CAPTPOS="0"
+            EXT="png" WIDTH="23"  HEIGHT="15">
+            Nodular (apocrine) hidradenoma
+         </PICKL>
+         <PICKL ID="hidrad-squam" CAPTPOS="0"
+            EXT="png" WIDTH="23"  HEIGHT="15">
+            Nodular (apocrine) hidradenoma
+         </PICKL>
+      </PICGROUP>
+   </PICLIST>
+
+</DGCARD>

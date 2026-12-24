@@ -1,0 +1,42 @@
+<DGCARD ATOM="basal_spf">
+   <NAME L="en">Basalioma, superficial</NAME>
+
+   <SYN></SYN>
+   <TXT></TXT>
+
+   <AGE>Elderly</AGE>
+   <FREQ>Common</FREQ>
+   <ANAT>Often on the trunk</ANAT>
+   <FM></FM>
+   <BM></BM>
+   <CLIN>Scaled plaque</CLIN>
+
+   <HIST>
+      <UL>
+         <LI>multiple small basalioma nests connected
+               to the epidermis on tissue section confined to papillary corium</LI>
+         <LI>peripheral palisading</LI>
+         <LI>clefts separating the (mucinous and edematous) stroma</LI>
+         <LI>sometimes ulceration, pigmentation, inflammation</LI>
+      </UL>
+   </HIST>
+   <SPEC></SPEC>
+   <IMM></IMM>
+   <MOL></MOL>
+
+   <DIFDG>Basaloid induction over dermatofibroma</DIFDG>
+
+   <PICLIST>
+      <PICGROUP TPS="fulwidth">
+         <PICKL ID="basal-spf-24926-97-40x-he" CAPTPOS="b" EXT="jpg" WIDTH="100">
+         Superficial basalioma
+         </PICKL>
+      </PICGROUP>
+      <PICGROUP TPS="inbox">
+         <PICKL ID="basal-spf-burgcoll11-60x-he-2-cut" CAPTPOS="0"
+            EXT="png" WIDTH="20">Superficial basalioma
+         </PICKL>
+      </PICGROUP>
+   </PICLIST>
+
+</DGCARD>

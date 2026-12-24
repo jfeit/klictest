@@ -1,0 +1,38 @@
+<DGCARD ATOM="rhinophyma">
+   <NAME L="en">Rhinophyma</NAME>
+
+   <SYN>Hyperplastic rosacea</SYN>
+   <TXT></TXT>
+
+   <AGE>Adults, elderly</AGE>
+   <FREQ>Uncommon</FREQ>
+   <ANAT>Face, esp. nose</ANAT>
+   <FM></FM>
+   <BM>Benign</BM>
+   <GEN></GEN>
+   <ETIO>Rosacea variant</ETIO>
+   <CLIN>Nose enlargment, irregular, bulbous</CLIN>
+
+   <HIST>
+      <UL>
+         <LI>hypertrophy of sebaceous glands</LI>
+         <LI>dilated follicles</LI>
+         <LI>often <EM>Demodex folliculorum</EM> within follicular openings and keratin plugs</LI>
+         <LI>variable inflammation</LI>
+      </UL>
+   </HIST>
+   <SPEC></SPEC>
+   <IMM></IMM>
+   <MOL></MOL>
+
+   <DIFDG></DIFDG>
+
+   <PICLIST>
+      <PICGROUP TPS="fulwidth">
+         <PICKL ID="rhinophyma-24918-98-2x-he-1" CAPTPOS="p"
+            EXT="jpg" WIDTH="75"  HEIGHT="15">
+            Rhinophyma
+         </PICKL>
+      </PICGROUP>
+   </PICLIST>
+</DGCARD>

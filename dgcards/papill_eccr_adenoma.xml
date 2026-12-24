@@ -1,0 +1,70 @@
+<DGCARD ATOM="papill_eccr_adenoma">
+   <NAME L="en">Papillary eccrine adenoma</NAME>
+
+   <SYN></SYN>
+   <TXT></TXT>
+
+   <AGE>Young</AGE>
+   <FREQ>Rare</FREQ>
+   <ANAT>Lower extremities</ANAT>
+   <FM>Females more common</FM>
+   <BM>Benign, after complete resection no recurrences</BM>
+   <GEN></GEN>
+   <ETIO></ETIO>
+   <CLIN>Solitary papule or dermal nodule</CLIN>
+
+   <HIST>
+      <UL>
+         <LI>tubules and microcysts with micropapillary intraluminal projections</LI>
+         <LI>outer layer of flattened myoepithelial cells</LI>
+         <LI>inner layer of epithelial cells</LI>
+         <LI>sometimes mitotic activity, squamous differentiation, necroses</LI>
+      </UL>
+   </HIST>
+   <SPEC></SPEC>
+   <IMM>
+      <UL>
+         <LI>outer myothelial layer: SMA, S100, calponin\dots</LI>
+         <LI>inner epithelium: CK7, EMA, CEA\dots</LI>
+      </UL>
+   </IMM>
+   <MOL></MOL>
+
+   <DIFDG>Digital papillary adenocarcinoma</DIFDG>
+
+   <PICLIST>
+      <PICGROUP TPS="rowsameheight3nocap">
+         <PICKL ID="pap-eccr-adenoma-moulis-0000-06-40x-he" CAPTPOS="p|b|0"
+            EXT="jpg" WIDTH="15"  HEIGHT="15">
+            Papillary eccrine adenoma
+         </PICKL>
+         <PICKL ID="papp-eccr-aden-det3" CAPTPOS="b"
+            EXT="png" WIDTH="15"  HEIGHT="15">
+            Papillary eccrine adenoma
+         </PICKL>
+         <PICKL ID="papp-eccr-aden-det4" CAPTPOS="b"
+            EXT="png" WIDTH="15"  HEIGHT="15">
+         </PICKL>
+      </PICGROUP>
+      <PICGROUP TPS="inbox">
+         <PICKL ID="papp-eccr-aden-det1" CAPTPOS="0"
+            EXT="png" WIDTH="23"  HEIGHT="15">
+            Papillary eccrine adenoma
+         </PICKL>
+         <PICKL ID="papp-eccr-aden-det2" CAPTPOS="0"
+            EXT="png" WIDTH="23"  HEIGHT="15">
+            Papillary eccrine adenoma
+         </PICKL>
+      </PICGROUP>
+
+
+   </PICLIST>
+
+</DGCARD>
+
+<!-- papp-eccr-aden-det1.png                    -->
+<!-- papp-eccr-aden-det2.png                    -->
+<!-- papp-eccr-aden-det3.png                    -->
+<!-- papp-eccr-aden-det4.png                    -->
+<!-- pap-eccr-adenoma-moulis-0000-06-40x-he.jpg -->
+

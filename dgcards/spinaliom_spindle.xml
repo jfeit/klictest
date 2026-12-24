@@ -1,0 +1,40 @@
+<DGCARD ATOM="spinaliom_spindle">
+   <NAME L="en">Squamous cell carcinoma, spindle cell variant</NAME>
+
+   <SYN></SYN>
+   <TXT></TXT>
+
+   <AGE></AGE>
+   <FREQ></FREQ>
+   <ANAT></ANAT>
+   <FM></FM>
+   <BM>High risk squamous cell carcinoma variant</BM>
+   <ETIO></ETIO>
+   <CLIN></CLIN>
+
+   <HIST>
+      <UL>
+         <LI>high grade spindle cells</LI>
+         <LI>no keratinisation</LI>
+         <LI>high mitotic activity</LI>
+      </UL>
+   </HIST>
+   <SPEC></SPEC>
+   <IMM></IMM>
+   <MOL></MOL>
+
+   <DIFDG>
+   Spindle cell variant of squamous cell carcinoma is usually positive for AE1/3 and p63.
+   Rule out spindle cell melanoma (S100+), cutaneous leiomyosarcoma (SMA+), atypical fibroxanthoma (AFX, CD68+).
+   </DIFDG>
+
+   <PICLIST>
+      <PICGROUP TPS="inbox">
+         <PICKL ID="scc-spindlecell" CAPTPOS="0"
+            EXT="png" WIDTH="35"  HEIGHT="35">
+            Spindle cell variant of squamous cell carcinoma
+         </PICKL>
+      </PICGROUP>
+   </PICLIST>
+
+</DGCARD>

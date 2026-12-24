@@ -1,0 +1,49 @@
+<DGCARD ATOM="solar_keratosis_atrophic">
+   <NAME L="en">Solar keratosis atrophic</NAME>
+
+   <SYN>Atrophic actinic keratosis</SYN>
+   <TXT></TXT>
+
+   <AGE>Elderly</AGE>
+   <FREQ>Common</FREQ>
+   <ANAT>Insolated areas</ANAT>
+   <FM></FM>
+   <BM>Premalignant</BM>
+   <GEN></GEN>
+   <ETIO>Solar damage of the skin</ETIO>
+   <CLIN>Scaly plaques, size up to 1\cm</CLIN>
+
+   <HIST>
+      <UL>
+         <LI>moderate hyperkeratosis</LI>
+         <LI>thinned, atrophic epidermis</LI>
+         <LI>decreased or no granular layer</LI>
+         <LI>some dysplastic keratinocytes, at the basal layer</LI>
+         <LI>dysplastic epithelium spreads down the follicles</LI>
+         <LI>solar damage of the corium</LI>
+         <LI>often some lymphocytic infiltration of the corium</LI>
+      </UL>
+   </HIST>
+   <SPEC></SPEC>
+   <IMM></IMM>
+   <MOL></MOL>
+
+   <DIFDG></DIFDG>
+
+   <PICLIST>
+      <PICGROUP TPS="fulwidth">
+         <PICKL ID="solker-atrof-lich-92467-2025-20x-he-prehled" CAPTPOS="b"
+            EXT="png" WIDTH="15"  HEIGHT="15">
+            Solar keratosis, atrophic and lichenoid
+         </PICKL>
+      </PICGROUP>
+
+      <PICGROUP TPS="inbox">
+         <PICKL ID="sol-ker-atrof-polodet" CAPTPOS="0"
+            EXT="png" WIDTH="35"  HEIGHT="15">
+            Solar keratosis
+         </PICKL>
+      </PICGROUP>
+   </PICLIST>
+
+</DGCARD>

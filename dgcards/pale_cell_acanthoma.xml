@@ -1,0 +1,57 @@
+<DGCARD ATOM="pale_cell_acanthoma">
+   <NAME L="en">Pale cell acanthoma</NAME>
+
+   <SYN>Clear cell acanthoma</SYN>
+   <TXT></TXT>
+
+   <AGE>Middle age, elderly</AGE>
+   <FREQ>Uncommon</FREQ>
+   <ANAT>Often legs</ANAT>
+   <FM></FM>
+   <BM>Benign</BM>
+   <GEN></GEN>
+   <ETIO></ETIO>
+   <CLIN>Nodule up to 10\mm, usually solitary</CLIN>
+
+   <HIST>
+      <UL>
+         <LI>acanthosis, usually prominent with dermal edema</LI>
+         <LI>lesion is usually endophytic, rarely exophytic</LI>
+         <LI>pale keratinocytes containing glycogen, sharp borders</LI>
+         <LI>spongiosis, usually some inflammation with neutrophils</LI>
+      </UL>
+   </HIST>
+   <SPEC>PAS+</SPEC>
+   <IMM>EMA</IMM>
+   <MOL></MOL>
+
+   <DIFDG>Syringofibroadenoma, poroma, psoriasis</DIFDG>
+
+   <PICLIST>
+      <PICGROUP TPS="fulwidth">
+         <PICKL ID="pale-cell-aca-20004-40x-he" CAPTPOS="b"
+            EXT="jpg" WIDTH="15"  HEIGHT="15">
+            Pale cell acanthoma, HE
+         </PICKL>
+      </PICGROUP>
+      <PICGROUP TPS="inbox">
+         <PICKL ID="clear-cell-aca-det-he" CAPTPOS="0"
+            EXT="png" WIDTH="25"  HEIGHT="15">
+            Pale cell acanthoma
+         </PICKL>
+      </PICGROUP>
+
+      <PICGROUP TPS="inbox">
+         <PICKL ID="clear-cell-aca-det-pas" CAPTPOS="0"
+            EXT="png" WIDTH="25"  HEIGHT="15">
+            Pale cell acanthoma
+         </PICKL>
+      </PICGROUP>
+   </PICLIST>
+
+</DGCARD>
+
+<!-- pale-cell-aca-20004-40x-he.jpg -->
+<!-- clear-cell-aca-det-pas.png     -->
+<!-- clear-cell-aca-det-he.png      -->
+

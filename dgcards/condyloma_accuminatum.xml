@@ -1,0 +1,49 @@
+<DGCARD ATOM="condyloma_accuminatum">
+   <NAME L="en">Condyloma accuminatum</NAME>
+
+   <SYN></SYN>
+   <TXT></TXT>
+
+   <AGE>Any</AGE>
+   <FREQ>Common</FREQ>
+   <ANAT></ANAT>
+   <FM></FM>
+   <BM>Benign</BM>
+   <ETIO>HPV~6, 11</ETIO>
+   <CLIN>Warty lesions, usually multiple, small</CLIN>
+
+   <HIST>
+   <UL>
+      <LI>exophytic, polypoid or papillomatous proliferation</LI>
+      <LI>fibrovascular core</LI>
+      <LI>thickened squamous epithelium with koilocytosis</LI>
+      <LI>inflammation and/or low grade dysplastic changes may be present</LI>
+   </UL>
+   </HIST>
+   <SPEC></SPEC>
+   <IMM>p16 strongly positive only in dysplastic areas</IMM>
+   <MOL></MOL>
+
+   <DIFDG>Fibroepithelial polyp (no koilocytosis)</DIFDG>
+
+   <PICLIST>
+      <PICGROUP TPS="fulwidth">
+         <PICKL ID="condyloma-acc-10610-01-40x-he" CAPTPOS="pp"
+            EXT="jpg" WIDTH="0"  HEIGHT="15">
+            Condyloma accuminatum
+         </PICKL>
+         <PICKL ID="cond-koilo-der" CAPTPOS="next"
+            EXT="png" WIDTH="35"  HEIGHT="15">
+            Condyloma accuminatum
+         </PICKL>
+      </PICGROUP>
+      <PICGROUP TPS="inbox">
+         <PICKL ID="cond-koilo-det" CAPTPOS="0"
+            EXT="png" WIDTH="35"  HEIGHT="15">
+            Condyloma accuminatum
+         </PICKL>
+      </PICGROUP>
+
+   </PICLIST>
+
+</DGCARD>

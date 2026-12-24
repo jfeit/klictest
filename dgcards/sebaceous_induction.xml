@@ -1,0 +1,39 @@
+<DGCARD ATOM="sebaceous_induction">
+   <NAME L="en">Sebaceous induction</NAME>
+
+   <SYN></SYN>
+   <TXT></TXT>
+
+   <AGE></AGE>
+   <FREQ>Uncommon</FREQ>
+   <ANAT></ANAT>
+   <FM></FM>
+   <BM>Benign</BM>
+   <GEN></GEN>
+   <ETIO>Induction of sebaceous glands over dermatofibroma</ETIO>
+   <CLIN></CLIN>
+
+   <HIST>
+      Sebaceous glands over dermatofibroma, sometimes incomplete,
+      connected to acanthotic epidermis.
+   </HIST>
+   <SPEC></SPEC>
+   <IMM></IMM>
+   <MOL></MOL>
+
+   <DIFDG></DIFDG>
+
+   <PICLIST>
+      <PICGROUP TPS="rowsameheight2nocap">
+         <PICKL ID="dermatofibrom-sebac-indukce-520-2017-trebic-60x-he" CAPTPOS="b"
+            EXT="jpg" WIDTH="15"  HEIGHT="15">
+            Sebaceous induction
+         </PICKL>
+         <PICKL ID="sebacindukce-polodet" CAPTPOS="b"
+            EXT="png" WIDTH="15"  HEIGHT="15">
+            Sebaceous induction
+         </PICKL>
+      </PICGROUP>
+   </PICLIST>
+
+</DGCARD>

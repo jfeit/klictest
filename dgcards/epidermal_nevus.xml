@@ -1,0 +1,43 @@
+<DGCARD ATOM="epidermal_nevus">
+   <NAME L="en">Nevus epidermal</NAME>
+
+   <SYN></SYN>
+   <TXT></TXT>
+
+   <AGE>From birth</AGE>
+   <FREQ>Uncommon</FREQ>
+   <ANAT>Neck, trunk, extremities</ANAT>
+   <GEN>Part of some genetically based diseases</GEN>
+   <BM>Benign</BM>
+   <ETIO>Developmental malformation f the epidermis</ETIO>
+   <CLIN>Patch, sometimes linear along the Blaschko lines.
+      Size variable, sometimes very large (nevus unius lateris, ichthyosis hystrix)</CLIN>
+
+   <HIST>
+      <UL>
+         <LI>irregular papillomatosis, acanthosis, warty, no other structures</LI>
+         <LI>hyperkeratosis, variable parakeratosis</LI>
+         <LI>variants: acantholytic, dyskeratotic, epidermolytic, seborhoic keratosis like\dots</LI>
+      </UL>
+   </HIST>
+   <SPEC></SPEC>
+   <IMM></IMM>
+   <MOL></MOL>
+
+   <DIFDG>According to variants of histological pattern (clinical information)</DIFDG>
+
+   <PICLIST>
+      <PICGROUP TPS="fulwidth">
+         <PICKL ID="epid-nevus-1972-94-he-10x" CAPTPOS="b"
+            EXT="jpg" WIDTH="15"  HEIGHT="15">
+            Epidermal nevus
+         </PICKL>
+      </PICGROUP>
+   </PICLIST>
+
+</DGCARD>
+
+         <!-- <PICKL ID="fe-epidnevus-40x-he" CAPTPOS="b" -->
+         <!--    EXT="jpg" WIDTH="15"  HEIGHT="15">       -->
+         <!--    Epidermal nevus, detail                  -->
+         <!-- </PICKL>                                    -->

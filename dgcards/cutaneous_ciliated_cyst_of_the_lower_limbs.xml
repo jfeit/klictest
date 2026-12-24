@@ -1,0 +1,35 @@
+<DGCARD ATOM="cutaneous_ciliated_cyst_of_the_lower_limbs">
+   <NAME L="en">Cutaneous ciliated cyst of the lower limbs</NAME>
+
+   <SYN></SYN>
+   <TXT></TXT>
+
+   <AGE>Young women</AGE>
+   <FREQ>Rare</FREQ>
+   <ANAT>Lower legs (most cases)</ANAT>
+   <FM>Females</FM>
+   <BM>Benign</BM>
+   <ETIO></ETIO>
+   <CLIN></CLIN>
+
+   <HIST>Lined with cuboidal or columnar ciliated cells, squamous metaplasia possible</HIST>
+   <SPEC></SPEC>
+   <IMM>AE1/3, progesteron and estrogen receptors</IMM>
+   <MOL></MOL>
+
+   <DIFDG></DIFDG>
+
+   <PICLIST>
+      <PICGROUP TPS="inbox">
+         <PICKL ID="fe-ciliated-cyst-7663-91-he-20x" CAPTPOS="0"
+            EXT="jpg" WIDTH="25"  HEIGHT="15">
+            Cutaneous ciliated cyst of the lower limbs
+         </PICKL>
+         <PICKL ID="fe-ciliated-cyst-7663-91-he-40x" CAPTPOS="0"
+            EXT="jpg" WIDTH="25"  HEIGHT="15">
+            Cutaneous ciliated cyst of the lower limbs
+         </PICKL>
+      </PICGROUP>
+   </PICLIST>
+
+</DGCARD>

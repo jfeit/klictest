@@ -1,0 +1,60 @@
+<DGCARD ATOM="sebaceoma">
+   <NAME L="en">Sebaceoma</NAME>
+
+   <SYN></SYN>
+   <TXT></TXT>
+
+   <AGE>Usually elderly</AGE>
+   <FREQ>Rare</FREQ>
+   <ANAT>Scalp, face</ANAT>
+   <FM></FM>
+   <BM>Benign</BM>
+   <GEN>Multiple in Muir-Torre syndrome</GEN>
+   <ETIO></ETIO>
+   <CLIN>Subcutaneous nodule or nodules, up to 3\cm</CLIN>
+
+   <HIST>
+      <UL>
+         <LI>basophilic cellular nodules</LI>
+         <LI>mostly solid, but adenoid, cystic, cribriform and other patterns are present</LI>
+         <LI>small basophilic cells</LI>
+         <LI>variable sebaceous differentiation, sebaceous cells are scattered, solitary or small groups, no more than 50\% of cells</LI>
+         <LI>mitotic activity variable</LI>
+         <LI>usually no connection to the epidermis</LI>
+         <LI>sometimes small sebaceous ducts</LI>
+      </UL>
+   </HIST>
+   <SPEC></SPEC>
+   <IMM>PRAME+, EMA+ in cells with sebaceous differentiation</IMM>
+   <MOL></MOL>
+
+   <DIFDG>Basal cell carcinoma with sebaceous differentiation (BerEP4 is positive in basalioma),
+      other sebaceous tumors.</DIFDG>
+
+   <PICLIST>
+      <PICGROUP TPS="rowsameheight4nocap">
+         <PICKL ID="sebaceom-10247-2014-60x-he" CAPTPOS="b"
+            EXT="jpg" WIDTH="15"  HEIGHT="15">
+            Sebaceoma
+         </PICKL>
+         <PICKL ID="sebaceoma-det2" CAPTPOS="next"
+            EXT="png" WIDTH="15"  HEIGHT="15">
+            Sebaceoma
+         </PICKL>
+         <PICKL ID="sebaceoma-det3" CAPTPOS="next"
+            EXT="png" WIDTH="15"  HEIGHT="15">
+            Sebaceoma
+         </PICKL>
+         <PICKL ID="sebaceoma-det4" CAPTPOS="next"
+            EXT="png" WIDTH="15"  HEIGHT="15">
+            Sebaceoma
+         </PICKL>
+      </PICGROUP>
+      <PICGROUP TPS="inbox">
+         <PICKL ID="sebaceoma-det1" CAPTPOS="0"
+            EXT="png" WIDTH="25"  HEIGHT="15">
+            Sebaceoma
+         </PICKL>
+      </PICGROUP>
+   </PICLIST>
+</DGCARD>

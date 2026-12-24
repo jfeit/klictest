@@ -1,0 +1,26 @@
+<DGCARD ATOM="basalioma">
+   <NAME L="en">Basalioma</NAME>
+
+   <SYN>Basal cell carcinoma</SYN>
+   <TXT></TXT>
+
+   <AGE>Higher age (frequency increases with age), fair skin</AGE>
+   <FREQ>Very common</FREQ>
+   <ANAT>Sun exposed skin</ANAT>
+   <GEN>Multiple in several syndromes: Gorlin syndrome, Bazex-Dupré-Christol syndrome,
+      Xeroderma pigmentosum, Muir-Torre</GEN>
+   <ETIO>Sun exposure, radiation</ETIO>
+   <BM>Locally aggressive, metastases extremely rare</BM>
+   <CLIN>Locally aggressive skin tumors, sometimes ulcerated, may be pigmented;
+      prominent borders; superficial type: scaly patch</CLIN>
+
+   <HIST>Several variants of different histological appearance,
+      sometimes duct formation, sebaceous differentiation, keratinisation.</HIST>
+   <SPEC></SPEC>
+   <IMM>+AE1/3, +BerEP4, bcl2, p63, CD10</IMM>
+   <MOL></MOL>
+
+   <DIFDG>Sebaceous carcinoma (adipophilin positive)</DIFDG>
+
+</DGCARD>
+

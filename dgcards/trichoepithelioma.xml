@@ -1,0 +1,51 @@
+<DGCARD ATOM="trichoepithelioma">
+   <NAME L="en">Trichoepithelioma</NAME>
+
+   <SYN></SYN>
+   <TXT></TXT>
+
+   <AGE></AGE>
+   <FREQ>Uncommon</FREQ>
+   <ANAT>Face mostly</ANAT>
+   <GEN>Brooke-Spiegler syndrome, CYLD mutations with multiple trichoepitheliomas</GEN>
+   <BM>Benign</BM>
+   <ETIO></ETIO>
+   <CLIN>Papule, no ulceration</CLIN>
+
+   <HIST>
+   <UL>
+      <LI>mostly small, superficial tumors, no deep infiltration</LI>
+      <LI>fibrous stroma, no periepithelial clefts</LI>
+      <LI>show differentiation towards hair bulb at least focally</LI>
+      <LI>sometimes microcalcifications</LI>
+      <LI>mitotic activity low</LI>
+      <LI>focal keratinisation may be found</LI>
+      </UL>
+   </HIST>
+   <SPEC></SPEC>
+   <IMM></IMM>
+   <MOL></MOL>
+
+   <DIFDG>Basalioma</DIFDG>
+
+   <PICLIST>
+      <PICGROUP TPS="fulwidth">
+         <PICKL ID="trichoepiteliom-burg-21165-85" CAPTPOS="pp"
+            EXT="jpg" WIDTH="0"  HEIGHT="15">
+            Trichoepithelioma
+         </PICKL>
+         <PICKL ID="trichoepithelioma-10885-00-he-20x" CAPTPOS="next"
+            EXT="jpg" WIDTH="32"  HEIGHT="15">
+            Trichoepithelioma
+         </PICKL>
+      </PICGROUP>
+      <PICGROUP TPS="inbox">
+         <PICKL ID="trichoepithelioma-3185-95-he-10x" CAPTPOS="0"
+            EXT="jpg" WIDTH="30"  HEIGHT="25">
+            Trichoepithelioma
+         </PICKL>
+      </PICGROUP>
+
+   </PICLIST>
+
+</DGCARD>

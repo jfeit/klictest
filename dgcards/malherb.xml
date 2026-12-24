@@ -1,0 +1,61 @@
+<DGCARD ATOM="malherb">
+   <NAME L="en">Trichomatricoma (of Malherbe)</NAME>
+
+   <SYN>Pilomatrixoma, trichomatricoma, calcifying epithelioma of Malherbe</SYN>
+   <TXT></TXT>
+
+   <AGE>Any: children, adults</AGE>
+   <FREQ>Sporadic</FREQ>
+   <ANAT>Head, neck, other</ANAT>
+   <FM></FM>
+   <BM>Benign</BM>
+   <GEN></GEN>
+   <ETIO></ETIO>
+   <CLIN>Firm subcutaneous nodule, usually up to 2\cm</CLIN>
+
+   <HIST>Solid, sometimes cystic nodule:
+      <UL>
+         <LI>eosinophilic cells (ghost cells)</LI>
+         <LI>basophilic cells, peripherally located, mitotically active (\arrr),
+               not present in old burned out lesions</LI>
+         <LI>stroma with blood vessels</LI>
+         <LI>reactive granulomatous inflammation, cholesterol</LI>
+         <LI>often calcifications (\arrr), ossification (\arrr), hemosiderin deposits</LI>
+      </UL>
+   </HIST>
+   <SPEC></SPEC>
+   <IMM></IMM>
+   <MOL></MOL>
+
+   <DIFDG></DIFDG>
+
+   <PICLIST>
+      <PICGROUP TPS="rowsameheight4nocap">
+         <PICKL ID="malherbe-scharer-5583-04" CAPTPOS="0"
+            EXT="jpg" WIDTH="15"  HEIGHT="15">
+            Trichomatricoma: overview, ghost cells, basophilic cells, granuloma with
+            giant cells
+         </PICKL>
+         <PICKL ID="malherb-ghost" CAPTPOS="0"
+            EXT="png" WIDTH="15"  HEIGHT="15">
+         </PICKL>
+         <PICKL ID="malherb-baso" CAPTPOS="0"
+            EXT="png" WIDTH="15"  HEIGHT="15">
+         </PICKL>
+         <PICKL ID="malherb-granul" CAPTPOS="0"
+            EXT="png" WIDTH="15"  HEIGHT="15">
+         </PICKL>
+      </PICGROUP>
+      <PICGROUP TPS="inbox">
+         <PICKL ID="malherb-mit-inb" CAPTPOS="0"
+            EXT="png" WIDTH="17"  HEIGHT="15">
+         </PICKL>
+         <PICKL ID="malherb-calcif" CAPTPOS="0"
+            EXT="png" WIDTH="17"  HEIGHT="15">
+         </PICKL>
+         <PICKL ID="malherb-ossif-inb" CAPTPOS="0"
+            EXT="png" WIDTH="17"  HEIGHT="15">
+         </PICKL>
+      </PICGROUP>
+   </PICLIST>
+</DGCARD>

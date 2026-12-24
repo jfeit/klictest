@@ -1,0 +1,39 @@
+<DGCARD ATOM="verruca_plana">
+   <NAME L="en">Verruca plana</NAME>
+
+   <SYN></SYN>
+   <TXT></TXT>
+
+   <AGE></AGE>
+   <FREQ>Common</FREQ>
+   <ANAT></ANAT>
+   <FM></FM>
+   <BM>Benign</BM>
+   <GEN></GEN>
+   <ETIO>HPV 3, 10 and others</ETIO>
+   <CLIN>Flat papule, often multiple</CLIN>
+
+   <HIST>Acantotic epidermis with vacuolated keratinocytes. No parakeratosis.</HIST>
+   <SPEC></SPEC>
+   <IMM></IMM>
+   <MOL></MOL>
+
+   <DIFDG></DIFDG>
+
+   <PICLIST>
+      <PICGROUP TPS="fulwidth">
+         <PICKL ID="fe-verruca-plana-10x" CAPTPOS="b"
+            EXT="jpg" WIDTH="15"  HEIGHT="15">
+            Verruca plana
+         </PICKL>
+      </PICGROUP>
+      <PICGROUP TPS="inbox">
+         <PICKL ID="verrplana-det" CAPTPOS="next"
+            EXT="png" WIDTH="15"  HEIGHT="15">
+         </PICKL>
+      </PICGROUP>
+   </PICLIST>
+
+</DGCARD>
+
+

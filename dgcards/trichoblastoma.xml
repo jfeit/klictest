@@ -1,0 +1,61 @@
+<DGCARD ATOM="trichoblastoma">
+   <NAME L="en">Trichoblastoma</NAME>
+
+   <SYN></SYN>
+   <TXT></TXT>
+
+   <AGE>Adults</AGE>
+   <FREQ>Uncommon</FREQ>
+   <ANAT>Head is the most common</ANAT>
+   <FM></FM>
+   <BM>Benign</BM>
+   <ETIO></ETIO>
+   <CLIN></CLIN>
+
+   <HIST>
+   <UL>
+      <LI>large tumor of basophilic cells</LI>
+      <LI>tumoral nodules of variable size from large to small and other patterns (e.g. Pinkus-like, cystic)</LI>
+      <LI>peripheral palisading</LI>
+      <LI>no periepithelial clefts, but peritumoral clefts are common</LI>
+      <LI>focal differentiation towards hair germs</LI>
+      <LI>variable mitotic activity</LI>
+      <LI>sometimes pigmented</LI>
+   </UL>
+   </HIST>
+   <SPEC></SPEC>
+   <IMM></IMM>
+   <MOL></MOL>
+
+   <DIFDG></DIFDG>
+
+   <PICLIST>
+      <PICGROUP TPS="fulwidth">
+         <PICKL ID="trichoblastom-jfeit-11306-10-60x-he" CAPTPOS="pp"
+            EXT="jpg" WIDTH="0"  HEIGHT="15">
+            Large trichoblastoma
+         </PICKL>
+         <PICKL ID="fe-trichoblastom-6724-01-he-10x" CAPTPOS="next"
+            EXT="jpg" WIDTH="35"  HEIGHT="15">
+            Trichoblastoma
+         </PICKL>
+      </PICGROUP>
+      <PICGROUP TPS="rowsameheight2nocap">
+         <PICKL ID="mikronod-trichobl-30r-842-2022-mdgk-20x-he-prehled" CAPTPOS="b"
+            EXT="png" WIDTH="15"  HEIGHT="15">
+            Trichoblastoma, small nodules
+         </PICKL>
+         <PICKL ID="mikronod-trichobl-30r-842-2022-mdgk-20x-he-polodet" CAPTPOS="next"
+            EXT="png" WIDTH="15"  HEIGHT="15">
+            Trichoblastoma
+         </PICKL>
+      </PICGROUP>
+      <PICGROUP TPS="inbox">
+         <PICKL ID="mikronod-trichobl-30r-842-2022-mdgk-20x-he-det" CAPTPOS="0"
+            EXT="png" WIDTH="25"  HEIGHT="15">
+            Trichoblastoma
+         </PICKL>
+      </PICGROUP>
+   </PICLIST>
+
+</DGCARD>

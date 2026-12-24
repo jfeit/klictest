@@ -1,0 +1,23 @@
+<DGCARD ATOM="ceruminous_adenoma">
+   <NAME L="en">Ceruminous adenoma</NAME>
+
+   <SYN></SYN>
+   <TXT></TXT>
+
+   <AGE>Adults</AGE>
+   <FREQ>Rare</FREQ>
+   <ANAT>External auditory canal</ANAT>
+   <FM></FM>
+   <BM>Usually benign</BM>
+   <GEN></GEN>
+   <ETIO></ETIO>
+   <CLIN></CLIN>
+
+   <HIST>Fragments of tubulopapillary tumor with focal apocrine differentiation</HIST>
+   <SPEC></SPEC>
+   <IMM>CK7+ and CD117+ in luminal cells, CK5/6+ and S100+ in basal cells</IMM>
+   <MOL></MOL>
+
+   <DIFDG>Malignat variant: very rare, mitoses, necroses</DIFDG>
+
+</DGCARD>

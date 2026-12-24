@@ -1,0 +1,52 @@
+<DGCARD ATOM="ganglion">
+   <NAME L="en">Ganglion</NAME>
+
+   <SYN></SYN>
+   <TXT></TXT>
+
+   <AGE></AGE>
+   <FREQ>Common</FREQ>
+   <ANAT>Subcutaenous tissue, often near joints</ANAT>
+   <FM></FM>
+   <BM>Benign</BM>
+   <ETIO></ETIO>
+   <CLIN></CLIN>
+
+   <HIST>
+      <UL>
+         <LI>pseudocyst with fibrous wall</LI>
+         <LI>no lining</LI>
+         <LI>sometimes myxoid changes</LI>
+         <LI>may contain fibrin</LI>
+      </UL>
+   </HIST>
+   <SPEC></SPEC>
+   <IMM></IMM>
+   <MOL></MOL>
+
+   <DIFDG></DIFDG>
+
+   <PICLIST>
+      <PICGROUP TPS="fulwidth">
+         <PICKL ID="ganglion-17203-04-40x-he" CAPTPOS="pp"
+            EXT="jpg" WIDTH="0"  HEIGHT="15">
+            Ganglion
+         </PICKL>
+         <PICKL ID="ganglion-12647-02-20x-he-cut" CAPTPOS="next"
+            EXT="png" WIDTH="30"  HEIGHT="15">
+            Ganglion
+         </PICKL>
+         <!-- <PICKL ID="ganglion-burg-21348-87-cut" CAPTPOS="next" -->
+         <!--    EXT="png" WIDTH="50"  HEIGHT="15">                 -->
+         <!--    Ganglion                                           -->
+         <!-- </PICKL>                                              -->
+      </PICGROUP>
+      <PICGROUP TPS="inbox">
+         <PICKL ID="ganglion-burg-2036-1985-20x-he-cut" CAPTPOS="0"
+            EXT="png" WIDTH="25"  HEIGHT="15">
+            Ganglion
+         </PICKL>
+      </PICGROUP>
+   </PICLIST>
+
+</DGCARD>

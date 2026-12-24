@@ -1,0 +1,42 @@
+<DGCARD ATOM="supranumerary_nipple">
+   <NAME L="en">Mamilla accessoria</NAME>
+
+   <SYN>Supernumerary nipple</SYN>
+   <TXT></TXT>
+
+   <AGE></AGE>
+   <FREQ>Uncommon</FREQ>
+   <ANAT>Along the milk line</ANAT>
+   <FM></FM>
+   <BM>Benign</BM>
+   <ETIO></ETIO>
+   <CLIN>Hyperpigmented papule or verruca</CLIN>
+   <HIST>
+      Accessory mamilla; usually partial: only some of the following changes are found
+      <UL>
+      <LI>skin hyperpigmentation, slight hyperkeratosis</LI>
+      <LI>smooth muscle</LI>
+      <LI>sebaceous glands, pilosebaceous units</LI>
+      <LI>sometimes duct</LI>
+      </UL>
+   </HIST>
+   <SPEC></SPEC>
+   <IMM></IMM>
+   <MOL></MOL>
+
+   <DIFDG></DIFDG>
+
+   <PICLIST>
+      <PICGROUP TPS="fulwidth">
+         <PICKL ID="mamilla-acc-14791-03-20x-he" CAPTPOS="pp"
+            EXT="jpg" WIDTH="70"  HEIGHT="15">
+            Mamilla accessoria
+         </PICKL>
+         <PICKL ID="mamilla-duct-muscle" CAPTPOS="next"
+            EXT="png" WIDTH="28"  HEIGHT="15">
+            Mamilla accessoria
+         </PICKL>
+      </PICGROUP>
+   </PICLIST>
+
+</DGCARD>

@@ -1,0 +1,46 @@
+<DGCARD ATOM="basal_cell_proliferation">
+   <NAME L="en">Basal cell induction</NAME>
+
+   <SYN>(Basaloid induction)</SYN>
+   <TXT>Basaloid proliferation of the epidermis over dermatofibromas (or scars)</TXT>
+
+   <AGE></AGE>
+   <FREQ>Common</FREQ>
+   <ANAT></ANAT>
+   <FM></FM>
+   <BM>Benign, reactive process (rarely may transform into basalioma)</BM>
+   <CLIN></CLIN>
+
+   <HIST>Basaloid proliferation resembling superficial basalioma</HIST>
+   <SPEC></SPEC>
+   <IMM></IMM>
+   <MOL></MOL>
+
+   <DIFDG>Superficial basalioma</DIFDG>
+
+   <PICLIST>
+      <PICGROUP TPS="fulwidth">
+         <PICKL ID="dermatofibrom-fol-ind-muck-12147-03-20x-he" CAPTPOS="b"
+            EXT="jpg" WIDTH="15"  HEIGHT="15">
+            Basal induction
+         </PICKL>
+      </PICGROUP>
+      <PICGROUP TPS="fulwidth">
+         <PICKL ID="dermatofibroma-basalioma-like-basaloid-prolif-mdgk-3184-2014-60x-he-vyber" CAPTPOS="pp"
+            EXT="png" WIDTH="0"  HEIGHT="15">
+            Basal induction or superficial basalioma?
+         </PICKL>
+         <PICKL ID="dermatofibroma-basalioma-like-basaloid-prolif-mdgk-3184-2014-60x-he-det" CAPTPOS="next"
+            EXT="png" WIDTH="35"  HEIGHT="15">
+            Basal induction resembling superficial basalioma
+         </PICKL>
+      </PICGROUP>
+      <PICGROUP TPS="inbox">
+         <PICKL ID="dermatofibrom-fol-ind-muck-12147-03-20x-he-cut" CAPTPOS="0"
+            EXT="png" WIDTH="30"  HEIGHT="15">
+            Basal induction resembling superficial basalioma
+         </PICKL>
+      </PICGROUP>
+   </PICLIST>
+
+</DGCARD>

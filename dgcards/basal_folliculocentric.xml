@@ -1,0 +1,31 @@
+<DGCARD ATOM="basal_folliculocentric">
+   <NAME L="en">Folliculocentric basalioma</NAME>
+
+   <SYN></SYN>
+   <TXT></TXT>
+
+   <AGE></AGE>
+   <FREQ>rare</FREQ>
+   <ANAT></ANAT>
+   <FM></FM>
+   <BM></BM>
+   <ETIO></ETIO>
+   <CLIN></CLIN>
+
+   <HIST>Basalioma centered on hair follicle</HIST>
+   <SPEC></SPEC>
+   <IMM></IMM>
+   <MOL></MOL>
+
+   <DIFDG></DIFDG>
+
+   <PICLIST>
+      <PICGROUP TPS="fulwidth">
+         <PICKL ID="bazaliom-infund-8500-04-40x-he" CAPTPOS="p"
+            EXT="jpg" WIDTH="70"  HEIGHT="15">
+            Basalioma centered on dilated follicle
+         </PICKL>
+      </PICGROUP>
+   </PICLIST>
+
+</DGCARD>

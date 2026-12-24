@@ -1,0 +1,44 @@
+<DGCARD ATOM="basal_infundibulocystic">
+   <NAME L="en">Infundibulocystic basalioma</NAME>
+
+   <SYN></SYN>
+   <TXT>Variant of nodular basalioma</TXT>
+
+   <AGE></AGE>
+   <FREQ>Rare</FREQ>
+   <ANAT></ANAT>
+   <FM></FM>
+   <BM></BM>
+   <CLIN></CLIN>
+
+   <HIST>
+      <UL>
+         <LI>thin, irregular bands of tumour epithelium arise from variably sized keratin-containing cysts</LI>
+         <LI>myxoid stroma</LI>
+         <LI>focal differentiation into hair bulb</LI>
+         <LI>mitotic activity is low</LI>
+      </UL>
+   </HIST>
+   <SPEC></SPEC>
+   <IMM></IMM>
+   <MOL></MOL>
+
+   <DIFDG></DIFDG>
+
+   <PICLIST>
+      <!-- <PICGROUP TPS="fulwidth">                                             -->
+      <!--    <PICKL ID="bazaliom-aden-hab-fdn-1299-05-40x-he-vyber" CAPTPOS="p" -->
+      <!--       EXT="png" WIDTH="70"  HEIGHT="15">                              -->
+      <!--       Mostly infundibulocystic basalioma                              -->
+      <!--    </PICKL>                                                           -->
+      <!-- </PICGROUP>                                                           -->
+      <PICGROUP TPS="inbox">
+         <PICKL ID="bas-infcyst-det" CAPTPOS="0"
+            EXT="png" WIDTH="25"  HEIGHT="35">
+            Infundibulocystic basalioma
+         </PICKL>
+      </PICGROUP>
+
+   </PICLIST>
+
+</DGCARD>

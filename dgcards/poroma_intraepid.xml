@@ -1,0 +1,56 @@
+<DGCARD ATOM="poroma_intraepid">
+   <NAME L="en">Intraepidermal eccrine poroma</NAME>
+
+   <SYN>Hidroacanthoma simplex</SYN>
+   <TXT></TXT>
+
+   <AGE>Adult</AGE>
+   <FREQ>Uncommon</FREQ>
+   <ANAT>Extremities, trunk</ANAT>
+   <FM></FM>
+   <BM>Benign</BM>
+   <GEN></GEN>
+   <ETIO></ETIO>
+   <CLIN>Plaque</CLIN>
+
+   <HIST>
+      <UL>
+         <LI>intraepidermal nests or regular, roundish poroma cells, some glycogen</LI>
+         <LI>often hyperkeratosis, acanthosis</LI>
+         <LI>rarely pigmentation, ducts</LI>
+      </UL>
+   </HIST>
+   <SPEC>usually slight PAS+</SPEC>
+   <IMM>CK10+, GATA3-, p63+</IMM>
+   <MOL></MOL>
+
+   <DIFDG>
+      Other tumors showing Borst-Jadassohn phenomenon:
+      <UL>
+         <LI>clonal seborrhoic keratosis (CD10-, GATA3+)</LI>
+         <LI>clonal intraepidermal Bowen's carcinoma (p16+)</LI>
+         <LI>extramammary Paget's disease (CEA+, CK7+, Ber-EP4+)</LI>
+      </UL>
+   </DIFDG>
+
+   <PICLIST>
+      <PICGROUP TPS="fulwidth">
+         <PICKL ID="porom-iepid-prehled" CAPTPOS="pp"
+            EXT="png" WIDTH="70"  HEIGHT="15">
+            Intraepidermal poroma
+         </PICKL>
+         <PICKL ID="porom-iepid-det" CAPTPOS="next"
+            EXT="png" WIDTH="29"  HEIGHT="15">
+            Intraepidermal poroma
+         </PICKL>
+      </PICGROUP>
+      <PICGROUP TPS="inbox">
+         <PICKL ID="porom-iepid-inb" CAPTPOS="0"
+            EXT="png" WIDTH="30"  HEIGHT="15">
+            Intraepidermal poroma
+         </PICKL>
+      </PICGROUP>
+
+   </PICLIST>
+
+</DGCARD>

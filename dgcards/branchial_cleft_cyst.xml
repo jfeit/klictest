@@ -1,0 +1,50 @@
+<DGCARD ATOM="branchial_cleft_cyst">
+   <NAME L="en">Branchial cleft cyst</NAME>
+
+   <SYN></SYN>
+   <TXT></TXT>
+
+   <AGE></AGE>
+   <FREQ>Rare</FREQ>
+   <ANAT>
+   From cranial to caudal; lateral:
+   <UL>
+      <LI>First branchial cleft: preauricular area \emdash I., mandibular angle \emdash II.</LI>
+      <LI>Second branchial cleft: midneck, near</LI>
+      <LI>Third or fourth branchial cleft, near clavicular bone</LI>
+   </UL>
+   </ANAT>
+   <FM></FM>
+   <BM></BM>
+   <ETIO>Incomplete branchial cleft closure</ETIO>
+   <CLIN>Mass in lateral neck</CLIN>
+
+   <HIST>
+      Sinus or cyst; squamous or ciliated respiratory epithelium, metaplasia.
+      The wall may contain lymphoid tissue, sebaceous glands or tissues of surrounding organs.
+      Epidermal proliferations sometimes nearby. Contents: fluid, cholesterol crystals.
+   </HIST>
+   <SPEC></SPEC>
+   <IMM></IMM>
+   <MOL></MOL>
+
+   <DIFDG></DIFDG>
+
+   <PICLIST>
+      <PICGROUP TPS="fulwidth">
+         <PICKL ID="later-krcni-cysta-jez-1255-2017-20x-he-2" CAPTPOS="ppp"
+            EXT="jpg" WIDTH="0"  HEIGHT="15">
+            Branchial cleft cyst
+         </PICKL>
+         <PICKL ID="bronchialcystdet" CAPTPOS="next"
+            EXT="png" WIDTH="33"  HEIGHT="15">
+            Branchial cleft cyst
+         </PICKL>
+         <PICKL ID="branchiogeniccyst" CAPTPOS="next"
+            EXT="png" WIDTH="33"  HEIGHT="15">
+            Branchial cleft cyst
+         </PICKL>
+      </PICGROUP>
+   </PICLIST>
+
+</DGCARD>

@@ -1,0 +1,44 @@
+<DGCARD ATOM="meta_mucinous_adenoca">
+   <NAME L="en">Mucinous adenocarcinoma, metastasis</NAME>
+
+   <SYN></SYN>
+   <TXT>Primary mucinous adenocarcinomas of the skin are very rare.
+   Most of such tumors are metastatic (colon, breast, lungs\dots).</TXT>
+
+   <AGE></AGE>
+   <FREQ>Uncommon</FREQ>
+   <ANAT></ANAT>
+   <FM></FM>
+   <BM>Malignant</BM>
+   <GEN></GEN>
+   <ETIO></ETIO>
+   <CLIN></CLIN>
+
+   <HIST>Atypical cells producing mucin: intracellular vacuoles, pools of mucin</HIST>
+   <SPEC>PAS</SPEC>
+   <IMM>AE1/3 (\arrr) and according to the site of origin</IMM>
+   <MOL></MOL>
+
+   <DIFDG></DIFDG>
+
+   <PICLIST>
+      <PICGROUP TPS="rowsameheight2nocap">
+         <PICKL ID="muc-adenoca-he" CAPTPOS="b"
+            EXT="png" WIDTH="15"  HEIGHT="15">
+            Mucinous adenocarcinoma, metastasis (HE, PAS)
+         </PICKL>
+         <PICKL ID="muc-adenoca-pas" CAPTPOS="b"
+            EXT="png" WIDTH="15"  HEIGHT="15">
+            Mucinous adenocarcinoma, metastasis (HE, PAS)
+         </PICKL>
+      </PICGROUP>
+      <PICGROUP TPS="inbox">
+         <PICKL ID="muc-adenoca-ae13-inb" CAPTPOS="0"
+            EXT="png" WIDTH="24"  HEIGHT="15">
+         </PICKL>
+      </PICGROUP>
+
+
+   </PICLIST>
+
+</DGCARD>

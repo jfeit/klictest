@@ -1,0 +1,38 @@
+<DGCARD ATOM="nevus_comedonicus">
+   <NAME L="en">Nevus comedonicus</NAME>
+
+   <SYN></SYN>
+   <TXT></TXT>
+
+   <AGE>Young</AGE>
+   <FREQ>Rare</FREQ>
+   <ANAT>Face, trunk, other</ANAT>
+   <FM></FM>
+   <BM>Benign</BM>
+   <ETIO></ETIO>
+   <CLIN></CLIN>
+
+   <HIST>
+      Upper parts of follicles are dilated and filled with keratin.
+      Follicular epithelium shows irregular acanthotic proliferation.
+   </HIST>
+   <SPEC></SPEC>
+   <IMM></IMM>
+   <MOL></MOL>
+
+   <DIFDG></DIFDG>
+
+   <PICLIST>
+      <PICGROUP TPS="fulwidth">
+         <PICKL ID="fe-nevus-comedonicus-1004-95-he-2,5x" CAPTPOS="pp"
+            EXT="jpg" WIDTH="0"  HEIGHT="15">
+            Nevus comedonicus
+         </PICKL>
+         <PICKL ID="nevuscomedonicusdet" CAPTPOS="next"
+            EXT="png" WIDTH="35"  HEIGHT="15">
+            Nevus comedonicus
+         </PICKL>
+      </PICGROUP>
+   </PICLIST>
+
+</DGCARD>

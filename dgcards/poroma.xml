@@ -1,0 +1,54 @@
+<DGCARD ATOM="poroma">
+   <NAME L="en">Eccrine poroma</NAME>
+
+   <SYN></SYN>
+   <TXT></TXT>
+
+   <AGE>Adults</AGE>
+   <FREQ>Uncommon</FREQ>
+   <ANAT>Soles, palms, other</ANAT>
+   <FM></FM>
+   <BM>Benign</BM>
+   <GEN></GEN>
+   <ETIO></ETIO>
+   <CLIN>Papule or nodule</CLIN>
+
+   <HIST>
+      <UL>
+         <LI>broad anastomosing bands of small, roundish, regular cells connected to the epidermis</LI>
+         <LI>sharply demarcated</LI>
+         <LI>often small ducts, focal necroses, sometimes pigmentation</LI>
+         <LI>hyalinized stroma</LI>
+      </UL>
+   </HIST>
+   <SPEC>PAS+</SPEC>
+   <IMM>EMA+, CK7+, BerEP4-, CAM5.2, CD117</IMM>
+   <MOL></MOL>
+
+   <DIFDG>Seborrhoic keratosis</DIFDG>
+
+   <PICLIST>
+      <PICGROUP TPS="rowsameheight2nocap">
+         <PICKL ID="porom-prehled" CAPTPOS="b"
+            EXT="png" WIDTH="15"  HEIGHT="15">
+            Poroma
+         </PICKL>
+         <PICKL ID="poroma-6575-01-he-40x" CAPTPOS="b"
+            EXT="jpg" WIDTH="15"  HEIGHT="15">
+            Poroma
+         </PICKL>
+      </PICGROUP>
+      <PICGROUP TPS="inbox">
+         <PICKL ID="fe-poroma-8189-00-he-20x" CAPTPOS="0"
+            EXT="jpg" WIDTH="21"  HEIGHT="15">
+            Poroma
+         </PICKL>
+      </PICGROUP>
+   </PICLIST>
+
+</DGCARD>
+
+<!-- poroma-6575-01-he-40x.jpg    -->
+<!-- fe-poroma-8189-00-he-20x.jpg -->
+<!-- porom-prehled.png            -->
+

@@ -1,0 +1,53 @@
+<DGCARD ATOM="glomus_tumor">
+   <NAME L="en">Glomus tumor</NAME>
+
+   <SYN></SYN>
+   <TXT></TXT>
+
+   <AGE>Adults</AGE>
+   <FREQ>Uncommon</FREQ>
+   <ANAT>Usually fingers and toes, often subungual</ANAT>
+   <FM></FM>
+   <BM>Benign, may recurr</BM>
+   <GEN></GEN>
+   <ETIO></ETIO>
+   <CLIN>Painful nodules</CLIN>
+
+   <HIST>
+      <UL>
+         <LI>usually well circumscribed, sometimes encapsulated</LI>
+         <LI>aggregates of small, regular cells around blood vessels</LI>
+         <LI>small, roundish nuclei, eosinophilic cytoplasm</LI>
+         <LI>fibrous stroma, sometimes myxoid</LI>
+      </UL>
+   </HIST>
+   <SPEC></SPEC>
+   <IMM>SMA+ (\arrr), vimentin+, epithelial markers negative</IMM>
+   <MOL></MOL>
+
+   <DIFDG>Glomangioma, glomangiomyoma, eccrine hidradenoma</DIFDG>
+
+   <PICLIST>
+      <PICGROUP TPS="rowsameheight2">
+         <PICKL ID="glomus-tumor-subung-7193-2018-60x-he" CAPTPOS="b"
+            EXT="jpg" WIDTH="15"  HEIGHT="15">
+            Glomus tumor, HE
+         </PICKL>
+         <PICKL ID="glomus-tumor-subung-7193-2018-60x-sma" CAPTPOS="b"
+            EXT="jpg" WIDTH="15"  HEIGHT="15">
+            Glomus tumor, smooth muscle actin
+         </PICKL>
+      </PICGROUP>
+      <PICGROUP TPS="inbox">
+         <PICKL ID="glomustum-inb1" CAPTPOS="0"
+            EXT="png" WIDTH="25"  HEIGHT="15">
+            Glomus tumor
+         </PICKL>
+         <PICKL ID="glomustum-sma-inb1" CAPTPOS="0"
+            EXT="png" WIDTH="25"  HEIGHT="15">
+            Glomus tumor
+         </PICKL>
+      </PICGROUP>
+   </PICLIST>
+
+</DGCARD>

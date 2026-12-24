@@ -1,0 +1,41 @@
+<DGCARD ATOM="hpv_related_verrucos_cyst">
+   <NAME L="en">Cyst verrucous, HPV related</NAME>
+
+   <SYN></SYN>
+   <TXT></TXT>
+
+   <AGE></AGE>
+   <FREQ>Rare</FREQ>
+   <ANAT></ANAT>
+   <FM></FM>
+   <BM>Benign</BM>
+   <GEN></GEN>
+   <ETIO>HPV-60 infection</ETIO>
+   <CLIN></CLIN>
+
+   <HIST>Epidermal cyst with thickened wall with papillary projections,
+      parakeratosis, keratin bodies, granular layer.</HIST>
+   <SPEC></SPEC>
+   <IMM></IMM>
+   <MOL></MOL>
+
+   <DIFDG></DIFDG>
+
+   <PICLIST>
+      <PICGROUP TPS="fulwidth">
+         <PICKL ID="vercyst-prehled" CAPTPOS="pp"
+            EXT="png" WIDTH="63"  HEIGHT="15">
+            Verrucous cyst
+         </PICKL>
+         <PICKL ID="vercyst-det" CAPTPOS="next"
+            EXT="png" WIDTH="36"  HEIGHT="15">
+         </PICKL>
+      </PICGROUP>
+      <PICGROUP TPS="inbox">
+         <PICKL ID="vercyst-inb" CAPTPOS="0"
+            EXT="png" WIDTH="17"  HEIGHT="15">
+         </PICKL>
+      </PICGROUP>
+   </PICLIST>
+
+</DGCARD>

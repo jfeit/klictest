@@ -1,0 +1,32 @@
+<DGCARD ATOM="hair_fol_nevus">
+   <NAME L="en">Hair follicle nevus</NAME>
+
+   <SYN></SYN>
+   <TXT></TXT>
+
+   <AGE></AGE>
+   <FREQ>Rare</FREQ>
+   <ANAT>Head, neck</ANAT>
+   <FM></FM>
+   <BM>Benign</BM>
+   <GEN></GEN>
+   <ETIO></ETIO>
+   <CLIN>Focus of hypertrichosis</CLIN>
+
+   <HIST>Group of hair follicles</HIST>
+   <SPEC></SPEC>
+   <IMM></IMM>
+   <MOL></MOL>
+
+   <DIFDG>Accessory tragus</DIFDG>
+
+   <PICLIST>
+      <PICGROUP TPS="fulwidth">
+         <PICKL ID="hair-foll-nevus-21302-2017-60x-he-1" CAPTPOS="p"
+            EXT="jpg" WIDTH="65"  HEIGHT="15">
+            Hair follicle nevus
+         </PICKL>
+      </PICGROUP>
+   </PICLIST>
+
+</DGCARD>

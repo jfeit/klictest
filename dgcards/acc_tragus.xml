@@ -1,0 +1,44 @@
+<DGCARD ATOM="acc_tragus">
+   <NAME L="en">Accessory tragus</NAME>
+
+   <SYN>Supernumerary auricle</SYN>
+   <TXT></TXT>
+
+   <AGE>Inborn</AGE>
+   <FREQ>Rare</FREQ>
+   <ANAT>Preauricular region</ANAT>
+   <FM></FM>
+   <BM>Benign</BM>
+   <GEN></GEN>
+   <ETIO></ETIO>
+   <CLIN>Papule or papules of variable size</CLIN>
+
+   <HIST>
+      <UL>
+         <LI>dome shaped or polypoid lesion</LI>
+         <LI>many tiny, esp. velus hair follicles and sebaceous glands</LI>
+         <LI>connective tissue, fat</LI>
+         <LI>eccrine sweat glands sometimes</LI>
+         <LI>cartilage sometimes</LI>
+      </UL>
+   </HIST>
+   <SPEC></SPEC>
+   <IMM></IMM>
+   <MOL></MOL>
+
+   <DIFDG></DIFDG>
+
+   <PICLIST>
+      <PICGROUP TPS="rowsameheight2nocap">
+         <PICKL ID="accessory-tragus-10523-2015-20x-he" CAPTPOS="b"
+            EXT="jpg" WIDTH="15"  HEIGHT="15">
+            Accessory tragus
+         </PICKL>
+         <PICKL ID="tragus-acc-burgcoll-22-scn-40x-he" CAPTPOS="b"
+            EXT="jpg" WIDTH="15"  HEIGHT="15">
+            Accessory tragus
+         </PICKL>
+      </PICGROUP>
+   </PICLIST>
+
+</DGCARD>

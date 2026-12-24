@@ -1,0 +1,35 @@
+<DGCARD ATOM="clear_cell_nod_hidrad">
+   <NAME L="en">Hidradenoma, nodular, clear cell</NAME>
+
+   <SYN></SYN>
+   <TXT></TXT>
+
+   <AGE>Uncommon</AGE>
+   <FREQ></FREQ>
+   <ANAT></ANAT>
+   <FM></FM>
+   <BM></BM>
+   <ETIO></ETIO>
+   <CLIN></CLIN>
+
+   <HIST>Like apocrine hidradenoma, but large areas of clear cells</HIST>
+   <SPEC></SPEC>
+   <IMM></IMM>
+   <MOL></MOL>
+
+   <DIFDG>Metastasis of Grawitz clear carcinoma</DIFDG>
+
+   <PICLIST>
+      <PICGROUP TPS="fulwidth">
+         <PICKL ID="nodul-hidrad-svetlobb-2232novemesto-11-60x-he" CAPTPOS="pp"
+            EXT="jpg" WIDTH="0"  HEIGHT="15">
+            Clear cell hidradenoma
+         </PICKL>
+         <PICKL ID="hidrad-clear-cells-det" CAPTPOS="next"
+            EXT="png" WIDTH="35"  HEIGHT="15">
+            Clear cell hidradenoma
+         </PICKL>
+      </PICGROUP>
+   </PICLIST>
+
+</DGCARD>

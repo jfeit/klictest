@@ -1,0 +1,61 @@
+<DGCARD ATOM="microcystic_adnexal_ca">
+   <NAME L="en">Microcystic adnexal carcinoma</NAME>
+
+   <SYN></SYN>
+   <TXT></TXT>
+
+   <AGE>Adults</AGE>
+   <FREQ>Uncommon</FREQ>
+   <ANAT>Upper lip, face, other</ANAT>
+   <FM></FM>
+   <BM>Malignant: locally aggressive, reccurrs</BM>
+   <GEN></GEN>
+   <ETIO></ETIO>
+   <CLIN>Plaque, nodule</CLIN>
+
+   <HIST>
+   <UL>
+      <LI>deep infiltrative growth (down to subcutaneous fat)</LI>
+      <LI>many small epithelial formations: microcysts, epithelial nests of
+         squamous and basaloid epithelium</LI>
+      <LI>hyalinized or sclerotic stroma</LI>
+      <LI>often solar degeneration of the corium</LI>
+      <LI>perineural or intraneural spread</LI>
+   </UL>
+   </HIST>
+   <SPEC></SPEC>
+   <IMM>AE1/3, EMA, CEA</IMM>
+   <MOL></MOL>
+
+   <DIFDG>Syringoma, desmoplastic trichoepithelioma, infiltrating basalioma</DIFDG>
+
+   <PICLIST>
+      <PICGROUP TPS="fulwidth">
+         <PICKL ID="microadnex-ca-burg-4653-92" CAPTPOS="p"
+            EXT="jpg" WIDTH="70"  HEIGHT="15">
+            Microcystic adnexal carcinoma
+         </PICKL>
+      </PICGROUP>
+      <PICGROUP TPS="rowsameheight2">
+         <PICKL ID="microc-adn-ca-det1" CAPTPOS="next"
+            EXT="png" WIDTH="0"  HEIGHT="15">
+            Microcystic adnexal carcinoma, detail
+         </PICKL>
+         <PICKL ID="microc-adn-ca-det2-perineu" CAPTPOS="next"
+            EXT="png" WIDTH="34"  HEIGHT="15">
+            Microcystic adnexal carcinoma, neural invasion
+         </PICKL>
+      </PICGROUP>
+      <PICGROUP TPS="inbox">
+         <PICKL ID="microc-adn-ca-inb2" CAPTPOS="0"
+            EXT="png" WIDTH="25"  HEIGHT="15">
+            Microcystic adnexal carcinoma
+         </PICKL>
+         <PICKL ID="microc-adn-ca-inb1" CAPTPOS="0"
+            EXT="png" WIDTH="25"  HEIGHT="15">
+            Microcystic adnexal carcinoma
+         </PICKL>
+      </PICGROUP>
+   </PICLIST>
+
+</DGCARD>

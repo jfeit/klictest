@@ -1,0 +1,52 @@
+<DGCARD ATOM="dermal_duct_tum">
+   <NAME L="en">Dermal duct tumor</NAME>
+
+   <SYN></SYN>
+   <TXT></TXT>
+
+   <AGE></AGE>
+   <FREQ></FREQ>
+   <ANAT></ANAT>
+   <FM></FM>
+   <BM></BM>
+   <GEN></GEN>
+   <ETIO></ETIO>
+   <CLIN></CLIN>
+
+   <HIST>
+      <UL>
+         <LI>intradermal nodule or nodules of roundish basaloid cells (as in poroma)</LI>
+         <LI>connection with the epidermis none or narrow, focal</LI>
+         <LI>ducts sometimes</LI>
+         <LI>melanin deposits sometimes</LI>
+         <LI>mitotic activity none or low (as opposed to rare malignant variant)</LI>
+         <LI>clear cells exceptionally</LI>
+      </UL>
+   </HIST>
+   <SPEC>Slight PAS positivity</SPEC>
+   <IMM>AE1/3+ (CAM5.5 and EMA negative)</IMM>
+   <MOL></MOL>
+
+   <DIFDG>Hidradenoma, poroid hidradenoma</DIFDG>
+
+   <PICLIST>
+      <PICGROUP TPS="fulwidth">
+         <PICKL ID="dermal-duct-tumor-10111-2014-60x-he-1" CAPTPOS="pp"
+            EXT="jpg" WIDTH="0"  HEIGHT="15">
+            Dermal duct tumor
+         </PICKL>
+         <PICKL ID="ddt-detail" CAPTPOS="next"
+            EXT="png" WIDTH="30"  HEIGHT="15">
+            Dermal duct tumor
+         </PICKL>
+      </PICGROUP>
+      <PICGROUP TPS="inbox">
+         <PICKL ID="ddt-inb" CAPTPOS="0"
+            EXT="png" WIDTH="30"  HEIGHT="15">
+            Dermal duct tumor
+         </PICKL>
+      </PICGROUP>
+
+   </PICLIST>
+
+</DGCARD>

@@ -1,0 +1,88 @@
+<DGCARD ATOM="spinaliom">
+   <NAME L="en">Squamous cell carcinoma</NAME>
+
+   <SYN></SYN>
+   <TXT>Malignant keratinocyte-derived tumour of varying differentiation</TXT>
+
+   <AGE>Elderly</AGE>
+   <FREQ>Common</FREQ>
+   <ANAT>Head, dorsa of the hands (sun exposed areas) and other</ANAT>
+   <GEN>
+    Xeroderma pigmentosum, epidermolysis bullosa dystrophica
+   </GEN>
+   <BM>
+      <UL>
+         <LI>Low risk: keratoacanthoma, verrucous carcinoma, carcinoma associated with solar keratosis</LI>
+         <LI>High risk: grade~III. tumors, acantholytic carcinomas, invasive Bowen's disease, (and rare spindle cell and desmoplastic carcinoma)</LI>
+         <LI>The prognosis for squamous cell carcinoma of the skin is generally better than for carcinoma of other sites (cervix, tongue, lung)</LI>
+         <LI>Tumours that affect people with weakened immune systems or very old people have a worse prognosis</LI>
+         <LI>Local recurrences are common.</LI>
+      </UL>
+   </BM>
+   <ETIO>
+      <UL>
+      <LI>Radiation, namely UV</LI>
+      <LI>Actinic keratosis (precursor lesion)</LI>
+      <LI>Immunosuppressions</LI>
+      <LI>Chronic inflammatory skin processes, iritation, some chemicals (tar)</LI>
+      </UL>
+   </ETIO>
+   <CLIN>Tumorous plaques covered with crust, ulcers</CLIN>
+
+   <HIST>
+      <UL>
+         <LI>atypical cells with irregular nuclei</LI>
+         <LI>invasive growth</LI>
+         <LI>keratinization (horn pearls) in better differentiated tumors, intercellular bridges</LI>
+         <LI>mitotic activity</LI>
+      </UL>
+   </HIST>
+   <SPEC></SPEC>
+   <IMM>
+      AE1/3+, EMA+, p63+, CK5/6+
+   </IMM>
+   <MOL></MOL>
+
+   <DIFDG>
+      <UL>
+         <LI>High grade tumors: melanoma, atypical fibroxanthoma</LI>
+         <LI>Acantholytic: angiosarcoma</LI>
+         <LI>Well differentiated: hyperplastic processes (e.g. hyperplastic lichen planus), keratoacanthoma</LI>
+         <LI>Epidermolysis bullosa dystrophica: gradual transformation to carcinomas</LI>
+      </UL>
+   </DIFDG>
+
+   <PICLIST>
+      <PICGROUP TPS="rowsameheight2">
+         <PICKL ID="scc-ddif" CAPTPOS="b"
+            EXT="png" WIDTH="50"  HEIGHT="15">
+            Well differentiated squamous cell carcinoma
+         </PICKL>
+         <PICKL ID="scc-lowdiffer" CAPTPOS="b"
+            EXT="png" WIDTH="49"  HEIGHT="15">
+            Low differentiated squamous cell carcinoma
+         </PICKL>
+      </PICGROUP>
+      <PICGROUP TPS="rowsameheight2">
+         <PICKL ID="scc-myxoid" CAPTPOS="b"
+            EXT="png" WIDTH="50"  HEIGHT="15">
+            Myxoid area in squamous cell carcinoma
+         </PICKL>
+         <PICKL ID="scc-angioinv" CAPTPOS="b"
+            EXT="png" WIDTH="49"  HEIGHT="15">
+            Angioinvasion in squamous cell carcinoma
+         </PICKL>
+      </PICGROUP>
+
+   </PICLIST>
+
+</DGCARD>
+
+   <!-- <PICLIST>                                   -->
+   <!--    <PICGROUP TPS="inbox">                   -->
+   <!--       <PICKL ID="sccdetinbox" CAPTPOS="0"   -->
+   <!--          EXT="png" WIDTH="15"  HEIGHT="15"> -->
+   <!--          Squamous cell carcinoma            -->
+   <!--       </PICKL>                              -->
+   <!--    </PICGROUP>                              -->
+   <!-- </PICLIST>                                  -->

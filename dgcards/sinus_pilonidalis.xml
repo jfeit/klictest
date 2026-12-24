@@ -1,0 +1,53 @@
+<DGCARD ATOM="sinus_pilonidalis">
+   <NAME L="en">Sinus pilonidalis</NAME>
+
+   <SYN></SYN>
+   <TXT></TXT>
+
+   <AGE>Adults, elderly</AGE>
+   <FREQ>Uncommon</FREQ>
+   <ANAT>Sacrococcygeal region, rarely other</ANAT>
+   <FM>Males</FM>
+   <BM>Benign</BM>
+   <GEN></GEN>
+   <ETIO>Hirsuted skin, professional (hands of barbers)</ETIO>
+   <CLIN>Chronic deep abscess</CLIN>
+
+   <HIST>
+      <UL>
+         <LI>sinus tract lined with squamous epithelium</LI>
+         <LI>granulation tissue, chronic inflammation, foreign body granulomas, foamy histiocytes</LI>
+         <LI>hair shafts, sometimes many</LI>
+      </UL>
+   </HIST>
+   <SPEC></SPEC>
+   <IMM></IMM>
+   <MOL></MOL>
+
+   <DIFDG></DIFDG>
+
+   <PICLIST>
+      <PICGROUP TPS="fulwidth">
+         <PICKL ID="sinus-pilonidalis-hab-495-10x-he" CAPTPOS="ppp"
+            EXT="jpg" WIDTH="65"  HEIGHT="15">
+            Sinus pilonidalis
+         </PICKL>
+         <PICKL ID="sin-pil-det" CAPTPOS="next"
+            EXT="png" WIDTH="34"  HEIGHT="15">
+            Sinus pilonidalis
+         </PICKL>
+         <PICKL ID="sin-pil-det1-gran" CAPTPOS="next"
+            EXT="png" WIDTH="34"  HEIGHT="15">
+            Sinus pilonidalis
+         </PICKL>
+      </PICGROUP>
+      <PICGROUP TPS="inbox">
+         <PICKL ID="sin-pil-inb" CAPTPOS="0"
+            EXT="png" WIDTH="30"  HEIGHT="15">
+            Sinus pilonidalis
+         </PICKL>
+      </PICGROUP>
+   </PICLIST>
+
+</DGCARD>
+

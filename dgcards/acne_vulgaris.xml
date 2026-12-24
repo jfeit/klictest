@@ -1,0 +1,39 @@
+<DGCARD ATOM="acne_vulgaris">
+   <NAME L="en">Acne vulgaris</NAME>
+
+   <SYN></SYN>
+   <TXT></TXT>
+
+   <AGE>Young people most often</AGE>
+   <FREQ>Common (but biopsy is rarely performed)</FREQ>
+   <ANAT></ANAT>
+   <FM></FM>
+   <BM>Benign</BM>
+   <ETIO></ETIO>
+   <CLIN>Comedones, pustules, scars</CLIN>
+
+   <HIST>
+      <UL>
+         <LI>closed comedo (contains keratin, 1\oddo\ 2 hairs entrapped)</LI>
+         <LI>open comedo (contains keratin, wide communication with epidermal surface, cca 10 to 15 hairs entrapped)</LI>
+         <LI>folliculitis, rupture, perifollicular pustule: mixed inflammatory infiltrate with neutrophils, later granulomas</LI>
+         <LI>scarring</LI>
+      </UL>
+   </HIST>
+   <SPEC></SPEC>
+   <IMM></IMM>
+   <MOL></MOL>
+
+   <DIFDG></DIFDG>
+
+   <PICLIST>
+      <PICGROUP TPS="fulwidth">
+         <PICKL ID="acne-folliculitis-burg-3300-85" CAPTPOS="p"
+            EXT="jpg" WIDTH="70"  HEIGHT="15">
+            Acne vulgaris
+         </PICKL>
+      </PICGROUP>
+   </PICLIST>
+
+</DGCARD>
+

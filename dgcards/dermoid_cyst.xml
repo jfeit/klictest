@@ -1,0 +1,52 @@
+<DGCARD ATOM="dermoid_cyst">
+   <NAME L="en">Dermoid cyst of the skin</NAME>
+
+   <SYN></SYN>
+   <TXT></TXT>
+
+   <AGE>Inborn</AGE>
+   <FREQ>Rare</FREQ>
+   <ANAT>Head</ANAT>
+   <FM></FM>
+   <BM>Benign</BM>
+   <GEN></GEN>
+   <ETIO></ETIO>
+   <CLIN></CLIN>
+
+   <HIST>
+      <UL>
+         <LI>cyst lined by keratinizing squamous epithelium</LI>
+         <LI>adnexa: hairs, sebaceous glands</LI>
+         <LI>rarely other tissues</LI>
+         <LI>contents: keratin, sebum</LI>
+         <LI>often inflammed</LI>
+      </UL>
+   </HIST>
+   <SPEC></SPEC>
+   <IMM></IMM>
+   <MOL></MOL>
+
+   <DIFDG></DIFDG>
+
+   <PICLIST>
+      <PICGROUP TPS="rowsameheight2nocap">
+         <PICKL ID="dermoidcyst-prehled" CAPTPOS="b"
+            EXT="png" WIDTH="15"  HEIGHT="15">
+            Dermoid cyst of the skin
+         </PICKL>
+         <PICKL ID="dermcyst1" CAPTPOS="b"
+            EXT="png" WIDTH="15"  HEIGHT="15">
+            Dermoid cyst of the skin
+         </PICKL>
+      </PICGROUP>
+      <PICGROUP TPS="inbox">
+         <PICKL ID="dermcyst-inb" CAPTPOS="0"
+            EXT="png" WIDTH="24"  HEIGHT="15">
+            Dermoid cyst of the skin
+         </PICKL>
+      </PICGROUP>
+
+   </PICLIST>
+
+</DGCARD>
+

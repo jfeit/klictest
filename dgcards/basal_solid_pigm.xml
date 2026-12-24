@@ -1,0 +1,31 @@
+<DGCARD ATOM="basal_solid_pigm">
+   <NAME L="en">Basalioma, nodular, pigmented</NAME>
+
+   <SYN></SYN>
+   <TXT></TXT>
+
+   <AGE>Elderly</AGE>
+   <FREQ>Common</FREQ>
+   <ANAT>More frequent in insolated areas</ANAT>
+   <FM></FM>
+   <BM>Locally aggressive (low risk)</BM>
+   <CLIN>Line nodular basalioma, but pigmented</CLIN>
+
+   <HIST>
+         Like the nodular basalioma, but pigmented (melanin).
+   </HIST>
+   <SPEC></SPEC>
+   <IMM>+AE1/3, +BerEP4</IMM>
+   <MOL></MOL>
+
+   <DIFDG></DIFDG>
+
+   <PICLIST>
+      <PICGROUP TPS="inbox">
+         <PICKL ID="basal-solid-cyst-pigm-5211-99-he-10x" CAPTPOS="0"
+            EXT="jpg" WIDTH="18"  HEIGHT="18">Basalioma with pigment
+         </PICKL>
+      </PICGROUP>
+   </PICLIST>
+
+</DGCARD>

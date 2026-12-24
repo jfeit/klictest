@@ -1,0 +1,37 @@
+<DGCARD ATOM="histiocytosis_x">
+   <NAME L="en">Langerhans cell histiocytosis</NAME>
+
+   <SYN>Histiocytosis X</SYN>
+   <TXT>Out of scope of this book</TXT>
+
+   <AGE>Diffuse types: children; localized forms in any age</AGE>
+   <FREQ>Rare</FREQ>
+   <ANAT></ANAT>
+   <FM></FM>
+   <BM>Various types, benign or malignant</BM>
+   <GEN></GEN>
+   <ETIO></ETIO>
+   <CLIN>Papules, ulcerations</CLIN>
+
+   <HIST>Infiltrate of Langerhans' histiocytes may enter the epidermis.
+      Nuclei are large, reniform. Eosinophiles are sometimes admixtured.</HIST>
+   <SPEC></SPEC>
+   <IMM>CD1a+, Langerin+, S100+</IMM>
+   <MOL></MOL>
+
+   <DIFDG></DIFDG>
+
+   <PICLIST>
+      <PICGROUP TPS="inbox">
+         <PICKL ID="hist-x-det-he" CAPTPOS="0"
+            EXT="png" WIDTH="19"  HEIGHT="15">
+            Histiocytosis X
+         </PICKL>
+         <PICKL ID="hist-x-det-cd1a" CAPTPOS="0"
+            EXT="png" WIDTH="19"  HEIGHT="15">
+            Histiocytosis X
+         </PICKL>
+      </PICGROUP>
+   </PICLIST>
+
+</DGCARD>
